@@ -1,0 +1,94 @@
+BANI ÎN EURO · rezumatul săptămânii
+Duminică, 29 noiembrie 2026
+3 mișcări notabile
+
+PE SCURT
+- Bursele americane (deci și SXR8, SXRV) au urcat ~5-6% în euro săptămâna trecută, pe speranțe de reducere a dobânzii Fed în decembrie.
+- Euro s-a depreciat ușor față de dolar pe declarații prudente ale BCE; leul a rămas stabil față de euro, susținut de BNR.
+- A apărut o nouă emisiune Fidelis cu dobânzi de până la 6,60% în euro, variantă la randamentul mic al cash-ului din XEON.
+
+CURS VALUTAR
+- EUR/RON: 5,3434 (27.11) · zi +0,01% · 7 zile −0,09% · 30 zile −0,11% · 90 zile +1,62%
+  De ce: Cursul euro-leu s-a menținut practic stabil săptămâna trecută; guvernatorul BNR Mugur Isărescu a vorbit despre o zonă de stabilitate a cursului, dar BNR avertizează că riscurile rămân ridicate din cauza deficitului de cont curent, mai mare cu 19% față de anul trecut.
+    https://spotmedia.ro/stiri/economie/isarescu-despre-cursul-leu-euro-il-lasam-sa-fie-mai-flexibil-pluteste-cam-pe-unde-trebuie
+    https://profit.ro/stiri/economie/bnr-atentioneaza-riscurile-la-adresa-ratei-de-schimb-a-leului-raman-ridicate-22459243
+- USD/RON: 4,8743 (27.11) · zi +0,13% · 7 zile −0,08% · 30 zile +1,36% · 90 zile +7,91%
+  De ce: Dolarul s-a menținut relativ ferm la nivel global, inclusiv față de leu, pe fondul unor date de ocupare mixte din SUA, în timp ce piețele așteptau decizia Fed din 9-10 decembrie.
+    https://www.fxstreet.com/news/eur-usd-trims-some-gains-with-the-us-dollar-picking-up-from-lows-202511270838
+- EUR/USD: 1,0957 (27.11) · zi −0,16% · 7 zile −0,30% · 30 zile −1,58% · 90 zile −5,89%
+  De ce: Euro a continuat să se deprecieze ușor față de dolar în cursul săptămânii, pe fondul unor declarații precaute ale conducerii BCE și al rezistenței dolarului în fața unor date de ocupare mixte din SUA, cu atenția piețelor concentrată pe decizia Fed din 9-10 decembrie.
+    https://www.fxstreet.com/amp/analysis/eur-usd-weekly-forecast-us-unimpressive-data-comeback-feds-decision-still-uncertain-202511211533
+    https://www.fxstreet.com/news/eur-usd-trims-some-gains-with-the-us-dollar-picking-up-from-lows-202511270838
+
+
+ETF-URI (UCITS în EUR; SPY și QQQ nu se vând retailului din UE, SXR8 și SXRV urmăresc aceiași indici)
+- iShares Core S&P 500 (SXR8): 718,15 € (27.11) · zi +0,85% · 7 zile +5,75% · 30 zile −4,33% · 90 zile +0,61%
+  7 zile: S&P 500 în USD +5,43%, efectul cursului EUR/USD +0,30% (aproximativ)
+  30 zile: S&P 500 în USD −5,84%, efectul cursului EUR/USD +1,61% (aproximativ)
+  De ce: Avansul săptămânal a venit mai ales din S&P 500 în dolari, pe fondul creșterii bruște a șanselor unei reduceri de dobândă Fed în decembrie (de la circa 30% la 80%) și al optimismului privind tehnologia; cursul euro-dolar a adăugat doar un plus marginal, pentru că euro s-a depreciat ușor față de dolar în aceeași perioadă.
+    https://www.kiplinger.com/investing/stocks/dow-adds-314-points-to-thanksgiving-rally-stock-market-today
+    https://www.fxempire.com/forecasts/article/sp500-and-nasdaq-100-tech-stocks-lead-early-week-rebound-on-strengthening-fed-forecast-1564078
+- iShares Nasdaq 100 (SXRV): 1.393,80 € (27.11) · zi +1,51% · 7 zile +6,48% · 30 zile −9,41% · 90 zile −4,01%
+  7 zile: Nasdaq-100 în USD +6,16%, efectul cursului EUR/USD +0,30% (aproximativ)
+  30 zile: Nasdaq-100 în USD −10,84%, efectul cursului EUR/USD +1,61% (aproximativ)
+  De ce: La fel ca S&P 500, Nasdaq-100 în dolari a fost motorul principal al creșterii, condus de tehnologie și de speranțele de relaxare monetară a Fed în decembrie; aportul cursului euro-dolar a fost mic, euro fiind ușor mai slab față de dolar în cursul săptămânii.
+    https://www.nasdaq.com/articles/tech-stocks-lead-overall-market-higher
+    https://www.ntd.com/wall-street-review-stocks-surge-on-rate-cut-hopes_1110829.html
+- Vanguard FTSE All-World (VWCE): 165,37 € (27.11) · zi +1,14% · 7 zile +5,07% · 30 zile −3,87% · 90 zile −1,05%
+  De ce: Indicele global de acțiuni a urcat pe fondul aceluiași reviriment de pe Wall Street, alimentat de speranțele unei reduceri de dobândă Fed în decembrie și de optimismul privind sectorul tehnologic, care domină ponderea indicelui.
+    https://finance.yahoo.com/news/live/stock-market-today-dow-sp-500-nasdaq-rally-into-thanksgiving-notch-best-4-day-stretch-since-may-210107147.html
+- Xtrackers EUR Overnight (XEON): 150,9500 € (27.11) · zi +0,01% · 7 zile +0,06% · 30 zile +0,22% · 90 zile +0,62%
+  Randament anualizat pe ultimele 30 de zile: ~2,70%
+
+
+DOBÂNZI DE REFERINȚĂ ÎN EUR
+- Rata facilității de depozit BCE: 2,50% (29.11) · zi 0,00 pp · 7 zile 0,00 pp · 30 zile 0,00 pp · 90 zile +0,25 pp
+  Ultima schimbare: 16.09.2026, de la 2,25% la 2,50%
+- €STR (dobânda overnight în EUR): 2,445% (26.11) · zi – · 7 zile 0,00 pp · 30 zile 0,00 pp · 90 zile +0,26 pp
+
+
+CELE MAI BUNE OFERTE ACTIVE (EUR ÎNTÂI)
+- Exim Banca Românească · Depozit la termen EUR 12 luni (SuperEuro): 3,50% pe an · depozit la termen · 1 an · EUR · minim 150 EUR · subscriere până la 31.12.2026
+  https://www.economica.net/?p=991475
+- TechVentures Bank · Depozit la termen EUR 12 luni: 2,65% pe an · depozit la termen · 1 an · EUR
+  https://financer.ro/investitii/depozite-bancare/
+- Revolut · Instant Access Savings EUR (plan Plus): 2,50% pe an · cont de economii · la vedere · EUR
+  https://www.revolut.com/ro-RO/legal/pre-contractual-information-instant-access-savings-account/
+- Trade Republic · Interest on cash EUR: 2,50% pe an · cont de economii · la vedere · EUR
+  https://www.traderepublic.com/en-de/interest
+- TechVentures Bank · Depozit la termen EUR 6 luni: 2,30% pe an · depozit la termen · 6 luni · EUR
+  https://financer.ro/investitii/depozite-bancare/
+- Patria Bank · Depozit la termen EUR 12 luni: 2,20% pe an · depozit la termen · 1 an · EUR
+  https://financer.ro/investitii/depozite-bancare/
+- Intesa Sanpaolo · Depozit la termen EUR 12 luni: 2,15% pe an · depozit la termen · 1 an · EUR
+  https://financer.ro/investitii/depozite-bancare/
+- ProCredit Bank · Depozit la termen EUR 12 luni: 2,10% pe an · depozit la termen · 1 an · EUR
+  https://financer.ro/investitii/depozite-bancare/
+- UniCredit Bank · Depozit la termen EUR 12 luni: 2,10% pe an · depozit la termen · 1 an · EUR
+  https://financer.ro/investitii/depozite-bancare/
+- Banca Transilvania · Depozit la termen EUR 36 luni: 2,00% pe an · depozit la termen · 3 ani · EUR
+  https://financer.ro/investitii/depozite-bancare/
+
+ȘTIRI CARE AU CONTAT
+- FIDELIS noiembrie 2026: Titluri de stat cu dobânzi de până la 7,75% în lei și 6,60% în euro, la ultima ediție de toamnă (Alba24, 06.11.2026)
+  Variantă în euro cu dobândă de până la 6,60%, mai mare decât randamentul cash-ului din XEON, pentru cei care vor să parcheze bani pe termen mai lung.
+  https://alba24.ro/fidelis-noiembrie-2026-titluri-de-stat-cu-dobanzi-de-pana-la-775-in-lei-si-660-in-euro-la-ultima-editie-de-toamna-1166514.html
+- Is the ECB Done Cutting Interest Rates? (Morningstar)
+  Majoritatea analiștilor se așteaptă ca BCE să lase dobânda de depozit neschimbată, deci randamentul cash-ului în euro nu ar trebui să se schimbe prea mult pe termen scurt.
+  https://global.morningstar.com/en-gb/economy/is-ecb-done-cutting-rates-what-expect-december-2026
+- BNR atenționează: Riscurile la adresa ratei de schimb a leului rămân ridicate (Profit.ro)
+  Chiar dacă leul e stabil zilele acestea, deficitul de cont curent în creștere rămâne un risc de urmărit pentru cineva care ține bani în euro în România.
+  https://profit.ro/stiri/economie/bnr-atentioneaza-riscurile-la-adresa-ratei-de-schimb-a-leului-raman-ridicate-22459243
+- EUR/USD Weekly Forecast: It is all about the December Federal Reserve decision (FXStreet, 28.11.2026)
+  Decizia Fed din 9-10 decembrie va mișca și cursul euro-dolar, cu efect direct asupra valorii în euro a ETF-urilor americane (SXR8, SXRV).
+  https://www.fxstreet.com/analysis/eur-usd-weekly-forecast-it-is-all-about-the-december-federal-reserve-decision-202511281308
+- Dow Adds 314 Points to Thanksgiving Rally: Stock Market Today (Kiplinger)
+  Contextul din spatele avansului de ~5-6% al SXR8 și SXRV în ultima săptămână: speranțe tot mai mari de relaxare monetară a Fed.
+  https://www.kiplinger.com/investing/stocks/dow-adds-314-points-to-thanksgiving-rally-stock-market-today
+- Update articol: Suciu, BNR: Există o presiune pe curs care vine din cifrele de deficit comercial publicate recent (Financial Intelligence)
+  O voce din BNR confirmă presiunea structurală de pe curs, motiv să nu te bazezi doar pe stabilitatea de scurtă durată a leului.
+  https://financialintelligence.ro/suciu-bnr-exista-o-presiune-pe-curs-care-vine-din-cifrele-de-deficit-comercial-publicate-recent/
+
+--
+Informativ, nu este consultanță de investiții. Verifică la sursă înainte să decizi.
+Generat automat de finance-digest: https://github.com/teodorio95-portofolio/finance-digest/tree/data/digests
