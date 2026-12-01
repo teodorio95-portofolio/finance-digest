@@ -1,0 +1,74 @@
+BANI ÎN EURO · curs, ETF-uri, dobânzi
+Marți, 1 decembrie 2026
+4 mișcări notabile
+
+PE SCURT
+- Euro a scăzut puțin sub 1,16 dolari pe date mixte din zona euro, dar piețele pun peste 85% șanse pe o reducere de dobândă a Fed în decembrie.
+- Bursele americane și-au recuperat puterea la finalul lunii noiembrie (Nasdaq cea mai bună zi din mai), ceea ce a tras în sus SXR8, SXRV și VWCE în euro.
+- Leul rămâne stabil față de euro, dar BNR avertizează că riscurile asupra cursului rămân ridicate din cauza deficitului bugetar și a incertitudinii politice.
+
+CURS VALUTAR
+- EUR/RON: 5,3434 (27.11, fără cotație nouă) · zi +0,01% · 7 zile −0,09% · 30 zile −0,11%
+  De ce: Guvernatorul BNR Mugur Isărescu a vorbit despre o „zonă de stabilitate relativă” a cursului leu-euro, însă BNR a avertizat în minuta ședinței de politică monetară că riscurile asupra cursului rămân ridicate, din cauza deficitelor bugetar și extern și a incertitudinii politice interne.
+    https://www.economica.net/?p=995804
+    https://www.stiripesurse.ro/bnr-risks-to-ron-exchange-rate-remain-high_3929910
+- USD/RON: 4,8743 (27.11, fără cotație nouă) · zi +0,13% · 7 zile −0,08% · 30 zile +1,36%
+  De ce: Mișcarea dolarului față de leu pe ultima lună a venit mai mult din piața valutară globală decât din factori locali: dolarul s-a întărit în raport cu euro pe fondul incertitudinii privind calendarul reducerilor de dobândă ale Fed, iar leul rămâne relativ ancorat de euro prin intervențiile BNR.
+    https://tradingeconomics.com/euro-area/currency/news/505817
+    https://www.stiripesurse.ro/bnr-risks-to-ron-exchange-rate-remain-high_3929910
+- EUR/USD: 1,0894 (30.11) · zi −0,57% · 7 zile −0,41% · 30 zile −2,49%
+  De ce: Euro a scăzut sub 1,16 dolari pe fondul unor date mixte din zona euro, în timp ce piața a continuat să crească șansele unei reduceri de dobândă a Fed în decembrie (circa 87%, potrivit FXStreet), pe fondul semnalelor că BCE și-a încheiat ciclul de relaxare monetară.
+    https://tradingeconomics.com/euro-area/currency/news/505817
+    https://www.fxstreet.com/news/euro-stays-firm-above-11600-as-dovish-december-bets-rise-to-87-202511282144
+
+
+ETF-URI (UCITS în EUR; SPY și QQQ nu se vând retailului din UE, SXR8 și SXRV urmăresc aceiași indici)
+- iShares Core S&P 500 (SXR8): 728,25 € (30.11) · zi +1,24% · 7 zile +1,92% · 30 zile −0,55%
+  7 zile: S&P 500 în USD +1,50%, efectul cursului EUR/USD +0,41% (aproximativ)
+  30 zile: S&P 500 în USD −3,02%, efectul cursului EUR/USD +2,55% (aproximativ)
+  De ce: Creșterea pe o săptămână a S&P 500 (SXR8) vine mai mult din indicele în dolari, susținut de optimismul privind reducerea de dobândă a Fed și de entuziasmul pentru acțiunile legate de inteligența artificială; pe 30 de zile, indicele a scăzut în dolari, dar deprecierea euro față de dolar a compensat parțial pierderea pentru un investitor în euro.
+    https://www.investing.com/analysis/wall-street-rally-deepens-as-ai-strength-and-ratecut-bets-drive-risk-appetite-200670859
+    https://finance.yahoo.com/news/live/stock-market-today-sp-500-dow-rise-to-end-a-rocky-month-nasdaq-snaps-7-month-win-streak-180355656.html
+- iShares Nasdaq 100 (SXRV): 1.426,10 € (30.11) · zi +1,74% · 7 zile +1,49% · 30 zile −2,31%
+  7 zile: Nasdaq-100 în USD +1,07%, efectul cursului EUR/USD +0,41% (aproximativ)
+  30 zile: Nasdaq-100 în USD −4,74%, efectul cursului EUR/USD +2,55% (aproximativ)
+  De ce: Nasdaq-100 (SXRV) a avut cea mai bună zi din mai, cu Alphabet și Tesla în frunte, pe fondul speranțelor de reducere a dobânzii Fed; pe o lună, indicele a scăzut în dolari din cauza căderilor Nvidia, Oracle și Palantir, dar deprecierea euro față de dolar a redus pierderea pentru un investitor în euro.
+    https://finance.yahoo.com/news/live/stock-market-today-nasdaq-sp-500-rally-as-nvidia-tesla-google-lead-big-tech-surge-234718847.html
+    https://www.investing.com/analysis/wall-street-rally-deepens-as-ai-strength-and-ratecut-bets-drive-risk-appetite-200670859
+- Vanguard FTSE All-World (VWCE): 167,79 € (30.11) · zi +1,52% · 7 zile +2,93% · 30 zile −0,53%
+  De ce: Creșterea VWCE urmează același val de optimism de pe bursele americane, unde S&P 500 și Nasdaq au recuperat puternic la final de noiembrie pe fondul speranțelor privind o reducere de dobândă a Fed în decembrie și al entuziasmului legat de inteligența artificială.
+    https://finance.yahoo.com/news/live/stock-market-today-sp-500-dow-rise-to-end-a-rocky-month-nasdaq-snaps-7-month-win-streak-180355656.html
+    https://www.investing.com/analysis/wall-street-rally-deepens-as-ai-strength-and-ratecut-bets-drive-risk-appetite-200670859
+- Xtrackers EUR Overnight (XEON): 150,9400 € (30.11) · zi +0,01% · 7 zile +0,03% · 30 zile +0,20%
+  Randament anualizat pe ultimele 30 de zile: ~2,37%
+
+
+DOBÂNZI DE REFERINȚĂ ÎN EUR
+- Rata facilității de depozit BCE: 2,50% (01.12) · zi 0,00 pp · 7 zile 0,00 pp · 30 zile 0,00 pp
+  Ultima schimbare: 16.09.2026, de la 2,25% la 2,50%
+- €STR (dobânda overnight în EUR): 2,443% (27.11) · zi 0,00 pp · 7 zile 0,00 pp · 30 zile 0,00 pp
+
+
+ȘTIRI CARE AU CONTAT
+- Euro stays firm above 1.1600 as dovish December bets rise to 87% (FXStreet, 28.11.2026)
+  Șansele mari pentru o reducere de dobândă a Fed în decembrie influențează direct cursul euro-dolar și, indirect, randamentele în euro ale investițiilor americane.
+  https://www.fxstreet.com/news/euro-stays-firm-above-11600-as-dovish-december-bets-rise-to-87-202511282144
+- Euro Slips Below $1.16 on Mixed EU Data (Trading Economics)
+  Datele economice mixte din zona euro arată de ce cursul euro-dolar rămâne volatil în aceste zile.
+  https://tradingeconomics.com/euro-area/currency/news/505817
+- Stock market today: S&P 500, Dow rise to end a rocky month, Nasdaq snaps 7-month win streak (Yahoo Finance)
+  Contextul unei luni volatile pe bursele americane explică de ce SXR8 și SXRV arată diferit pe o săptămână față de o lună.
+  https://finance.yahoo.com/news/live/stock-market-today-sp-500-dow-rise-to-end-a-rocky-month-nasdaq-snaps-7-month-win-streak-180355656.html
+- Ce spune Isărescu despre cursul valutar, după trei corecții puternice ale leului (economica.net)
+  Explică poziția BNR privind stabilitatea cursului leu-euro, relevantă pentru cine ține bani în euro în România.
+  https://www.economica.net/?p=995804
+- BNR: Risks to RON exchange rate remain high (StiriPeSurse)
+  Avertismentul BNR arată că stabilitatea actuală a leului nu este garantată pe termen lung, din cauza deficitelor bugetar și extern.
+  https://www.stiripesurse.ro/bnr-risks-to-ron-exchange-rate-remain-high_3929910
+- România mai trece un test al agențiilor de rating. S&P menține țara în categoria recomandată investițiilor (Wall-Street.ro)
+  Menținerea ratingului de țară susține indirect stabilitatea leului, un factor important pentru cine economisește în euro în România.
+  https://www.wall-street.ro/articol/economie/sp-mentine-tara-in-categoria-recomandata-investitiilor.html
+
+--
+Informativ, nu este consultanță de investiții. Verifică la sursă înainte să decizi.
+Generat automat de finance-digest: https://github.com/teodorio95-portofolio/finance-digest/tree/data/digests
