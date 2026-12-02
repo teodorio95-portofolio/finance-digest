@@ -1,0 +1,40 @@
+BANI ÎN EURO · curs, ETF-uri, dobânzi
+Miercuri, 2 decembrie 2026
+3 mișcări notabile
+
+PE SCURT
+- EUR/RON 5,3434 lei (+0,01% față de cotația precedentă).
+- ETF-uri în EUR: S&P 500 +1,07%, Nasdaq +1,60% față de cotația precedentă.
+- Azi: 3 mișcări notabile.
+
+CURS VALUTAR
+- EUR/RON: 5,3434 (27.11, fără cotație nouă) · zi +0,01% · 7 zile −0,09% · 30 zile −0,11%
+- USD/RON: 4,8743 (27.11, fără cotație nouă) · zi +0,13% · 7 zile −0,08% · 30 zile +1,36%
+- EUR/USD: 1,0907 (01.12) · zi +0,12% · 7 zile −0,51% · 30 zile −2,37%
+
+
+ETF-URI (UCITS în EUR; SPY și QQQ nu se vând retailului din UE, SXR8 și SXRV urmăresc aceiași indici)
+- iShares Core S&P 500 (SXR8): 735,97 € (01.12) · zi +1,07% · 7 zile +3,74% · 30 zile +0,51%
+  7 zile: S&P 500 în USD +3,21%, efectul cursului EUR/USD +0,51% (aproximativ)
+  30 zile: S&P 500 în USD −1,88%, efectul cursului EUR/USD +2,43% (aproximativ)
+  Mișcare peste prag, fără o cauză cu sursă găsită azi.
+- iShares Nasdaq 100 (SXRV): 1.450,50 € (01.12) · zi +1,60% · 7 zile +5,56% · 30 zile −0,64%
+  7 zile: Nasdaq-100 în USD +5,02%, efectul cursului EUR/USD +0,51% (aproximativ)
+  30 zile: Nasdaq-100 în USD −2,99%, efectul cursului EUR/USD +2,43% (aproximativ)
+  Mișcare peste prag, fără o cauză cu sursă găsită azi.
+- Vanguard FTSE All-World (VWCE): 169,59 € (01.12) · zi +1,11% · 7 zile +4,00% · 30 zile +0,54%
+  Mișcare peste prag, fără o cauză cu sursă găsită azi.
+- Xtrackers EUR Overnight (XEON): 150,9400 € (01.12) · zi −0,01% · 7 zile +0,03% · 30 zile +0,20%
+  Randament anualizat pe ultimele 30 de zile: ~2,30%
+
+
+DOBÂNZI DE REFERINȚĂ ÎN EUR
+- Rata facilității de depozit BCE: 2,50% (02.12) · zi 0,00 pp · 7 zile 0,00 pp · 30 zile 0,00 pp
+  Ultima schimbare: 16.09.2026, de la 2,25% la 2,50%
+- €STR (dobânda overnight în EUR): 2,445% (30.11) · zi 0,00 pp · 7 zile 0,00 pp · 30 zile 0,00 pp
+
+
+--
+Explicațiile automate au lipsit azi; cifrele sunt complete.
+Informativ, nu este consultanță de investiții. Verifică la sursă înainte să decizi.
+Generat automat de finance-digest: https://github.com/teodorio95-portofolio/finance-digest/tree/data/digests
