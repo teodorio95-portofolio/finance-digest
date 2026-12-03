@@ -1,0 +1,49 @@
+BANI ÎN EURO · curs, ETF-uri, dobânzi
+Joi, 3 decembrie 2026
+1 mișcare notabilă
+
+PE SCURT
+- USD/RON a urcat vizibil azi; leul rămâne sub presiune din cauza deficitelor bugetare și de cont curent mari, avertizează BNR și Consiliul Fiscal.
+- BCE a lăsat dobânzile neschimbate la ultima ședință și semnalează stabilitate cel puțin până la finalul lui 2027, deci randamentele cash în euro rămân plate.
+- Cea mai recentă emisiune Fidelis a fost listată la BVB pe 15 iulie 2026; titlurile în euro rămân o opțiune pentru lichidități neinvestite.
+
+CURS VALUTAR
+- EUR/RON: 5,3394 (02.12) · zi −0,07% · 7 zile −0,06% · 30 zile −0,02%
+- USD/RON: 4,9177 (02.12) · zi +0,89% · 7 zile +0,74% · 30 zile +3,19%
+  De ce: Cursul leului rămâne sub presiune pe fondul deficitelor bugetare și de cont curent mari; guvernatorul BNR Mugur Isărescu și șeful Consiliului Fiscal Daniel Dăianu avertizează că România are o vulnerabilitate ridicată din această cauză. Pe acest fond, USD/RON a urcat mai mult decât EUR/RON.
+    https://www.zf.ro/banci-si-asigurari/romania-e-oaia-neagra-europei-mare-vulnerabilitate-deficitele-mari-23094268
+- EUR/USD: 1,0856 (02.12) · zi −0,47% · 7 zile −0,72% · 30 zile −3,21%
+
+
+ETF-URI (UCITS în EUR; SPY și QQQ nu se vând retailului din UE, SXR8 și SXRV urmăresc aceiași indici)
+- iShares Core S&P 500 (SXR8): 737,07 € (02.12) · zi +0,52% · 7 zile +3,89% · 30 zile +1,57%
+  7 zile: S&P 500 în USD +3,14%, efectul cursului EUR/USD +0,73% (aproximativ)
+  30 zile: S&P 500 în USD −1,69%, efectul cursului EUR/USD +3,32% (aproximativ)
+- iShares Nasdaq 100 (SXRV): 1.446,40 € (02.12) · zi −0,26% · 7 zile +5,66% · 30 zile +0,88%
+  7 zile: Nasdaq-100 în USD +4,90%, efectul cursului EUR/USD +0,73% (aproximativ)
+  30 zile: Nasdaq-100 în USD −2,36%, efectul cursului EUR/USD +3,32% (aproximativ)
+- Vanguard FTSE All-World (VWCE): 169,94 € (02.12) · zi +0,75% · 7 zile +4,66% · 30 zile +1,40%
+- Xtrackers EUR Overnight (XEON): 150,9800 € (02.12) · zi +0,01% · 7 zile +0,05% · 30 zile +0,21%
+  Randament anualizat pe ultimele 30 de zile: ~2,53%
+
+
+DOBÂNZI DE REFERINȚĂ ÎN EUR
+- Rata facilității de depozit BCE: 2,50% (03.12) · zi 0,00 pp · 7 zile 0,00 pp · 30 zile 0,00 pp
+  Ultima schimbare: 16.09.2026, de la 2,25% la 2,50%
+- €STR (dobânda overnight în EUR): 2,444% (01.12) · zi 0,00 pp · 7 zile 0,00 pp · 30 zile 0,00 pp
+
+
+ȘTIRI CARE AU CONTAT
+- România e oaia neagră a Europei: mare vulnerabilitate, deficitele mari (ZF, 20.03.2026)
+  Avertismentele privind deficitul bugetar și de cont curent explică presiunea constantă asupra cursului leului.
+  https://www.zf.ro/banci-si-asigurari/romania-e-oaia-neagra-europei-mare-vulnerabilitate-deficitele-mari-23094268
+- Account of the monetary policy meeting of the Governing Council (4–5 February 2026) (ECB, 05.03.2026)
+  BCE indică dobânzi stabile cel puțin până la finalul lui 2027, deci randamentele depozitelor și fondurilor cash în euro nu ar trebui să crească pe termen scurt.
+  https://www.ecb.europa.eu/press/accounts/2026/html/ecb.mg260305~4a9b7afe1c.en.html
+- Comunicat de presă: Listare Fidelis XXXVIII la BVB (BVB, 15.07.2026)
+  Fidelis rămâne canalul prin care statul român oferă titluri în euro cu dobândă atractivă, o alternativă pentru lichidități neinvestite.
+  https://bvb.ro/press/2026/Comunicat de presa_Listare Fidelis XXXVIII la BVB_15.07.2026.pdf
+
+--
+Informativ, nu este consultanță de investiții. Verifică la sursă înainte să decizi.
+Generat automat de finance-digest: https://github.com/teodorio95-portofolio/finance-digest/tree/data/digests
