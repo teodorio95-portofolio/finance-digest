@@ -3,7 +3,8 @@
  "stem": "2026-12-03",
  "subject": "Bani în euro 03.12: EUR/RON 5,3394 (−0,07%) · S&P 500 +0,52% · Nasdaq −0,26%",
  "attachments": [],
- "status": "pending",
- "attempts": 0,
- "last_error": null
+ "status": "sent",
+ "attempts": 1,
+ "last_error": null,
+ "sent_at": "2026-12-03T05:39:09+00:00"
 }
