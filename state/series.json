@@ -918,7 +918,8 @@
    "2026-11-25": 5.3428,
    "2026-11-26": 5.3431,
    "2026-11-27": 5.3434,
-   "2026-12-02": 5.3394
+   "2026-12-02": 5.3394,
+   "2026-12-03": 5.3421
   },
   "EURUSD": {
    "2026-07-20": 1.1426,
@@ -1018,10 +1019,10 @@
    "2026-11-27": 1.0957,
    "2026-11-30": 1.0894,
    "2026-12-01": 1.0907,
-   "2026-12-02": 1.0856
+   "2026-12-02": 1.0856,
+   "2026-12-03": 1.0827
   },
   "SXR8": {
-   "2025-10-27": 631.53,
    "2025-10-28": 633.52,
    "2025-10-29": 633.17,
    "2025-10-30": 631.57,
@@ -1306,10 +1307,10 @@
    "2026-11-27": 719.34,
    "2026-11-30": 728.2,
    "2026-12-01": 733.29,
-   "2026-12-02": 737.07
+   "2026-12-02": 736.52,
+   "2026-12-03": 739.72
   },
   "SXRV": {
-   "2025-10-27": 1271.35,
    "2025-10-28": 1281.84,
    "2025-10-29": 1286.48,
    "2025-10-30": 1276.94,
@@ -1594,7 +1595,8 @@
    "2026-11-27": 1401.77,
    "2026-11-30": 1427.72,
    "2026-12-01": 1450.15,
-   "2026-12-02": 1446.4
+   "2026-12-02": 1448.83,
+   "2026-12-03": 1470.6
   },
   "USDRON": {
    "2026-01-05": 4.3557,
@@ -1826,10 +1828,10 @@
    "2026-11-25": 4.8817,
    "2026-11-26": 4.8682,
    "2026-11-27": 4.8743,
-   "2026-12-02": 4.9177
+   "2026-12-02": 4.9177,
+   "2026-12-03": 4.9327
   },
   "VWCE": {
-   "2025-10-27": 145.11,
    "2025-10-28": 145.37,
    "2025-10-29": 145.42,
    "2025-10-30": 145.19,
@@ -2115,7 +2117,8 @@
    "2026-11-27": 165.28,
    "2026-11-30": 167.73,
    "2026-12-01": 168.68,
-   "2026-12-02": 169.94
+   "2026-12-02": 169.67,
+   "2026-12-03": 170.79
   },
   "XEON": {
    "2025-10-27": 147.53,
@@ -2376,19 +2379,20 @@
    "2026-11-27": 150.93,
    "2026-11-30": 150.96,
    "2026-12-01": 150.97,
-   "2026-12-02": 150.98
+   "2026-12-02": 150.98,
+   "2026-12-03": 151.0
   }
  },
  "reported": {
   "DFR": "2026-12-03",
   "ESTR": "2026-12-01",
-  "EURRON": "2026-12-02",
-  "EURUSD": "2026-12-02",
-  "SXR8": "2026-12-02",
-  "SXRV": "2026-12-02",
-  "USDRON": "2026-12-02",
-  "VWCE": "2026-12-02",
-  "XEON": "2026-12-02"
+  "EURRON": "2026-12-03",
+  "EURUSD": "2026-12-03",
+  "SXR8": "2026-12-03",
+  "SXRV": "2026-12-03",
+  "USDRON": "2026-12-03",
+  "VWCE": "2026-12-03",
+  "XEON": "2026-12-03"
  },
  "schema_version": 1,
  "sources": {
@@ -2396,52 +2400,52 @@
    "failures": 0,
    "last_alert": null,
    "last_error": null,
-   "last_success": "2026-12-03"
+   "last_success": "2026-12-04"
   },
   "ecb-dfr": {
-   "failures": 0,
+   "failures": 1,
    "last_alert": null,
-   "last_error": null,
+   "last_error": "HTTPStatusError: Server error '503 Service Temporarily Unavailable' for url 'https://data-api.ecb.europa.eu/service/data/FM/D.U2.EUR.4F.KR.DFR.LEV?lastNObservations=400&format=csvdata'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503",
    "last_success": "2026-12-03"
   },
   "ecb-estr": {
-   "failures": 0,
+   "failures": 1,
    "last_alert": null,
-   "last_error": null,
+   "last_error": "HTTPStatusError: Server error '503 Service Temporarily Unavailable' for url 'https://data-api.ecb.europa.eu/service/data/EST/B.EU000A2X2A25.WT?lastNObservations=400&format=csvdata'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503",
    "last_success": "2026-12-03"
   },
   "ecb-fx": {
    "failures": 0,
    "last_alert": null,
    "last_error": null,
-   "last_success": "2026-12-03"
+   "last_success": "2026-12-04"
   },
   "etf:SXR8": {
    "failures": 0,
    "last_alert": null,
    "last_error": null,
-   "last_success": "2026-12-03",
+   "last_success": "2026-12-04",
    "via": "justetf"
   },
   "etf:SXRV": {
    "failures": 0,
    "last_alert": null,
    "last_error": null,
-   "last_success": "2026-12-03",
+   "last_success": "2026-12-04",
    "via": "justetf"
   },
   "etf:VWCE": {
    "failures": 0,
    "last_alert": null,
    "last_error": null,
-   "last_success": "2026-12-03",
+   "last_success": "2026-12-04",
    "via": "justetf"
   },
   "etf:XEON": {
    "failures": 0,
    "last_alert": null,
    "last_error": null,
-   "last_success": "2026-12-03",
+   "last_success": "2026-12-04",
    "via": "justetf"
   }
  }

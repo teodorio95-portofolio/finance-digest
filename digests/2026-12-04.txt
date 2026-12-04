@@ -1,0 +1,59 @@
+BANI ÎN EURO · curs, ETF-uri, dobânzi
+Vineri, 4 decembrie 2026
+1 mișcare notabilă
+
+PE SCURT
+- Nasdaq-100 (SXRV) a urcat ~1,5% ieri și ~7% în ultima săptămână, pe fondul speranțelor de reducere a dobânzii Fed și al avansului acțiunilor AI; parte din câștig vine din întărirea dolarului.
+- Leul rămâne relativ stabil față de euro și dolar; BNR semnalează că riscurile asupra cursului rămân ridicate pe fondul deficitului bugetar.
+- Ministerul Finanțelor lansează pe 5 decembrie o nouă emisiune Fidelis, cu tranșă în euro la 6,20% pe 10 ani, venit neimpozabil.
+
+CURS VALUTAR
+- EUR/RON: 5,3421 (03.12) · zi +0,05% · 7 zile −0,02% · 30 zile +0,01%
+- USD/RON: 4,9327 (03.12) · zi +0,31% · 7 zile +1,32% · 30 zile +3,28%
+- EUR/USD: 1,0827 (03.12) · zi −0,27% · 7 zile −1,35% · 30 zile −3,15%
+
+
+ETF-URI (UCITS în EUR; SPY și QQQ nu se vând retailului din UE, SXR8 și SXRV urmăresc aceiași indici)
+- iShares Core S&P 500 (SXR8): 739,72 € (03.12) · zi +0,43% · 7 zile +3,88% · 30 zile +1,23%
+  7 zile: S&P 500 în USD +2,48%, efectul cursului EUR/USD +1,37% (aproximativ)
+  30 zile: S&P 500 în USD −1,96%, efectul cursului EUR/USD +3,25% (aproximativ)
+- iShares Nasdaq 100 (SXRV): 1.470,60 € (03.12) · zi +1,50% · 7 zile +7,10% · 30 zile +1,54%
+  7 zile: Nasdaq-100 în USD +5,66%, efectul cursului EUR/USD +1,37% (aproximativ)
+  30 zile: Nasdaq-100 în USD −1,66%, efectul cursului EUR/USD +3,25% (aproximativ)
+  De ce: Nasdaq-100 a câștigat în ultima săptămână mai ales în dolari (circa 5,7 puncte procentuale din cele 7,1%), pe fondul șanselor tot mai mari ca Fed să reducă dobânda la ședința din 9-10 decembrie și al unui avans al acțiunilor din zona AI (Alphabet, Nvidia), potrivit IBTimes. Restul câștigului în euro vine din întărirea dolarului față de euro în aceeași perioadă.
+    https://www.ibtimes.com/wall-street-bets-big-softer-fed-ai-frenzy-reignites-3791086
+- Vanguard FTSE All-World (VWCE): 170,79 € (03.12) · zi +0,66% · 7 zile +5,06% · 30 zile +1,67%
+- Xtrackers EUR Overnight (XEON): 151,0000 € (03.12) · zi +0,01% · 7 zile +0,05% · 30 zile +0,21%
+  Randament anualizat pe ultimele 30 de zile: ~2,61%
+
+
+DOBÂNZI DE REFERINȚĂ ÎN EUR
+- Rata facilității de depozit BCE: 2,50% (03.12) · zi – · 7 zile 0,00 pp · 30 zile 0,00 pp
+  Ultima schimbare: 16.09.2026, de la 2,25% la 2,50%
+- €STR (dobânda overnight în EUR): 2,444% (01.12) · zi – · 7 zile 0,00 pp · 30 zile 0,00 pp
+
+
+ȘTIRI CARE AU CONTAT
+- Ultima ediție Fidelis din acest an, din 5 decembrie, cu dobânzi neimpozabile de până la 7,55% (actualdecluj.ro, 05.12.2026)
+  Tranșa în euro oferă până la 6,20% pe 10 ani, neimpozabil — o alternativă la depozite pentru cine ține sume în euro.
+  https://actualdecluj.ro/?p=281820
+- Wall Street Bets Big On A Softer Fed As AI Frenzy Reignites (IBTimes)
+  Șansele de reducere a dobânzii Fed susțin bursele americane, relevant pentru cine ține ETF-uri pe S&P 500 și Nasdaq-100 în euro.
+  https://www.ibtimes.com/wall-street-bets-big-softer-fed-ai-frenzy-reignites-3791086
+- Isărescu, despre cursul leu-euro: Îl lăsăm să fie mai flexibil. Plutește cam pe unde trebuie (spotmedia.ro)
+  Guvernatorul BNR confirmă o zonă de stabilitate relativă a leului, utilă pentru cine evaluează momentul unei conversii euro-lei.
+  https://spotmedia.ro/stiri/economie/isarescu-despre-cursul-leu-euro-il-lasam-sa-fie-mai-flexibil-pluteste-cam-pe-unde-trebuie
+- BNR atenționează: Riscurile la adresa ratei de schimb a leului rămân ridicate (Profit.ro)
+  Deficitul bugetar continuă să fie un risc pentru stabilitatea leului, un factor de urmărit pentru cine ține sume în euro ca protecție.
+  https://profit.ro/stiri/economie/bnr-atentioneaza-riscurile-la-adresa-ratei-de-schimb-a-leului-raman-ridicate-22459243
+- Ce se întâmplă cu leul în 2026 (wall-street.ro)
+  Analiștii văd o depreciere graduală, nu bruscă, a leului în 2026, context util pentru decizia de a schimba acum sau mai târziu.
+  https://www.wall-street.ro/articol/economie-and-finante/ce-se-intampla-cu-leul-in-2026.html
+- Stocks Climb on Fed Rate Cut Optimism (Nasdaq.com)
+  Optimismul privind o dobândă Fed mai mică susține și cursul euro-dolar, relevant pentru puterea de cumpărare a economiilor în euro.
+  https://www.nasdaq.com/articles/stocks-climb-fed-rate-cut-optimism
+
+--
+Surse eșuate azi: ecb-dfr, ecb-estr.
+Informativ, nu este consultanță de investiții. Verifică la sursă înainte să decizi.
+Generat automat de finance-digest: https://github.com/teodorio95-portofolio/finance-digest/tree/data/digests
