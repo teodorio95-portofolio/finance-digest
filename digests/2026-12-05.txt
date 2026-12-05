@@ -1,0 +1,68 @@
+BANI ÎN EURO · curs, ETF-uri, dobânzi
+Sâmbătă, 5 decembrie 2026
+3 mișcări notabile
+
+PE SCURT
+- Bursele americane au scăzut puternic pe 4 decembrie din cauza vânzării masive a acțiunilor AI (Nvidia, AMD) și a unui raport de angajare sub așteptări; SXR8 și SXRV au urmat scăderea.
+- Leul rămâne stabil față de euro, dar dolarul s-a întărit global pe fondul diferenței de politică monetară Fed-BCE, ceea ce a împins cursul USD/RON în sus.
+- BCE ar putea clarifica în decembrie direcția dobânzilor; randamentul cash-ului în euro (XEON) rămâne aproape de nivelul actual al BCE, 2,5%.
+
+CURS VALUTAR
+- EUR/RON: 5,3489 (04.12) · zi +0,13% · 7 zile +0,10% · 30 zile +0,09%
+  De ce: Cursul euro-leu rămâne aproape neschimbat, BNR continuând să mențină leul într-o bandă strânsă, în ciuda presiunii din ieșirile de valută și a deficitului bugetar ridicat.
+    https://www.zf.ro/opinii/curs-rezerve-valutare-bnr-presiune-iesiri-valuta-mari-intrarile-dobanzi-crestere-piete-tensionate-primul-test-guvernului-luca-niculescu-psd-presedintelui-nicusor-dan-iesirea-imediata-finantelor-23272176
+- USD/RON: 4,9545 (04.12) · zi +0,44% · 7 zile +1,65% · 30 zile +4,27%
+  De ce: Leul rămâne relativ stabil față de euro, dar dolarul s-a întărit global pe fondul diferenței de dobânzi Fed-BCE, ceea ce a împins cursul USD/RON în sus — o mișcare venită din piața valutară globală, nu din leu.
+    https://www.forex.com/en-us/news-and-analysis/euro-2026-outlook-eur-usd-bulls-look-to-reset-multi-year-rally-as-monetary-policy-diverges-fundamental-12-31-2025/
+- EUR/USD: 1,0801 (04.12) · zi −0,24% · 7 zile −1,42% · 30 zile −4,14%
+  De ce: Euro continuă să se deprecieze față de dolar, pe fondul diferenței de politică monetară dintre Fed și BCE, dolarul fiind susținut de perspectiva unor dobânzi americane mai ridicate pentru mai mult timp.
+    https://www.forex.com/en-us/news-and-analysis/euro-2026-outlook-eur-usd-bulls-look-to-reset-multi-year-rally-as-monetary-policy-diverges-fundamental-12-31-2025/
+
+
+ETF-URI (UCITS în EUR; SPY și QQQ nu se vând retailului din UE, SXR8 și SXRV urmăresc aceiași indici)
+- iShares Core S&P 500 (SXR8): 730,56 € (04.12) · zi −1,24% · 7 zile +1,56% · 30 zile −0,81%
+  7 zile: S&P 500 în USD +0,11%, efectul cursului EUR/USD +1,44% (aproximativ)
+  30 zile: S&P 500 în USD −4,91%, efectul cursului EUR/USD +4,31% (aproximativ)
+  De ce: Scăderea de azi reflectă vânzarea masivă a acțiunilor americane legate de inteligența artificială (Nvidia, AMD), pe fondul îngrijorărilor privind veniturile OpenAI și al unui raport de angajare din SUA sub așteptări. Pe 30 de zile, S&P 500 a scăzut aproape 5% în dolari, dar slăbirea euro a compensat cea mai mare parte din pierdere, astfel că SXR8 a cedat doar 0,8% în euro.
+    https://www.fool.com/coverage/stock-market-today/2026/12/04/stock-market-midday-dec-4-nasdaq-plunges-nearly-2-as-nvidia-and-amd-lead-ai-sell-off/
+- iShares Nasdaq 100 (SXRV): 1.434,20 € (04.12) · zi −2,48% · 7 zile +2,31% · 30 zile −1,10%
+  7 zile: Nasdaq-100 în USD +0,86%, efectul cursului EUR/USD +1,44% (aproximativ)
+  30 zile: Nasdaq-100 în USD −5,19%, efectul cursului EUR/USD +4,31% (aproximativ)
+  De ce: Nasdaq-100 a fost mai afectat decât S&P 500, cu acțiunile de semiconductori (Nvidia, AMD) în prima linie a corecției legate de AI, pe fondul unui raport de angajare american sub așteptări. Pe 30 de zile, indicele a scăzut peste 5% în dolari, dar deprecierea euro a redus pierderea SXRV în euro la circa 1,1%.
+    https://www.fool.com/coverage/stock-market-today/2026/12/04/stock-market-midday-dec-4-nasdaq-plunges-nearly-2-as-nvidia-and-amd-lead-ai-sell-off/
+- Vanguard FTSE All-World (VWCE): 168,92 € (04.12) · zi −1,09% · 7 zile +2,20% · 30 zile −0,02%
+  De ce: Scăderea de azi este în linie cu retragerea bursei americane, care domină indicele global, pe fondul aceleiași corecții a acțiunilor legate de inteligența artificială și a unui raport de angajare SUA sub așteptări.
+    https://sg.finance.yahoo.com/news/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html
+- Xtrackers EUR Overnight (XEON): 151,0200 € (04.12) · zi +0,01% · 7 zile +0,06% · 30 zile +0,22%
+  Randament anualizat pe ultimele 30 de zile: ~2,70%
+
+
+DOBÂNZI DE REFERINȚĂ ÎN EUR
+- Rata facilității de depozit BCE: 2,50% (05.12) · zi 0,00 pp · 7 zile 0,00 pp · 30 zile 0,00 pp
+  Ultima schimbare: 16.09.2026, de la 2,25% la 2,50%
+- €STR (dobânda overnight în EUR): 2,445% (03.12) · zi 0,00 pp · 7 zile 0,00 pp · 30 zile 0,00 pp
+
+
+ȘTIRI CARE AU CONTAT
+- Stock Market Midday, Dec. 4: Nasdaq Plunges Nearly 2% as Nvidia and AMD Lead AI Sell-Off (The Motley Fool, 04.12.2026)
+  Explică scăderea indicilor americani care au dus la scăderea SXR8 și SXRV în euro.
+  https://www.fool.com/coverage/stock-market-today/2026/12/04/stock-market-midday-dec-4-nasdaq-plunges-nearly-2-as-nvidia-and-amd-lead-ai-sell-off/
+- Stock market today: Dow, S&P 500, Nasdaq sink as AI sell-off deepens, bitcoin falls below $50K (Yahoo Finance, 04.12.2026)
+  Raportul de angajare slab din SUA și îngrijorările privind veniturile OpenAI au adâncit corecția bursieră.
+  https://sg.finance.yahoo.com/news/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html
+- Curs, rezerve valutare BNR: presiune, ieșiri de valută mari, intrările de dobânzi în creștere (Ziarul Financiar)
+  Deficitul bugetar și presiunea pe rezervele BNR rămân principalul risc pentru stabilitatea leului.
+  https://www.zf.ro/opinii/curs-rezerve-valutare-bnr-presiune-iesiri-valuta-mari-intrarile-dobanzi-crestere-piete-tensionate-primul-test-guvernului-luca-niculescu-psd-presedintelui-nicusor-dan-iesirea-imediata-finantelor-23272176
+- Ministerul Finanțelor derulează în perioada 6-13 noiembrie cea de-a unsprezecea ofertă pentru vânzarea de titluri de stat Fidelis din acest… (Bursa de Valori București, 06.11.2026)
+  Cea mai recentă ofertă Fidelis, inclusiv emisiuni în euro, utilă ca alternativă la depozite pentru un deținător de euro.
+  https://m.bvb.ro/AboutUs/MediaCenter/PressItem/Ministerul-Finantelor-deruleaza-in-perioada-6-13-noiembrie-cea-de-a-unsprezecea-oferta-pentru-vanzarea-de-titluri-de-stat-Fidelis-din-acest-an/6482
+- Euro 2026 Outlook: EUR/USD Bulls Look to Reset Multi-Year Rally as Monetary Policy Diverges (Forex.com, 31.12.2025)
+  Divergența de politică monetară Fed-BCE rămâne motorul principal al slăbirii euro față de dolar.
+  https://www.forex.com/en-us/news-and-analysis/euro-2026-outlook-eur-usd-bulls-look-to-reset-multi-year-rally-as-monetary-policy-diverges-fundamental-12-31-2025/
+- Is the ECB Done Cutting Interest Rates? (Morningstar)
+  Decizia BCE din decembrie influențează randamentele cash-ului în euro (XEON) și ale depozitelor.
+  https://global.morningstar.com/en-gb/economy/is-ecb-done-cutting-rates-what-expect-december-2026
+
+--
+Informativ, nu este consultanță de investiții. Verifică la sursă înainte să decizi.
+Generat automat de finance-digest: https://github.com/teodorio95-portofolio/finance-digest/tree/data/digests
