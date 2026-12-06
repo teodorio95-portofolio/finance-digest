@@ -1,0 +1,74 @@
+BANI ÎN EURO · rezumatul săptămânii
+Duminică, 6 decembrie 2026
+2 mișcări notabile
+
+PE SCURT
+- Dolarul s-a întărit la nivel global (Fed mai degrabă „dură” decât se anticipa), nu leul s-a mișcat: euro-leu a rămas aproape neschimbat.
+- Acțiunile americane (deci SXR8, SXRV) au fost presate de scăderi la titlurile AI, dar valoarea lor în euro a fost susținută de dolarul mai tare.
+- BCE ține dobânda de depozit la 2,5%, fără schimbare în ultima săptămână — cash-ul în euro (XEON) continuă să dea un randament stabil.
+
+CURS VALUTAR
+- EUR/RON: 5,3489 (04.12) · zi +0,13% · 7 zile +0,10% · 30 zile +0,09% · 90 zile +1,84%
+- USD/RON: 4,9545 (04.12) · zi +0,44% · 7 zile +1,65% · 30 zile +4,27% · 90 zile +9,62%
+  De ce: Creșterea USD/RON vine din întărirea generală a dolarului, nu dintr-o mișcare a leului: piețele americane au reevaluat politica Fed, cu semnale mai puțin pregătite pentru relaxare (posibile majorări discutate pentru 2027). Euro-leu a rămas aproape neschimbat în aceeași perioadă, ceea ce confirmă că mișcarea e pe partea dolarului.
+    https://www.kitco.com/news/off-the-wire/2026-12-04/wall-st-week-ahead-fed-interest-rate-outlook-set-test-us-stock-markets
+- EUR/USD: 1,0801 (04.12) · zi −0,24% · 7 zile −1,42% · 30 zile −4,14% · 90 zile −7,06%
+  De ce: Euro s-a depreciat față de dolar pe fondul recalibrării piețelor privind politica Fed, descrisă ca mai degrabă restrictivă, cu discuții despre posibile majorări de dobândă în 2027, nu reduceri.
+    https://www.kitco.com/news/off-the-wire/2026-12-04/wall-st-week-ahead-fed-interest-rate-outlook-set-test-us-stock-markets
+
+
+ETF-URI (UCITS în EUR; SPY și QQQ nu se vând retailului din UE, SXR8 și SXRV urmăresc aceiași indici)
+- iShares Core S&P 500 (SXR8): 730,56 € (04.12) · zi −1,24% · 7 zile +1,56% · 30 zile −0,81% · 90 zile +2,04%
+  7 zile: S&P 500 în USD +0,11%, efectul cursului EUR/USD +1,44% (aproximativ)
+  30 zile: S&P 500 în USD −4,91%, efectul cursului EUR/USD +4,31% (aproximativ)
+- iShares Nasdaq 100 (SXRV): 1.434,20 € (04.12) · zi −2,48% · 7 zile +2,31% · 30 zile −1,10% · 90 zile −1,79%
+  7 zile: Nasdaq-100 în USD +0,86%, efectul cursului EUR/USD +1,44% (aproximativ)
+  30 zile: Nasdaq-100 în USD −5,19%, efectul cursului EUR/USD +4,31% (aproximativ)
+- Vanguard FTSE All-World (VWCE): 168,92 € (04.12) · zi −1,09% · 7 zile +2,20% · 30 zile −0,02% · 90 zile +0,80%
+- Xtrackers EUR Overnight (XEON): 151,0200 € (04.12) · zi +0,01% · 7 zile +0,06% · 30 zile +0,22% · 90 zile +0,62%
+  Randament anualizat pe ultimele 30 de zile: ~2,70%
+
+
+DOBÂNZI DE REFERINȚĂ ÎN EUR
+- Rata facilității de depozit BCE: 2,50% (05.12) · zi – · 7 zile 0,00 pp · 30 zile 0,00 pp · 90 zile +0,25 pp
+  Ultima schimbare: 16.09.2026, de la 2,25% la 2,50%
+- €STR (dobânda overnight în EUR): 2,445% (03.12) · zi – · 7 zile 0,00 pp · 30 zile 0,00 pp · 90 zile +0,26 pp
+
+
+CELE MAI BUNE OFERTE ACTIVE (EUR ÎNTÂI)
+- Exim Banca Românească · Depozit la termen EUR 12 luni (SuperEuro): 3,50% pe an · depozit la termen · 1 an · EUR · subscriere până la 31.12.2026
+  https://www.economica.net/?p=991475
+- TechVentures Bank · Depozit la termen EUR 12 luni: 2,65% pe an · depozit la termen · 1 an · EUR
+  https://financer.ro/investitii/depozite-bancare/
+- Revolut · Instant Access Savings EUR (plan Plus): 2,50% pe an · cont de economii · la vedere · EUR
+  https://www.revolut.com/ro-RO/legal/pre-contractual-information-instant-access-savings-account/
+- Trade Republic · Interest on cash EUR: 2,50% pe an · cont de economii · la vedere · EUR
+  https://www.traderepublic.com/interest
+- TechVentures Bank · Depozit la termen EUR 6 luni: 2,30% pe an · depozit la termen · 6 luni · EUR
+  https://financer.ro/investitii/depozite-bancare/
+- Patria Bank · Depozit la termen EUR 12 luni: 2,20% pe an · depozit la termen · 1 an · EUR
+  https://financer.ro/investitii/depozite-bancare/
+- Intesa Sanpaolo · Depozit la termen EUR 12 luni: 2,15% pe an · depozit la termen · 1 an · EUR
+  https://financer.ro/investitii/depozite-bancare/
+- ProCredit Bank · Depozit la termen EUR 12 luni: 2,10% pe an · depozit la termen · 1 an · EUR
+  https://financer.ro/investitii/depozite-bancare/
+- UniCredit Bank · Depozit la termen EUR 12 luni: 2,10% pe an · depozit la termen · 1 an · EUR
+  https://financer.ro/investitii/depozite-bancare/
+- Banca Transilvania · Depozit la termen EUR 36 luni: 2,00% pe an · depozit la termen · 3 ani · EUR
+  https://financer.ro/investitii/depozite-bancare/
+
+ȘTIRI CARE AU CONTAT
+- Wall St Week Ahead: Fed interest rate outlook set to test US stock market's rebound (Kitco, 04.12.2026)
+  S&P 500 și Nasdaq (deci SXR8, SXRV) sunt presate de scăderi la acțiunile legate de AI și de un ton Fed mai puțin relaxat pentru 2027.
+  https://www.kitco.com/news/off-the-wire/2026-12-04/wall-st-week-ahead-fed-interest-rate-outlook-set-test-us-stock-markets
+- Ministry of Finance launches new Fidelis issue with up to 7.50% tax-free interest rates (stiripesurse.ro)
+  O nouă emisiune Fidelis cu dobânzi scutite de impozit e o alternativă directă pentru cineva care ține euro și compară cu depozitele sau ETF-urile.
+  https://www.stiripesurse.ro/ministry-of-finance-launches-new-fidelis-issue-with-up-to-750-tax-free-interest-rates_3917361
+- S&P affirms Romania's BBB-/A-3 ratings, outlook negative (Agerpres, 03.10.2026)
+  Perspectiva negativă de la toate cele trei agenții de rating e un risc de fond pentru stabilitatea leului, chiar dacă nu a mișcat cursul în această săptămână.
+  https://agerpres.ro/english/2026/10/03/standard-poor-s-affirms-romania-bbb--a-3-ratings-outlook-negative--1599689
+
+--
+Surse eșuate azi: ecb-dfr, ecb-estr.
+Informativ, nu este consultanță de investiții. Verifică la sursă înainte să decizi.
+Generat automat de finance-digest: https://github.com/teodorio95-portofolio/finance-digest/tree/data/digests
