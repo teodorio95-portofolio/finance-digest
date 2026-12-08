@@ -1,0 +1,651 @@
+{
+ "subject": "Bani în euro 08.12: EUR/RON 5,3477 (−0,02%) · S&P 500 −1,71% · Nasdaq −2,41%",
+ "tldr": [
+  "Acțiunile americane au scăzut puternic vineri (Nvidia, OpenAI), iar efectul s-a resimțit luni și asupra SXR8, SXRV și VWCE.",
+  "Dolarul s-a depreciat după un raport slab al pieței muncii din SUA, care a crescut șansele unei reduceri de dobândă a Fed pe 9-10 decembrie; leul rămâne stabil față de euro.",
+  "Rata BCE la facilitatea de depozit rămâne neschimbată la 2,50%, fără noutăți azi pentru Fidelis/Tezaur sau depozite în euro."
+ ],
+ "report": {
+  "date": "2026-12-08",
+  "mode": "daily",
+  "rows": [
+   {
+    "id": "EURRON",
+    "label": "EUR/RON",
+    "kind": "fx",
+    "currency": "RON",
+    "decimals": 4,
+    "note": "curs BNR",
+    "us_index": null,
+    "date": "2026-12-07",
+    "value": 5.3477,
+    "fresh": true,
+    "day": -0.02243451924696105,
+    "changes": {
+     "7": 0.08047310701051469,
+     "30": 0.12919412822050003
+    },
+    "notable": false
+   },
+   {
+    "id": "USDRON",
+    "label": "USD/RON",
+    "kind": "fx",
+    "currency": "RON",
+    "decimals": 4,
+    "note": "curs BNR",
+    "us_index": null,
+    "date": "2026-12-07",
+    "value": 4.9215,
+    "fresh": true,
+    "day": -0.6660611565243779,
+    "changes": {
+     "7": 0.9683441724965602,
+     "30": 2.971022073438645
+    },
+    "notable": true
+   },
+   {
+    "id": "EURUSD",
+    "label": "EUR/USD",
+    "kind": "fx",
+    "currency": "USD",
+    "decimals": 4,
+    "note": "curs de referință BCE",
+    "us_index": null,
+    "date": "2026-12-07",
+    "value": 1.0865,
+    "fresh": true,
+    "day": 0.5925377279881516,
+    "changes": {
+     "7": -0.26620157885073326,
+     "30": -2.6869682042095833
+    },
+    "notable": true
+   },
+   {
+    "id": "SXR8",
+    "label": "iShares Core S&P 500 (SXR8)",
+    "kind": "etf",
+    "currency": "EUR",
+    "decimals": 2,
+    "note": "S&P 500 ca SPY, UCITS, în EUR pe Xetra",
+    "us_index": "S&P 500",
+    "date": "2026-12-07",
+    "value": 717.52,
+    "fresh": true,
+    "day": -1.7082425786654643,
+    "changes": {
+     "7": -1.4666300466904758,
+     "30": 0.6141851529853914
+    },
+    "split": {
+     "7": {
+      "usd": -1.7289274332010218,
+      "fx": 0.2669121030832944
+     },
+     "30": {
+      "usd": -2.089286010999891,
+      "fx": 2.7611596870685817
+     }
+    },
+    "notable": true
+   },
+   {
+    "id": "SXRV",
+    "label": "iShares Nasdaq 100 (SXRV)",
+    "kind": "etf",
+    "currency": "EUR",
+    "decimals": 2,
+    "note": "Nasdaq-100 ca QQQ, UCITS, în EUR pe Xetra",
+    "us_index": "Nasdaq-100",
+    "date": "2026-12-07",
+    "value": 1396.8,
+    "fresh": true,
+    "day": -2.4124415753180584,
+    "changes": {
+     "7": -2.1656907516880097,
+     "30": 0.5695195443843559
+    },
+    "split": {
+     "7": {
+      "usd": -2.426127227564734,
+      "fx": 0.2669121030832944
+     },
+     "30": {
+      "usd": -2.1327514688995963,
+      "fx": 2.7611596870685817
+     }
+    },
+    "notable": true
+   },
+   {
+    "id": "VWCE",
+    "label": "Vanguard FTSE All-World (VWCE)",
+    "kind": "etf",
+    "currency": "EUR",
+    "decimals": 2,
+    "note": "acțiuni globale, UCITS, în EUR pe Xetra",
+    "us_index": null,
+    "date": "2026-12-07",
+    "value": 166.26,
+    "fresh": true,
+    "day": -1.533905833580107,
+    "changes": {
+     "7": -0.8764085136827027,
+     "30": 1.1806231742940598
+    },
+    "notable": true
+   },
+   {
+    "id": "XEON",
+    "label": "Xtrackers EUR Overnight (XEON)",
+    "kind": "etf",
+    "currency": "EUR",
+    "decimals": 4,
+    "note": "cash în EUR, randament aproape de €STR",
+    "us_index": null,
+    "date": "2026-12-07",
+    "value": 151.01,
+    "fresh": true,
+    "day": 0.0066225165562761035,
+    "changes": {
+     "7": 0.0331213566507671,
+     "30": 0.1990577931125781
+    },
+    "yield_30d": 2.369041694907592,
+    "notable": false
+   },
+   {
+    "id": "DFR",
+    "label": "Rata facilității de depozit BCE",
+    "kind": "rate",
+    "currency": null,
+    "decimals": 2,
+    "note": null,
+    "us_index": null,
+    "date": "2026-12-05",
+    "value": 2.5,
+    "fresh": false,
+    "day": null,
+    "changes": {
+     "7": 0.0,
+     "30": 0.0
+    },
+    "last_change": {
+     "date": "2026-09-16",
+     "old": 2.25,
+     "new": 2.5
+    },
+    "notable": false
+   },
+   {
+    "id": "ESTR",
+    "label": "€STR (dobânda overnight în EUR)",
+    "kind": "rate",
+    "currency": null,
+    "decimals": 3,
+    "note": null,
+    "us_index": null,
+    "date": "2026-12-03",
+    "value": 2.445,
+    "fresh": false,
+    "day": null,
+    "changes": {
+     "7": 0.0009999999999998899,
+     "30": 0.0019999999999997797
+    },
+    "notable": false
+   }
+  ],
+  "failed": [
+   {
+    "source": "ecb-dfr",
+    "error": "HTTPStatusError: Server error '503 Service Temporarily Unavailable' for url 'https://data-api.ecb.europa.eu/service/data/FM/D.U2.EUR.4F.KR.DFR.LEV?lastNObservations=400&format=csvdata'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503",
+    "streak": 2
+   },
+   {
+    "source": "ecb-estr",
+    "error": "HTTPStatusError: Server error '503 Service Temporarily Unavailable' for url 'https://data-api.ecb.europa.eu/service/data/EST/B.EU000A2X2A25.WT?lastNObservations=400&format=csvdata'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503",
+    "streak": 2
+   }
+  ],
+  "alerts": [],
+  "offers_new": [],
+  "offers_active": [
+   {
+    "key": "depozit|eximbancaromaneasca|EUR|12",
+    "conditions": "Depozit minim 150 EUR, dobândă fixă plătită la scadență, fără reînnoire automată; impozitul de 10% pe dobândă se reține la sursă.",
+    "currency": "EUR",
+    "first_seen": "2026-11-06",
+    "issuer": "Exim Banca Românească",
+    "kind": "depozit",
+    "last_seen": "2026-12-08",
+    "min_amount": "150 EUR",
+    "product": "Depozit la termen EUR 12 luni (SuperEuro)",
+    "rate_pct": 3.5,
+    "source_date": "2026-11-02",
+    "term_months": 12,
+    "url": "https://www.economica.net/?p=991475",
+    "valid_until": "2026-12-31"
+   },
+   {
+    "key": "depozit|techventuresbank|EUR|12",
+    "conditions": "Impozit de 10% pe dobândă, reținut la sursă.",
+    "currency": "EUR",
+    "first_seen": "2026-10-31",
+    "issuer": "TechVentures Bank",
+    "kind": "depozit",
+    "last_seen": "2026-12-08",
+    "min_amount": null,
+    "product": "Depozit la termen EUR 12 luni",
+    "rate_pct": 2.65,
+    "source_date": null,
+    "term_months": 12,
+    "url": "https://financer.ro/investitii/depozite-bancare/",
+    "valid_until": null
+   },
+   {
+    "key": "economii|revolut|EUR|0",
+    "conditions": null,
+    "currency": "EUR",
+    "first_seen": "2026-10-22",
+    "issuer": "Revolut",
+    "kind": "economii",
+    "last_seen": "2026-12-06",
+    "min_amount": null,
+    "product": "Instant Access Savings EUR (plan Plus)",
+    "rate_pct": 2.5,
+    "source_date": null,
+    "term_months": 0,
+    "url": "https://www.revolut.com/ro-RO/legal/pre-contractual-information-instant-access-savings-account/",
+    "valid_until": null
+   },
+   {
+    "key": "economii|traderepublic|EUR|0",
+    "conditions": null,
+    "currency": "EUR",
+    "first_seen": "2026-10-27",
+    "issuer": "Trade Republic",
+    "kind": "economii",
+    "last_seen": "2026-12-06",
+    "min_amount": null,
+    "product": "Interest on cash EUR",
+    "rate_pct": 2.5,
+    "source_date": null,
+    "term_months": 0,
+    "url": "https://www.traderepublic.com/interest",
+    "valid_until": null
+   },
+   {
+    "key": "depozit|techventuresbank|EUR|6",
+    "conditions": "Impozit de 10% pe dobândă, reținut la sursă.",
+    "currency": "EUR",
+    "first_seen": "2026-10-31",
+    "issuer": "TechVentures Bank",
+    "kind": "depozit",
+    "last_seen": "2026-12-08",
+    "min_amount": null,
+    "product": "Depozit la termen EUR 6 luni",
+    "rate_pct": 2.3,
+    "source_date": null,
+    "term_months": 6,
+    "url": "https://financer.ro/investitii/depozite-bancare/",
+    "valid_until": null
+   },
+   {
+    "key": "depozit|patriabank|EUR|12",
+    "conditions": "Impozit de 10% pe dobândă, reținut la sursă.",
+    "currency": "EUR",
+    "first_seen": "2026-10-21",
+    "issuer": "Patria Bank",
+    "kind": "depozit",
+    "last_seen": "2026-12-08",
+    "min_amount": null,
+    "product": "Depozit la termen EUR 12 luni",
+    "rate_pct": 2.2,
+    "source_date": null,
+    "term_months": 12,
+    "url": "https://financer.ro/investitii/depozite-bancare/",
+    "valid_until": null
+   },
+   {
+    "key": "depozit|intesasanpaolo|EUR|12",
+    "conditions": "Impozit de 10% pe dobândă, reținut la sursă.",
+    "currency": "EUR",
+    "first_seen": "2026-10-25",
+    "history": [
+     {
+      "date": "2026-11-01",
+      "new": 2.15,
+      "old": 1.9
+     }
+    ],
+    "issuer": "Intesa Sanpaolo",
+    "kind": "depozit",
+    "last_seen": "2026-12-08",
+    "min_amount": null,
+    "product": "Depozit la termen EUR 12 luni",
+    "rate_pct": 2.15,
+    "source_date": null,
+    "term_months": 12,
+    "url": "https://financer.ro/investitii/depozite-bancare/",
+    "valid_until": null
+   },
+   {
+    "key": "depozit|procreditbank|EUR|12",
+    "conditions": "Impozit de 10% pe dobândă, reținut la sursă.",
+    "currency": "EUR",
+    "first_seen": "2026-10-21",
+    "issuer": "ProCredit Bank",
+    "kind": "depozit",
+    "last_seen": "2026-12-08",
+    "min_amount": null,
+    "product": "Depozit la termen EUR 12 luni",
+    "rate_pct": 2.1,
+    "source_date": null,
+    "term_months": 12,
+    "url": "https://financer.ro/investitii/depozite-bancare/",
+    "valid_until": null
+   },
+   {
+    "key": "depozit|unicreditbank|EUR|12",
+    "conditions": "Impozit de 10% pe dobândă, reținut la sursă.",
+    "currency": "EUR",
+    "first_seen": "2026-10-20",
+    "issuer": "UniCredit Bank",
+    "kind": "depozit",
+    "last_seen": "2026-12-08",
+    "min_amount": null,
+    "product": "Depozit la termen EUR 12 luni",
+    "rate_pct": 2.1,
+    "source_date": null,
+    "term_months": 12,
+    "url": "https://financer.ro/investitii/depozite-bancare/",
+    "valid_until": null
+   },
+   {
+    "key": "depozit|bancatransilvania|EUR|36",
+    "conditions": "Impozit de 10% pe dobândă, reținut la sursă.",
+    "currency": "EUR",
+    "first_seen": "2026-11-26",
+    "issuer": "Banca Transilvania",
+    "kind": "depozit",
+    "last_seen": "2026-12-08",
+    "min_amount": null,
+    "product": "Depozit la termen EUR 36 luni",
+    "rate_pct": 2.0,
+    "source_date": null,
+    "term_months": 36,
+    "url": "https://financer.ro/investitii/depozite-bancare/",
+    "valid_until": null
+   },
+   {
+    "key": "depozit|librainternetbank|EUR|12",
+    "conditions": "Impozit de 10% pe dobândă, reținut la sursă.",
+    "currency": "EUR",
+    "first_seen": "2026-10-21",
+    "issuer": "Libra Internet Bank",
+    "kind": "depozit",
+    "last_seen": "2026-12-08",
+    "min_amount": null,
+    "product": "Depozit la termen EUR 12 luni",
+    "rate_pct": 2.0,
+    "source_date": null,
+    "term_months": 12,
+    "url": "https://financer.ro/investitii/depozite-bancare/",
+    "valid_until": null
+   },
+   {
+    "key": "depozit|unicreditbank|EUR|6",
+    "conditions": "Impozit de 10% pe dobândă, reținut la sursă.",
+    "currency": "EUR",
+    "first_seen": "2026-10-20",
+    "issuer": "UniCredit Bank",
+    "kind": "depozit",
+    "last_seen": "2026-12-08",
+    "min_amount": null,
+    "product": "Depozit la termen EUR 6 luni",
+    "rate_pct": 2.0,
+    "source_date": null,
+    "term_months": 6,
+    "url": "https://financer.ro/investitii/depozite-bancare/",
+    "valid_until": null
+   },
+   {
+    "key": "depozit|vistabank|EUR|12",
+    "conditions": null,
+    "currency": "EUR",
+    "first_seen": "2026-11-08",
+    "issuer": "Vista Bank",
+    "kind": "depozit",
+    "last_seen": "2026-12-06",
+    "min_amount": null,
+    "product": "Depozit la termen EUR 12 luni",
+    "rate_pct": 2.0,
+    "source_date": null,
+    "term_months": 12,
+    "url": "https://vistabank.ro/en/individuals/deposits",
+    "valid_until": null
+   },
+   {
+    "key": "depozit|intesasanpaolobank|EUR|12",
+    "conditions": null,
+    "currency": "EUR",
+    "first_seen": "2026-10-17",
+    "issuer": "Intesa Sanpaolo Bank",
+    "kind": "depozit",
+    "last_seen": "2026-12-06",
+    "min_amount": null,
+    "product": "Depozit la termen EUR 12 luni",
+    "rate_pct": 1.9,
+    "source_date": "2026-07-01",
+    "term_months": 12,
+    "url": "https://www.intesasanpaolobank.ro/document/documents/ISPROMANIA/tarife-comisioane/Dobanzi-produse-de-economisire-01.07.2026.pdf",
+    "valid_until": null
+   },
+   {
+    "key": "depozit|librainternetbank|EUR|6",
+    "conditions": "Impozit de 10% pe dobândă, reținut la sursă.",
+    "currency": "EUR",
+    "first_seen": "2026-10-28",
+    "issuer": "Libra Internet Bank",
+    "kind": "depozit",
+    "last_seen": "2026-12-08",
+    "min_amount": null,
+    "product": "Depozit la termen EUR 6 luni",
+    "rate_pct": 1.8,
+    "source_date": null,
+    "term_months": 6,
+    "url": "https://financer.ro/investitii/depozite-bancare/",
+    "valid_until": null
+   },
+   {
+    "key": "depozit|patriabank|EUR|6",
+    "conditions": "Impozit de 10% pe dobândă, reținut la sursă.",
+    "currency": "EUR",
+    "first_seen": "2026-10-23",
+    "issuer": "Patria Bank",
+    "kind": "depozit",
+    "last_seen": "2026-12-08",
+    "min_amount": null,
+    "product": "Depozit la termen EUR 6 luni",
+    "rate_pct": 1.8,
+    "source_date": null,
+    "term_months": 6,
+    "url": "https://financer.ro/investitii/depozite-bancare/",
+    "valid_until": null
+   },
+   {
+    "key": "depozit|procreditbank|EUR|6",
+    "conditions": "Impozit de 10% pe dobândă, reținut la sursă.",
+    "currency": "EUR",
+    "first_seen": "2026-10-28",
+    "issuer": "ProCredit Bank",
+    "kind": "depozit",
+    "last_seen": "2026-12-08",
+    "min_amount": null,
+    "product": "Depozit la termen EUR 6 luni",
+    "rate_pct": 1.8,
+    "source_date": null,
+    "term_months": 6,
+    "url": "https://financer.ro/investitii/depozite-bancare/",
+    "valid_until": null
+   },
+   {
+    "key": "depozit|intesasanpaolo|EUR|6",
+    "conditions": "Impozit de 10% pe dobândă, reținut la sursă.",
+    "currency": "EUR",
+    "first_seen": "2026-10-25",
+    "history": [
+     {
+      "date": "2026-11-01",
+      "new": 1.75,
+      "old": 1.65
+     }
+    ],
+    "issuer": "Intesa Sanpaolo",
+    "kind": "depozit",
+    "last_seen": "2026-12-08",
+    "min_amount": null,
+    "product": "Depozit la termen EUR 6 luni",
+    "rate_pct": 1.75,
+    "source_date": null,
+    "term_months": 6,
+    "url": "https://financer.ro/investitii/depozite-bancare/",
+    "valid_until": null
+   },
+   {
+    "key": "depozit|bancatransilvania|EUR|12",
+    "conditions": "Impozit de 10% pe dobândă, reținut la sursă.",
+    "currency": "EUR",
+    "first_seen": "2026-10-21",
+    "history": [
+     {
+      "date": "2026-11-03",
+      "new": 2.65,
+      "old": 1.5
+     },
+     {
+      "date": "2026-11-04",
+      "new": 1.5,
+      "old": 2.65
+     }
+    ],
+    "issuer": "Banca Transilvania",
+    "kind": "depozit",
+    "last_seen": "2026-12-08",
+    "min_amount": null,
+    "product": "Depozit la termen EUR 12 luni",
+    "rate_pct": 1.5,
+    "source_date": null,
+    "term_months": 12,
+    "url": "https://financer.ro/investitii/depozite-bancare/",
+    "valid_until": null
+   },
+   {
+    "key": "depozit|bcr|EUR|12",
+    "conditions": "Impozit de 10% pe dobândă, reținut la sursă.",
+    "currency": "EUR",
+    "first_seen": "2026-10-20",
+    "issuer": "BCR",
+    "kind": "depozit",
+    "last_seen": "2026-12-08",
+    "min_amount": null,
+    "product": "Depozit la termen EUR 12 luni",
+    "rate_pct": 1.5,
+    "source_date": null,
+    "term_months": 12,
+    "url": "https://financer.ro/investitii/depozite-bancare/",
+    "valid_until": null
+   },
+   {
+    "key": "depozit|saltbank|EUR|12",
+    "conditions": "Depozit minim 200 EUR; listă de dobânzi valabilă din 12 februarie 2026; impozit de 10% pe dobândă, reținut la sursă.",
+    "currency": "EUR",
+    "first_seen": "2026-10-20",
+    "issuer": "Salt Bank",
+    "kind": "depozit",
+    "last_seen": "2026-12-08",
+    "min_amount": "200 EUR",
+    "product": "Depozit la termen EUR 12 luni",
+    "rate_pct": 1.4,
+    "source_date": "2026-02-12",
+    "term_months": 12,
+    "url": "https://salt.bank/storage/app/efsfiles/media/depozite/Dobanzi.pdf",
+    "valid_until": null
+   },
+   {
+    "key": "depozit|bcr|EUR|6",
+    "conditions": "Impozit de 10% pe dobândă, reținut la sursă.",
+    "currency": "EUR",
+    "first_seen": "2026-10-20",
+    "issuer": "BCR",
+    "kind": "depozit",
+    "last_seen": "2026-12-08",
+    "min_amount": null,
+    "product": "Depozit la termen EUR 6 luni",
+    "rate_pct": 1.25,
+    "source_date": null,
+    "term_months": 6,
+    "url": "https://financer.ro/investitii/depozite-bancare/",
+    "valid_until": null
+   },
+   {
+    "key": "depozit|bancatransilvania|EUR|6",
+    "conditions": "Impozit de 10% pe dobândă, reținut la sursă.",
+    "currency": "EUR",
+    "first_seen": "2026-11-03",
+    "history": [
+     {
+      "date": "2026-11-06",
+      "new": 1.2,
+      "old": 2.3
+     }
+    ],
+    "issuer": "Banca Transilvania",
+    "kind": "depozit",
+    "last_seen": "2026-12-08",
+    "min_amount": null,
+    "product": "Depozit la termen EUR 6 luni",
+    "rate_pct": 1.2,
+    "source_date": null,
+    "term_months": 6,
+    "url": "https://financer.ro/investitii/depozite-bancare/",
+    "valid_until": null
+   },
+   {
+    "key": "depozit|saltbank|EUR|6",
+    "conditions": "Depozit minim 200 EUR; listă de dobânzi valabilă din 12 februarie 2026; impozit de 10% pe dobândă, reținut la sursă.",
+    "currency": "EUR",
+    "first_seen": "2026-10-20",
+    "issuer": "Salt Bank",
+    "kind": "depozit",
+    "last_seen": "2026-12-08",
+    "min_amount": "200 EUR",
+    "product": "Depozit la termen EUR 6 luni",
+    "rate_pct": 1.2,
+    "source_date": "2026-02-12",
+    "term_months": 6,
+    "url": "https://salt.bank/storage/app/efsfiles/media/depozite/Dobanzi.pdf",
+    "valid_until": null
+   },
+   {
+    "key": "tezaur|RON|60|x",
+    "conditions": null,
+    "currency": "RON",
+    "first_seen": "2026-10-21",
+    "issuer": "Ministerul Finanțelor",
+    "kind": "titluri_stat",
+    "last_seen": "2026-11-25",
+    "min_amount": null,
+    "product": "Tezaur RON 5 ani (emisiunea din noiembrie 2026)",
+    "rate_pct": 7.5,
+    "source_date": null,
+    "term_months": 60,
+    "url": "https://www.wall-street.ro/articol/bursa-si-investitii/tezaur-noiembrie-2026-titluri-de-stat-cu-dobanzi-de-pana-la-750",
+    "valid_until": null
+   }
+  ]
+ }
+}

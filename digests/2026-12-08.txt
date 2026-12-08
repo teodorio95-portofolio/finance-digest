@@ -1,0 +1,60 @@
+BANI ÎN EURO · curs, ETF-uri, dobânzi
+Marți, 8 decembrie 2026
+5 mișcări notabile
+
+PE SCURT
+- Acțiunile americane au scăzut puternic vineri (Nvidia, OpenAI), iar efectul s-a resimțit luni și asupra SXR8, SXRV și VWCE.
+- Dolarul s-a depreciat după un raport slab al pieței muncii din SUA, care a crescut șansele unei reduceri de dobândă a Fed pe 9-10 decembrie; leul rămâne stabil față de euro.
+- Rata BCE la facilitatea de depozit rămâne neschimbată la 2,50%, fără noutăți azi pentru Fidelis/Tezaur sau depozite în euro.
+
+CURS VALUTAR
+- EUR/RON: 5,3477 (07.12) · zi −0,02% · 7 zile +0,08% · 30 zile +0,13%
+- USD/RON: 4,9215 (07.12) · zi −0,67% · 7 zile +0,97% · 30 zile +2,97%
+  De ce: Dolarul s-a depreciat la nivel global după ce raportul american privind ocuparea forței de muncă din noiembrie a arătat o scădere de 6.000 de locuri de muncă, alimentând așteptările unei reduceri de dobândă a Fed; acest lucru a împins cursul USD/RON în scădere.
+    https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-end-lower-amid-nvidia-weakness-while-quantum-security-risks-weigh-on-bitcoin-nvda-tsla-ibm-ant-in-focus/cN5IOXGR9sN
+- EUR/USD: 1,0865 (07.12) · zi +0,59% · 7 zile −0,27% · 30 zile −2,69%
+  De ce: Euro s-a apreciat în fața dolarului pe fondul datelor slabe de pe piața muncii din SUA (-6.000 de locuri de muncă în noiembrie), care au crescut șansele unei reduceri de dobândă a Fed la ședința din 9-10 decembrie.
+    https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-end-lower-amid-nvidia-weakness-while-quantum-security-risks-weigh-on-bitcoin-nvda-tsla-ibm-ant-in-focus/cN5IOXGR9sN
+
+
+ETF-URI (UCITS în EUR; SPY și QQQ nu se vând retailului din UE, SXR8 și SXRV urmăresc aceiași indici)
+- iShares Core S&P 500 (SXR8): 717,52 € (07.12) · zi −1,71% · 7 zile −1,47% · 30 zile +0,61%
+  7 zile: S&P 500 în USD −1,73%, efectul cursului EUR/USD +0,27% (aproximativ)
+  30 zile: S&P 500 în USD −2,09%, efectul cursului EUR/USD +2,76% (aproximativ)
+  De ce: Scăderea SXR8 vine mai ales din indicele S&P 500 în dolari, presat de vânzarea masivă a acțiunilor din sectorul AI (Nvidia a anunțat o întârziere la depunerea raportului 10-Q, iar OpenAI a ratat ținta internă de vânzări); pe 7 zile, deprecierea dolarului a atenuat puțin pierderea convertită în euro.
+    https://www.ajc.com/news/2026/12/sharp-drops-for-nvidia-and-other-ai-stocks-wipe-out-wall-streets-gain-for-the-week/
+    https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-end-lower-amid-nvidia-weakness-while-quantum-security-risks-weigh-on-bitcoin-nvda-tsla-ibm-ant-in-focus/cN5IOXGR9sN
+- iShares Nasdaq 100 (SXRV): 1.396,80 € (07.12) · zi −2,41% · 7 zile −2,17% · 30 zile +0,57%
+  7 zile: Nasdaq-100 în USD −2,43%, efectul cursului EUR/USD +0,27% (aproximativ)
+  30 zile: Nasdaq-100 în USD −2,13%, efectul cursului EUR/USD +2,76% (aproximativ)
+  De ce: SXRV urmează căderea mai accentuată a Nasdaq-100 în dolari, cu Nvidia și alte companii de semiconductori în centrul vânzării declanșate de întârzierea raportului 10-Q al Nvidia și de ratarea țintelor de vânzări ale OpenAI; efectul cursului euro/dolar pe 7 zile a fost mic și în sens opus pierderii.
+    https://www.ajc.com/news/2026/12/sharp-drops-for-nvidia-and-other-ai-stocks-wipe-out-wall-streets-gain-for-the-week/
+    https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-end-lower-amid-nvidia-weakness-while-quantum-security-risks-weigh-on-bitcoin-nvda-tsla-ibm-ant-in-focus/cN5IOXGR9sN
+- Vanguard FTSE All-World (VWCE): 166,26 € (07.12) · zi −1,53% · 7 zile −0,88% · 30 zile +1,18%
+  De ce: VWCE a urmat scăderea generală a acțiunilor globale, trase în jos de vânzarea din sectorul american AI (Nvidia, OpenAI) de la finalul săptămânii trecute.
+    https://www.ajc.com/news/2026/12/sharp-drops-for-nvidia-and-other-ai-stocks-wipe-out-wall-streets-gain-for-the-week/
+- Xtrackers EUR Overnight (XEON): 151,0100 € (07.12) · zi +0,01% · 7 zile +0,03% · 30 zile +0,20%
+  Randament anualizat pe ultimele 30 de zile: ~2,37%
+
+
+DOBÂNZI DE REFERINȚĂ ÎN EUR
+- Rata facilității de depozit BCE: 2,50% (05.12) · zi – · 7 zile 0,00 pp · 30 zile 0,00 pp
+  Ultima schimbare: 16.09.2026, de la 2,25% la 2,50%
+- €STR (dobânda overnight în EUR): 2,445% (03.12) · zi – · 7 zile 0,00 pp · 30 zile 0,00 pp
+
+
+ȘTIRI CARE AU CONTAT
+- Sharp drops for Nvidia and other AI stocks wipe out Wall Street's gain for the week (AJC/AP, 04.12.2026)
+  Volatilitatea din sectorul AI arată riscul pe termen scurt pentru ETF-urile americane deținute de un investitor român (SXR8, SXRV).
+  https://www.ajc.com/news/2026/12/sharp-drops-for-nvidia-and-other-ai-stocks-wipe-out-wall-streets-gain-for-the-week/
+- S&P 500, Nasdaq End Lower Amid Nvidia Weakness While Quantum Security Risks Weigh On Bitcoin (Stocktwits, 04.12.2026)
+  Raportul slab al pieței muncii din SUA crește șansele unei reduceri de dobândă a Fed, cu impact asupra dolarului și, indirect, asupra cursului euro.
+  https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-end-lower-amid-nvidia-weakness-while-quantum-security-risks-weigh-on-bitcoin-nvda-tsla-ibm-ant-in-focus/cN5IOXGR9sN
+- Curs valutar BNR: euro urcă la 5,3489 lei, iar aurul scade (Bugetul.ro, 04.12.2026)
+  Confirmă stabilitatea relativă a leului față de euro în această perioadă, relevant pentru cineva care așteaptă un moment bun de conversie.
+  https://www.bugetul.ro/curs-valutar-bnr-4-decembrie-2026/
+
+--
+Surse eșuate azi: ecb-dfr, ecb-estr.
+Informativ, nu este consultanță de investiții. Verifică la sursă înainte să decizi.
+Generat automat de finance-digest: https://github.com/teodorio95-portofolio/finance-digest/tree/data/digests
