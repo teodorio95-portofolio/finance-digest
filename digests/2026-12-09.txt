@@ -1,0 +1,84 @@
+BANI ÎN EURO · curs, ETF-uri, dobânzi
+Miercuri, 9 decembrie 2026
+3 oferte noi
+
+SURSE DEGRADATE
+- ecb-dfr: 3 eșecuri la rând (HTTPStatusError: Server error '503 Service Temporarily Unavailable' for url 'https://data-api.ecb.europa.eu/service/data/FM/D.U2.EUR.4F.KR.DFR.LEV?lastNObservations=400&format=csvdata'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503)
+- ecb-estr: 3 eșecuri la rând (HTTPStatusError: Server error '503 Service Temporarily Unavailable' for url 'https://data-api.ecb.europa.eu/service/data/EST/B.EU000A2X2A25.WT?lastNObservations=400&format=csvdata'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/503)
+
+PE SCURT
+- Dolarul s-a întărit față de euro în ultima lună pe fondul unui Fed mai rezervat la reduceri de dobândă și al tarifelor americane, iar asta a tras și cursul dolar/leu în sus.
+- Bursele americane au scăzut puternic în noiembrie din cauza temerilor privind supraevaluarea acțiunilor din zona AI, afectând SXR8 și SXRV; euro mai slab față de dolar a compensat parțial în euro.
+- Au fost lansate emisiuni noi Tezaur în RON, cu dobânzi de 6,5%-7,5% pe 1, 3 și 5 ani, în decembrie 2026.
+
+CURS VALUTAR
+- EUR/RON: 5,3482 (08.12) · zi +0,01% · 7 zile +0,09% · 30 zile +0,14%
+- USD/RON: 4,9281 (08.12) · zi +0,13% · 7 zile +1,10% · 30 zile +3,11%
+  De ce: Creșterea cursului dolar/leu vine din întărirea dolarului la nivel global față de euro, pe fondul unui ton mai dur al Fed privind inflația și al tensiunilor tarifare din noiembrie 2026; leul rămâne în schimb stabil față de euro.
+    https://www.cbsnews.com/news/why-stocks-are-falling-ai-fears/
+- EUR/USD: 1,0846 (08.12) · zi −0,17% · 7 zile −0,56% · 30 zile −2,86%
+  De ce: Scăderea euro față de dolar în ultima lună reflectă un Fed mai rezervat în privința reducerilor de dobândă și noile propuneri de tarife americane din a doua parte a lunii noiembrie 2026, factori care au susținut moneda americană.
+    https://www.cbsnews.com/news/why-stocks-are-falling-ai-fears/
+
+
+ETF-URI (UCITS în EUR; SPY și QQQ nu se vând retailului din UE, SXR8 și SXRV urmăresc aceiași indici)
+- iShares Core S&P 500 (SXR8): 717,59 € (08.12) · zi −0,10% · 7 zile −2,14% · 30 zile +0,62%
+  7 zile: S&P 500 în USD −2,69%, efectul cursului EUR/USD +0,56% (aproximativ)
+  30 zile: S&P 500 în USD −2,25%, efectul cursului EUR/USD +2,94% (aproximativ)
+  De ce: Scăderea pe 7 zile a SXR8 vine din declinul S&P 500 în dolari, pe fondul vânzărilor de pe bursele americane legate de temerile privind valorile ridicate ale acțiunilor din zona AI; pe 30 de zile, slăbirea euro față de dolar a compensat scăderea indicelui, ducând valoarea în euro ușor în plus.
+    https://www.cbsnews.com/news/why-stocks-are-falling-ai-fears/
+    https://www.newstribune.com/news/2026/nov/18/wall-street-ends-lower-ahead-of-nvidia-results/
+- iShares Nasdaq 100 (SXRV): 1.401,40 € (08.12) · zi +0,13% · 7 zile −3,36% · 30 zile +0,90%
+  7 zile: Nasdaq-100 în USD −3,90%, efectul cursului EUR/USD +0,56% (aproximativ)
+  30 zile: Nasdaq-100 în USD −1,98%, efectul cursului EUR/USD +2,94% (aproximativ)
+  De ce: SXRV a scăzut mai mult decât SXR8 pe 7 zile pentru că Nasdaq-100 are expunere mare pe cipuri și acțiuni AI, lovite de temeri privind supraevaluarea lor; pe 30 de zile, slăbirea euro față de dolar a compensat parțial declinul indicelui.
+    https://www.newstribune.com/news/2026/nov/18/wall-street-ends-lower-ahead-of-nvidia-results/
+    https://www.cbsnews.com/news/why-stocks-are-falling-ai-fears/
+- Vanguard FTSE All-World (VWCE): 166,14 € (08.12) · zi −0,17% · 7 zile −1,51% · 30 zile +1,11%
+- Xtrackers EUR Overnight (XEON): 151,0200 € (08.12) · zi −0,01% · 7 zile +0,03% · 30 zile +0,21%
+  Randament anualizat pe ultimele 30 de zile: ~2,37%
+
+
+DOBÂNZI DE REFERINȚĂ ÎN EUR
+- Rata facilității de depozit BCE: 2,50% (05.12) · zi – · 7 zile 0,00 pp · 30 zile 0,00 pp
+  Ultima schimbare: 16.09.2026, de la 2,25% la 2,50%
+- €STR (dobânda overnight în EUR): 2,445% (03.12) · zi – · 7 zile 0,00 pp · 30 zile 0,00 pp
+
+
+OPORTUNITĂȚI NOI SAU SCHIMBATE
+- Ministerul Finanțelor · Tezaur RON 5 ani (emisiunea din decembrie 2026): 7,50% pe an [nou]
+  titluri de stat · 5 ani · RON · subscriere până la 08.01.2027
+  Venituri neimpozabile; disponibil persoanelor fizice peste 18 ani; termen limită diferă pe canal (Trezorerie 8 ianuarie, SPV/poștă 7 ianuarie, Ghișeul.ro/poștă rural 6 ianuarie 2027).
+  https://financiarul.ro/investitii/noile-titluri-de-stat-tezaur-aduc-375-de-lei-dobanda-la-1-000-de-lei-tinuti-cinci-ani-trezoreria-le-vinde-pana-pe-8-ianuarie/index.html.md
+- Ministerul Finanțelor · Tezaur RON 3 ani (emisiunea din decembrie 2026): 7,00% pe an [nou]
+  titluri de stat · 3 ani · RON · subscriere până la 08.01.2027
+  Venituri neimpozabile; disponibil persoanelor fizice peste 18 ani; termen limită diferă pe canal (Trezorerie 8 ianuarie, SPV/poștă 7 ianuarie, Ghișeul.ro/poștă rural 6 ianuarie 2027).
+  https://financiarul.ro/investitii/noile-titluri-de-stat-tezaur-aduc-375-de-lei-dobanda-la-1-000-de-lei-tinuti-cinci-ani-trezoreria-le-vinde-pana-pe-8-ianuarie/index.html.md
+- Ministerul Finanțelor · Tezaur RON 1 an (emisiunea din decembrie 2026): 6,50% pe an [nou]
+  titluri de stat · 1 an · RON · subscriere până la 08.01.2027
+  Venituri neimpozabile; disponibil persoanelor fizice peste 18 ani; termen limită diferă pe canal (Trezorerie 8 ianuarie, SPV/poștă 7 ianuarie, Ghișeul.ro/poștă rural 6 ianuarie 2027).
+  https://financiarul.ro/investitii/noile-titluri-de-stat-tezaur-aduc-375-de-lei-dobanda-la-1-000-de-lei-tinuti-cinci-ani-trezoreria-le-vinde-pana-pe-8-ianuarie/index.html.md
+
+ȘTIRI CARE AU CONTAT
+- Is the ECB Done Cutting Interest Rates? What to Expect in December 2026 (Morningstar)
+  Piețele nu anticipează o nouă reducere de dobândă BCE, relevant pentru cât de mult mai pot urca randamentele la depozitele și fondurile cash în euro.
+  https://global.morningstar.com/en-gb/economy/is-ecb-done-cutting-rates-what-expect-december-2026
+- ECB preview: Driving home for Christmas (ING)
+  ING anticipează ca BCE să păstreze dobânda neschimbată la ședința din decembrie, cu prognoze noi de inflație care pot influența direcția dobânzilor din 2026.
+  https://think.ing.com/articles/ecb-preview-driving-home-for-christmas/
+- Why stocks are falling: AI fears (CBS News)
+  Vânzările legate de supraevaluarea acțiunilor AI explică scăderea recentă a SXR8 și SXRV, ETF-urile deținute de cei care așteaptă să investească.
+  https://www.cbsnews.com/news/why-stocks-are-falling-ai-fears/
+- Wall Street ends lower ahead of Nvidia results (News Tribune, 18.11.2026)
+  Scăderea bursieră din noiembrie, legată de cipuri și AI, stă în spatele declinului pe 7 zile al SXRV și SXR8.
+  https://www.newstribune.com/news/2026/nov/18/wall-street-ends-lower-ahead-of-nvidia-results/
+- Cât crește euro la cursul BNR în 2026, ce se întâmplă cu prețurile și deficitul anul acesta – CFA România (economica.net)
+  Economiștii CFA România avertizează că deficitul bugetar ridicat ar putea presa leul în 2026, relevant pentru cineva care așteaptă să schimbe euro în lei.
+  https://economica.net/cat-creste-euro-la-cursul-bnr-in-2026-ce-se-intampla-cu-preturile-si-deficitul-anul-acesta-cfa-romania_917149.html
+
+--
+Surse eșuate azi: ecb-dfr, ecb-estr.
+Informativ, nu este consultanță de investiții. Verifică la sursă înainte să decizi.
+Generat automat de finance-digest: https://github.com/teodorio95-portofolio/finance-digest/tree/data/digests
