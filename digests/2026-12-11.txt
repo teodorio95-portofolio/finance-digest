@@ -1,0 +1,69 @@
+BANI ÎN EURO · curs, ETF-uri, dobânzi
+Vineri, 11 decembrie 2026
+5 oferte noi
+
+PE SCURT
+- EUR/RON rămâne stabil, în jurul a 5,35 lei; nu există o explicație oficială pentru mica mișcare zilnică de azi.
+- Euro s-a depreciat puțin față de dolar pe 10 decembrie, după ce Fed a majorat dobânda și a semnalat noi majorări în 2027, întărind dolarul.
+- Ministerul Finanțelor lansează ultima ediție Fidelis din 2026 (15-22 decembrie): euro pe 10 ani la 6,70%, lei pe 10 ani la 7,75%.
+
+CURS VALUTAR
+- EUR/RON: 5,3497 (10.12) · zi +0,01% · 7 zile +0,14% · 30 zile +0,10%
+- USD/RON: 4,9206 (10.12) · zi −0,06% · 7 zile −0,25% · 30 zile +3,34%
+- EUR/USD: 1,0855 (10.12) · zi −0,23% · 7 zile +0,26% · 30 zile −3,20%
+  De ce: Potrivit Mitrade și TradingEconomics, euro a scăzut față de dolar pe 10 decembrie 2026 după ce Fed a majorat dobânda de referință cu un sfert de punct procentual și a semnalat noi majorări în 2027, ceea ce a întărit dolarul. În plus, îngrijorările legate de perspectivele de creștere, presiunile fiscale și incertitudinea politică din zona euro au cântărit asupra monedei unice.
+    https://www.mitrade.com/insights/news/live-news/article-1-2306602-20261210
+    https://tradingeconomics.com/euro-area/currency/news/508954
+
+
+ETF-URI (UCITS în EUR; SPY și QQQ nu se vând retailului din UE, SXR8 și SXRV urmăresc aceiași indici)
+- iShares Core S&P 500 (SXR8): 714,15 € (10.12) · zi −0,93% · 7 zile −3,36% · 30 zile −1,35%
+  7 zile: S&P 500 în USD −3,11%, efectul cursului EUR/USD −0,26% (aproximativ)
+  30 zile: S&P 500 în USD −4,51%, efectul cursului EUR/USD +3,31% (aproximativ)
+- iShares Nasdaq 100 (SXRV): 1.405,80 € (10.12) · zi −0,91% · 7 zile −4,09% · 30 zile −1,09%
+  7 zile: Nasdaq-100 în USD −3,84%, efectul cursului EUR/USD −0,26% (aproximativ)
+  30 zile: Nasdaq-100 în USD −4,25%, efectul cursului EUR/USD +3,31% (aproximativ)
+- Vanguard FTSE All-World (VWCE): 165,38 € (10.12) · zi −0,80% · 7 zile −3,05% · 30 zile −1,05%
+- Xtrackers EUR Overnight (XEON): 151,0800 € (10.12) · zi +0,02% · 7 zile +0,06% · 30 zile +0,22%
+  Randament anualizat pe ultimele 30 de zile: ~2,70%
+
+
+DOBÂNZI DE REFERINȚĂ ÎN EUR
+- Rata facilității de depozit BCE: 2,50% (11.12) · zi 0,00 pp · 7 zile 0,00 pp · 30 zile 0,00 pp
+  Ultima schimbare: 16.09.2026, de la 2,25% la 2,50%
+- €STR (dobânda overnight în EUR): 2,444% (09.12) · zi 0,00 pp · 7 zile 0,00 pp · 30 zile 0,00 pp
+
+
+OPORTUNITĂȚI NOI SAU SCHIMBATE
+- Ministerul Finanțelor · Fidelis EUR 10 ani (emisiunea din decembrie 2026): 6,70% pe an [nou]
+  titluri de stat · 10 ani · EUR · minim 1000 EUR · subscriere până la 22.12.2026
+  Dobândă neimpozabilă, titluri listate la BVB, subscriere 15-22 decembrie 2026.
+  https://www.digi24.ro/digieconomic/financiar/ministerul-finantelor-lanseaza-ultima-editie-fidelis-din-2026-dobanzi-de-pana-la-775-la-lei-si-670-la-euro-130567
+- Ministerul Finanțelor · Fidelis EUR 3 ani, tranșă donatori de sânge (emisiunea din decembrie 2026): 5,60% pe an [nou]
+  titluri de stat · 3 ani · EUR · minim 100 EUR · subscriere până la 22.12.2026
+  Rezervată persoanelor cu dovadă de donare de sânge din 1 iulie 2026, dobândă neimpozabilă.
+  https://www.digi24.ro/digieconomic/financiar/ministerul-finantelor-lanseaza-ultima-editie-fidelis-din-2026-dobanzi-de-pana-la-775-la-lei-si-670-la-euro-130567
+- Ministerul Finanțelor · Fidelis RON 10 ani (emisiunea din decembrie 2026): 7,75% pe an [nou]
+  titluri de stat · 10 ani · RON · minim 5000 RON · subscriere până la 22.12.2026
+  Dobândă neimpozabilă, titluri listate la BVB, subscriere 15-22 decembrie 2026.
+  https://www.digi24.ro/digieconomic/financiar/ministerul-finantelor-lanseaza-ultima-editie-fidelis-din-2026-dobanzi-de-pana-la-775-la-lei-si-670-la-euro-130567
+- Ministerul Finanțelor · Fidelis RON 2 ani, tranșă donatori de sânge (emisiunea din decembrie 2026): 7,75% pe an [nou]
+  titluri de stat · 2 ani · RON · minim 500 RON · subscriere până la 22.12.2026
+  Rezervată persoanelor cu dovadă de donare de sânge din 1 iulie 2026, dobândă neimpozabilă.
+  https://www.digi24.ro/digieconomic/financiar/ministerul-finantelor-lanseaza-ultima-editie-fidelis-din-2026-dobanzi-de-pana-la-775-la-lei-si-670-la-euro-130567
+- Ministerul Finanțelor · Fidelis RON 4 ani (emisiunea din decembrie 2026): 7,15% pe an [nou]
+  titluri de stat · 4 ani · RON · minim 5000 RON · subscriere până la 22.12.2026
+  Dobândă neimpozabilă, titluri listate la BVB, subscriere 15-22 decembrie 2026.
+  https://www.digi24.ro/digieconomic/financiar/ministerul-finantelor-lanseaza-ultima-editie-fidelis-din-2026-dobanzi-de-pana-la-775-la-lei-si-670-la-euro-130567
+
+ȘTIRI CARE AU CONTAT
+- Ministerul Finanțelor lansează ultima ediție Fidelis din 2026. Dobânzi de până la 7,75% la lei și 6,70% la euro (Digi24, 09.12.2026)
+  Subscrierile se fac în 15-22 decembrie, cu tranșe noi în euro și lei, inclusiv pentru donatorii de sânge, relevante pentru cineva care caută alternative la depozite.
+  https://www.digi24.ro/digieconomic/financiar/ministerul-finantelor-lanseaza-ultima-editie-fidelis-din-2026-dobanzi-de-pana-la-775-la-lei-si-670-la-euro-130567
+- Euro drops as Fed raises rates, signals two more hikes in 2027 (Mitrade, 10.12.2026)
+  O Fed mai agresivă susține dolarul și slăbește euro, lucru care afectează indirect puterea de cumpărare a economiilor în euro convertite în lei.
+  https://www.mitrade.com/insights/news/live-news/article-1-2306602-20261210
+
+--
+Informativ, nu este consultanță de investiții. Verifică la sursă înainte să decizi.
+Generat automat de finance-digest: https://github.com/teodorio95-portofolio/finance-digest/tree/data/digests
