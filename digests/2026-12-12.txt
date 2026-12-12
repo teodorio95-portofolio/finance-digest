@@ -1,0 +1,66 @@
+BANI ÎN EURO · curs, ETF-uri, dobânzi
+Sâmbătă, 12 decembrie 2026
+2 oferte noi
+
+PE SCURT
+- EUR/RON rămâne stabil, în jurul a 5,35 lei; USD/RON a crescut ușor, reflectând întărirea dolarului la nivel global, nu o mișcare a leului.
+- Decizia Fed și datele economice din SUA au adus volatilitate pe EUR/USD săptămâna aceasta, cu efect și asupra ETF-urilor SXR8 și SXRV, cotate în euro.
+- Ministerul Finanțelor lansează ultima ediție Fidelis din 2026 (15-22 decembrie), cu dobânzi de până la 6,70% la euro, scutite de impozit.
+
+CURS VALUTAR
+- EUR/RON: 5,3496 (11.12) · zi 0,00% · 7 zile +0,01% · 30 zile +0,07%
+- USD/RON: 4,9396 (11.12) · zi +0,39% · 7 zile −0,30% · 30 zile +2,93%
+  De ce: Creșterea USD/RON de ieri ține de întărirea dolarului la nivel global, pe fondul deciziei de dobândă a Fed și al datelor economice din SUA publicate această săptămână, nu de o schimbare specifică legată de leu.
+    https://www.fxstreet.com/news/eur-usd-continues-its-rise-as-dollar-retreats-on-fed-action-and-soft-data-202512112303
+    https://think.ing.com/articles/fx-daily-prepping-for-a-hawkish-fed-cut/
+- EUR/USD: 1,0820 (11.12) · zi −0,32% · 7 zile +0,18% · 30 zile −2,76%
+  De ce: Perechea EUR/USD a fost volatilă în jurul deciziei de dobândă a Fed din această săptămână și al datelor economice din SUA, pe fondul incertitudinii privind ritmul reducerilor de dobândă americane.
+    https://www.fxstreet.com/news/eur-usd-climbs-as-fed-rate-cut-expectations-pressure-us-dollar-202512101848
+    https://think.ing.com/articles/fx-daily-prepping-for-a-hawkish-fed-cut/
+
+
+ETF-URI (UCITS în EUR; SPY și QQQ nu se vând retailului din UE, SXR8 și SXRV urmăresc aceiași indici)
+- iShares Core S&P 500 (SXR8): 713,25 € (11.12) · zi −0,13% · 7 zile −2,29% · 30 zile −3,51%
+  7 zile: S&P 500 în USD −2,12%, efectul cursului EUR/USD −0,18% (aproximativ)
+  30 zile: S&P 500 în USD −6,17%, efectul cursului EUR/USD +2,84% (aproximativ)
+- iShares Nasdaq 100 (SXRV): 1.411,00 € (11.12) · zi +0,37% · 7 zile −1,42% · 30 zile −3,69%
+  7 zile: Nasdaq-100 în USD −1,25%, efectul cursului EUR/USD −0,18% (aproximativ)
+  30 zile: Nasdaq-100 în USD −6,35%, efectul cursului EUR/USD +2,84% (aproximativ)
+- Vanguard FTSE All-World (VWCE): 164,97 € (11.12) · zi −0,25% · 7 zile −2,30% · 30 zile −3,11%
+- Xtrackers EUR Overnight (XEON): 151,1100 € (11.12) · zi +0,02% · 7 zile +0,07% · 30 zile +0,23%
+  Randament anualizat pe ultimele 30 de zile: ~2,86%
+
+
+DOBÂNZI DE REFERINȚĂ ÎN EUR
+- Rata facilității de depozit BCE: 2,50% (12.12) · zi 0,00 pp · 7 zile 0,00 pp · 30 zile 0,00 pp
+  Ultima schimbare: 16.09.2026, de la 2,25% la 2,50%
+- €STR (dobânda overnight în EUR): 2,443% (10.12) · zi 0,00 pp · 7 zile 0,00 pp · 30 zile 0,00 pp
+
+
+OPORTUNITĂȚI NOI SAU SCHIMBATE
+- Intesa Sanpaolo · Depozit la termen EUR 24 luni: 2,15% pe an [nou]
+  depozit la termen · 2 ani · EUR
+  Dobândă brută, impozitată cu 10% la sursă.
+  https://financer.ro/investitii/depozite-bancare/
+- TechVentures Bank · Depozit la termen EUR 24 luni: 1,80% pe an [nou]
+  depozit la termen · 2 ani · EUR
+  Dobândă brută, impozitată cu 10% la sursă.
+  https://financer.ro/investitii/depozite-bancare/
+
+ȘTIRI CARE AU CONTAT
+- Ministerul Finanțelor lansează ultima ediție Fidelis din 2026. Dobânzi de până la 7,75% la lei și 6,70% la euro (Digi24)
+  Noua ediție Fidelis (15-22 decembrie) oferă o alternativă cu dobândă fixă la euro și lei, scutită de impozit, pentru suma deținută.
+  https://www.digi24.ro/digieconomic/financiar/ministerul-finantelor-lanseaza-ultima-editie-fidelis-din-2026-dobanzi-de-pana-la-775-la-lei-si-670-la-euro-130567
+- Is the ECB Done Cutting Interest Rates? What to Expect in December 2026 (Morningstar)
+  Analiștii sunt împărțiți dacă BCE mai taie dobânda sau o ține la 2%, relevant pentru randamentul viitor al depozitelor și XEON în euro.
+  https://global.morningstar.com/en-gb/economy/is-ecb-done-cutting-rates-what-expect-december-2026
+- Fitch Maintains Romania's Investment Grade Rating, Warns Over Political Instability and Budget Deficit (Spotmedia)
+  Ratingul României rămâne la BBB- cu perspectivă negativă, din cauza deficitului bugetar și a instabilității politice, un factor de risc pentru stabilitatea leului.
+  https://spotmedia.ro/en/news/business/fitch-maintains-romanias-investment-grade-rating-warns-over-political-instability-and-budget-deficit
+- EUR/USD climbs as Fed rate cut expectations pressure US Dollar (FXStreet, 10.12.2026)
+  Anticipațiile privind dobânda Fed mișcă EUR/USD, cu impact direct asupra valorii în euro a ETF-urilor SXR8 și SXRV.
+  https://www.fxstreet.com/news/eur-usd-climbs-as-fed-rate-cut-expectations-pressure-us-dollar-202512101848
+
+--
+Informativ, nu este consultanță de investiții. Verifică la sursă înainte să decizi.
+Generat automat de finance-digest: https://github.com/teodorio95-portofolio/finance-digest/tree/data/digests

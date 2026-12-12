@@ -28,12 +28,12 @@
    "valid_until": null
   },
   "depozit|bancatransilvania|EUR|36": {
-   "conditions": null,
+   "conditions": "Dobândă brută, impozitată cu 10% la sursă.",
    "currency": "EUR",
    "first_seen": "2026-11-26",
    "issuer": "Banca Transilvania",
    "kind": "depozit",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-12",
    "min_amount": null,
    "product": "Depozit la termen EUR 36 luni",
    "rate_pct": 2.0,
@@ -95,19 +95,19 @@
    "valid_until": null
   },
   "depozit|eximbancaromaneasca|EUR|12": {
-   "conditions": "Disponibil pentru depozite constituite din bani noi, fără comision de retragere la scadență.",
+   "conditions": "Disponibil pentru clienți noi și existenți până la 31 decembrie 2026, dobândă fixă plătită la scadență, fără reînnoire automată.",
    "currency": "EUR",
    "first_seen": "2026-11-06",
    "issuer": "Exim Banca Românească",
    "kind": "depozit",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "min_amount": "150 EUR",
    "product": "Depozit la termen EUR 12 luni (SuperEuro)",
    "rate_pct": 3.5,
    "source_date": "2026-11-02",
    "term_months": 12,
    "url": "https://www.economica.net/?p=991475",
-   "valid_until": null
+   "valid_until": "2026-12-31"
   },
   "depozit|eximbancaromaneasca|EUR|7": {
    "conditions": "Doar pentru clienți noi care achiziționează un pachet de cont până la 27.11.2026.",
@@ -200,7 +200,7 @@
    "valid_until": null
   },
   "depozit|intesasanpaolo|EUR|12": {
-   "conditions": null,
+   "conditions": "Dobândă brută, impozitată cu 10% la sursă.",
    "currency": "EUR",
    "first_seen": "2026-10-25",
    "history": [
@@ -212,12 +212,27 @@
    ],
    "issuer": "Intesa Sanpaolo",
    "kind": "depozit",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "min_amount": null,
    "product": "Depozit la termen EUR 12 luni",
    "rate_pct": 2.15,
    "source_date": null,
    "term_months": 12,
+   "url": "https://financer.ro/investitii/depozite-bancare/",
+   "valid_until": null
+  },
+  "depozit|intesasanpaolo|EUR|24": {
+   "conditions": "Dobândă brută, impozitată cu 10% la sursă.",
+   "currency": "EUR",
+   "first_seen": "2026-12-12",
+   "issuer": "Intesa Sanpaolo",
+   "kind": "depozit",
+   "last_seen": "2026-12-12",
+   "min_amount": null,
+   "product": "Depozit la termen EUR 24 luni",
+   "rate_pct": 2.15,
+   "source_date": null,
+   "term_months": 24,
    "url": "https://financer.ro/investitii/depozite-bancare/",
    "valid_until": null
   },
@@ -259,12 +274,12 @@
    "valid_until": null
   },
   "depozit|librainternetbank|EUR|12": {
-   "conditions": null,
+   "conditions": "Dobândă brută, impozitată cu 10% la sursă.",
    "currency": "EUR",
    "first_seen": "2026-10-21",
    "issuer": "Libra Internet Bank",
    "kind": "depozit",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "min_amount": null,
    "product": "Depozit la termen EUR 12 luni",
    "rate_pct": 2.0,
@@ -289,12 +304,12 @@
    "valid_until": null
   },
   "depozit|patriabank|EUR|12": {
-   "conditions": null,
+   "conditions": "Dobândă brută, impozitată cu 10% la sursă.",
    "currency": "EUR",
    "first_seen": "2026-10-21",
    "issuer": "Patria Bank",
    "kind": "depozit",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "min_amount": null,
    "product": "Depozit la termen EUR 12 luni",
    "rate_pct": 2.2,
@@ -319,12 +334,12 @@
    "valid_until": null
   },
   "depozit|procreditbank|EUR|12": {
-   "conditions": null,
+   "conditions": "Dobândă brută, impozitată cu 10% la sursă.",
    "currency": "EUR",
    "first_seen": "2026-10-21",
    "issuer": "ProCredit Bank",
    "kind": "depozit",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "min_amount": null,
    "product": "Depozit la termen EUR 12 luni",
    "rate_pct": 2.1,
@@ -394,12 +409,12 @@
    "valid_until": null
   },
   "depozit|techventuresbank|EUR|12": {
-   "conditions": null,
+   "conditions": "Dobândă brută, impozitată cu 10% la sursă.",
    "currency": "EUR",
    "first_seen": "2026-10-31",
    "issuer": "TechVentures Bank",
    "kind": "depozit",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "min_amount": null,
    "product": "Depozit la termen EUR 12 luni",
    "rate_pct": 2.65,
@@ -408,13 +423,28 @@
    "url": "https://financer.ro/investitii/depozite-bancare/",
    "valid_until": null
   },
+  "depozit|techventuresbank|EUR|24": {
+   "conditions": "Dobândă brută, impozitată cu 10% la sursă.",
+   "currency": "EUR",
+   "first_seen": "2026-12-12",
+   "issuer": "TechVentures Bank",
+   "kind": "depozit",
+   "last_seen": "2026-12-12",
+   "min_amount": null,
+   "product": "Depozit la termen EUR 24 luni",
+   "rate_pct": 1.8,
+   "source_date": null,
+   "term_months": 24,
+   "url": "https://financer.ro/investitii/depozite-bancare/",
+   "valid_until": null
+  },
   "depozit|techventuresbank|EUR|6": {
-   "conditions": null,
+   "conditions": "Dobândă brută, impozitată cu 10% la sursă.",
    "currency": "EUR",
    "first_seen": "2026-10-31",
    "issuer": "TechVentures Bank",
    "kind": "depozit",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "min_amount": null,
    "product": "Depozit la termen EUR 6 luni",
    "rate_pct": 2.3,
@@ -424,12 +454,12 @@
    "valid_until": null
   },
   "depozit|unicreditbank|EUR|12": {
-   "conditions": null,
+   "conditions": "Dobândă brută, impozitată cu 10% la sursă.",
    "currency": "EUR",
    "first_seen": "2026-10-20",
    "issuer": "UniCredit Bank",
    "kind": "depozit",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "min_amount": null,
    "product": "Depozit la termen EUR 12 luni",
    "rate_pct": 2.1,
@@ -439,12 +469,12 @@
    "valid_until": null
   },
   "depozit|unicreditbank|EUR|6": {
-   "conditions": null,
+   "conditions": "Dobândă brută, impozitată cu 10% la sursă.",
    "currency": "EUR",
    "first_seen": "2026-10-20",
    "issuer": "UniCredit Bank",
    "kind": "depozit",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-12",
    "min_amount": null,
    "product": "Depozit la termen EUR 6 luni",
    "rate_pct": 2.0,
@@ -521,16 +551,16 @@
    "valid_until": "2026-11-13"
   },
   "fidelis|EUR|120|2026-12": {
-   "conditions": "Dobândă neimpozabilă, titluri listate la BVB, subscriere 15-22 decembrie 2026.",
+   "conditions": "Dobândă neimpozabilă; subscriere minimă 1.000 euro, perioadă 15-22 decembrie 2026.",
    "currency": "EUR",
    "first_seen": "2026-12-11",
    "issuer": "Ministerul Finanțelor",
    "kind": "titluri_stat",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "min_amount": "1000 EUR",
    "product": "Fidelis EUR 10 ani (emisiunea din decembrie 2026)",
    "rate_pct": 6.7,
-   "source_date": null,
+   "source_date": "2026-12-09",
    "term_months": 120,
    "url": "https://www.digi24.ro/digieconomic/financiar/ministerul-finantelor-lanseaza-ultima-editie-fidelis-din-2026-dobanzi-de-pana-la-775-la-lei-si-670-la-euro-130567",
    "valid_until": "2026-12-22"
@@ -568,16 +598,16 @@
    "valid_until": "2026-11-13"
   },
   "fidelis|EUR|36|2026-12": {
-   "conditions": "Rezervată persoanelor cu dovadă de donare de sânge din 1 iulie 2026, dobândă neimpozabilă.",
+   "conditions": "Tranșă dedicată donatorilor de sânge din 1 iulie 2026, plafon 20.000 euro, dobândă neimpozabilă.",
    "currency": "EUR",
    "first_seen": "2026-12-11",
    "issuer": "Ministerul Finanțelor",
    "kind": "titluri_stat",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "min_amount": "100 EUR",
    "product": "Fidelis EUR 3 ani, tranșă donatori de sânge (emisiunea din decembrie 2026)",
    "rate_pct": 5.6,
-   "source_date": null,
+   "source_date": "2026-12-09",
    "term_months": 36,
    "url": "https://www.digi24.ro/digieconomic/financiar/ministerul-finantelor-lanseaza-ultima-editie-fidelis-din-2026-dobanzi-de-pana-la-775-la-lei-si-670-la-euro-130567",
    "valid_until": "2026-12-22"
@@ -613,16 +643,16 @@
    "valid_until": "2026-11-13"
   },
   "fidelis|RON|120|2026-12": {
-   "conditions": "Dobândă neimpozabilă, titluri listate la BVB, subscriere 15-22 decembrie 2026.",
+   "conditions": "Dobândă neimpozabilă; subscriere minimă 5.000 lei.",
    "currency": "RON",
    "first_seen": "2026-12-11",
    "issuer": "Ministerul Finanțelor",
    "kind": "titluri_stat",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "min_amount": "5000 RON",
    "product": "Fidelis RON 10 ani (emisiunea din decembrie 2026)",
    "rate_pct": 7.75,
-   "source_date": null,
+   "source_date": "2026-12-09",
    "term_months": 120,
    "url": "https://www.digi24.ro/digieconomic/financiar/ministerul-finantelor-lanseaza-ultima-editie-fidelis-din-2026-dobanzi-de-pana-la-775-la-lei-si-670-la-euro-130567",
    "valid_until": "2026-12-22"
@@ -655,16 +685,16 @@
    "valid_until": "2026-11-13"
   },
   "fidelis|RON|24|2026-12": {
-   "conditions": "Rezervată persoanelor cu dovadă de donare de sânge din 1 iulie 2026, dobândă neimpozabilă.",
+   "conditions": "Tranșă dedicată donatorilor de sânge din 1 iulie 2026, plafon 100.000 lei, dobândă neimpozabilă.",
    "currency": "RON",
    "first_seen": "2026-12-11",
    "issuer": "Ministerul Finanțelor",
    "kind": "titluri_stat",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "min_amount": "500 RON",
    "product": "Fidelis RON 2 ani, tranșă donatori de sânge (emisiunea din decembrie 2026)",
    "rate_pct": 7.75,
-   "source_date": null,
+   "source_date": "2026-12-09",
    "term_months": 24,
    "url": "https://www.digi24.ro/digieconomic/financiar/ministerul-finantelor-lanseaza-ultima-editie-fidelis-din-2026-dobanzi-de-pana-la-775-la-lei-si-670-la-euro-130567",
    "valid_until": "2026-12-22"
@@ -692,16 +722,16 @@
    "valid_until": "2026-11-13"
   },
   "fidelis|RON|48|2026-12": {
-   "conditions": "Dobândă neimpozabilă, titluri listate la BVB, subscriere 15-22 decembrie 2026.",
+   "conditions": "Dobândă neimpozabilă; subscriere minimă 5.000 lei.",
    "currency": "RON",
    "first_seen": "2026-12-11",
    "issuer": "Ministerul Finanțelor",
    "kind": "titluri_stat",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "min_amount": "5000 RON",
    "product": "Fidelis RON 4 ani (emisiunea din decembrie 2026)",
    "rate_pct": 7.15,
-   "source_date": null,
+   "source_date": "2026-12-09",
    "term_months": 48,
    "url": "https://www.digi24.ro/digieconomic/financiar/ministerul-finantelor-lanseaza-ultima-editie-fidelis-din-2026-dobanzi-de-pana-la-775-la-lei-si-670-la-euro-130567",
    "valid_until": "2026-12-22"
@@ -812,12 +842,12 @@
    "valid_until": "2026-12-04"
   },
   "tezaur|RON|36|2027-01": {
-   "conditions": "Dobândă neimpozabilă, subscriere prin Trezorerie, Poștă, SPV sau Ghișeul.ro, cu termene diferite pe canal.",
+   "conditions": "Dobândă neimpozabilă, rezervată persoanelor fizice cu vârsta de peste 18 ani; termenul final de subscriere variază după canal.",
    "currency": "RON",
    "first_seen": "2026-12-09",
    "issuer": "Ministerul Finanțelor",
    "kind": "titluri_stat",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "min_amount": null,
    "product": "Tezaur RON 3 ani (emisiunea din decembrie 2026)",
    "rate_pct": 7.0,
@@ -872,18 +902,18 @@
    "valid_until": "2026-12-04"
   },
   "tezaur|RON|60|2027-01": {
-   "conditions": "Dobândă neimpozabilă, subscriere prin Trezorerie, Poștă, SPV sau Ghișeul.ro, cu termene diferite pe canal.",
+   "conditions": "Dobândă neimpozabilă, rezervată persoanelor fizice cu vârsta de peste 18 ani; termenul final de subscriere variază după canal.",
    "currency": "RON",
    "first_seen": "2026-12-09",
    "issuer": "Ministerul Finanțelor",
    "kind": "titluri_stat",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "min_amount": null,
    "product": "Tezaur RON 5 ani (emisiunea din decembrie 2026)",
    "rate_pct": 7.5,
-   "source_date": null,
+   "source_date": "2026-12-07",
    "term_months": 60,
-   "url": "https://financiarul.ro/investitii/noile-titluri-de-stat-tezaur-aduc-375-de-lei-dobanda-la-1-000-de-lei-tinuti-cinci-ani-trezoreria-le-vinde-pana-pe-8-ianuarie/index.html.md",
+   "url": "https://www.bugetul.ro/ultimul-tezaur-pe-2026-lansat-pe-7-decembrie-2026-dobanzile-pe-care-le-pot-obtine-romanii/",
    "valid_until": "2027-01-08"
   },
   "tezaur|RON|60|x": {
