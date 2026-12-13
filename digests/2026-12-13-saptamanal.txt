@@ -1,0 +1,77 @@
+BANI ÎN EURO · rezumatul săptămânii
+Duminică, 13 decembrie 2026
+
+PE SCURT
+- Dolarul s-a întărit după majorarea Fed cu 25 puncte de bază (9 decembrie) și tonul dur privind 2027; euro a rămas aproape pe loc față de dolar.
+- Bursele americane au scăzut ușor pe fondul îngrijorărilor legate de sectorul AI (Nvidia și-a întârziat raportarea) și al dobânzilor mai mari, ceea ce a tras în jos SXR8, SXRV și VWCE în euro.
+- Ministerul Finanțelor lansează o nouă emisiune Fidelis (15–22 decembrie) cu dobânzi de până la 6,70% la euro, o alternativă la cash pentru cei care încă nu au investit.
+
+CURS VALUTAR
+- EUR/RON: 5,3496 (11.12) · zi 0,00% · 7 zile +0,01% · 30 zile +0,07% · 90 zile +1,79%
+- USD/RON: 4,9396 (11.12) · zi +0,39% · 7 zile −0,30% · 30 zile +2,93% · 90 zile +9,00%
+  De ce: Dolarul s-a întărit la nivel global înaintea ședinței Fed din 9 decembrie, pe fondul declarațiilor tranșante ale oficialilor americani și al îngrijorărilor privind inflația persistentă; majorarea de dobândă cu 25 puncte de bază a susținut cursul dolarului, care a crescut față de leu chiar și în zilele în care euro a rămas aproape neschimbat.
+    https://www.khaleejtimes.com/dollar-holds-firm-ahead-of-expected-fed-hike-rate-outlook-takes-centre-stage
+    https://businessday.co.za/world/americas/2026-12-06-wall-st-week-ahead-fed-rate-decision-puts-stock-markets-shaky-recovery-to-the-test
+- EUR/USD: 1,0820 (11.12) · zi −0,32% · 7 zile +0,18% · 30 zile −2,76% · 90 zile −6,66%
+  De ce: Euro s-a depreciat ușor în fața dolarului înaintea deciziei Fed din 9 decembrie, pe fondul tonului tranșant al oficialilor americani și al inflației de bază încă ridicate (3,3% an/an, peste ținta de 2%); Fed a majorat dobânda cu 25 puncte de bază, iar piețele s-au concentrat pe semnalele privind traiectoria dobânzilor în 2027.
+    https://www.khaleejtimes.com/dollar-holds-firm-ahead-of-expected-fed-hike-rate-outlook-takes-centre-stage
+    https://businessday.co.za/world/americas/2026-12-06-wall-st-week-ahead-fed-rate-decision-puts-stock-markets-shaky-recovery-to-the-test
+
+
+ETF-URI (UCITS în EUR; SPY și QQQ nu se vând retailului din UE, SXR8 și SXRV urmăresc aceiași indici)
+- iShares Core S&P 500 (SXR8): 713,25 € (11.12) · zi −0,13% · 7 zile −2,29% · 30 zile −3,51% · 90 zile +0,14%
+  7 zile: S&P 500 în USD −2,12%, efectul cursului EUR/USD −0,18% (aproximativ)
+  30 zile: S&P 500 în USD −6,17%, efectul cursului EUR/USD +2,84% (aproximativ)
+- iShares Nasdaq 100 (SXRV): 1.411,00 € (11.12) · zi +0,37% · 7 zile −1,42% · 30 zile −3,69% · 90 zile −3,06%
+  7 zile: Nasdaq-100 în USD −1,25%, efectul cursului EUR/USD −0,18% (aproximativ)
+  30 zile: Nasdaq-100 în USD −6,35%, efectul cursului EUR/USD +2,84% (aproximativ)
+- Vanguard FTSE All-World (VWCE): 164,97 € (11.12) · zi −0,25% · 7 zile −2,30% · 30 zile −3,11% · 90 zile −0,90%
+- Xtrackers EUR Overnight (XEON): 151,1100 € (11.12) · zi +0,02% · 7 zile +0,07% · 30 zile +0,23% · 90 zile +0,64%
+  Randament anualizat pe ultimele 30 de zile: ~2,86%
+
+
+DOBÂNZI DE REFERINȚĂ ÎN EUR
+- Rata facilității de depozit BCE: 2,50% (13.12) · zi 0,00 pp · 7 zile 0,00 pp · 30 zile 0,00 pp · 90 zile +0,25 pp
+  Ultima schimbare: 16.09.2026, de la 2,25% la 2,50%
+- €STR (dobânda overnight în EUR): 2,443% (10.12) · zi – · 7 zile 0,00 pp · 30 zile +0,01 pp · 90 zile +0,25 pp
+
+
+CELE MAI BUNE OFERTE ACTIVE (EUR ÎNTÂI)
+- Ministerul Finanțelor · Fidelis EUR 10 ani (emisiunea din decembrie 2026): 6,70% pe an · titluri de stat · 10 ani · EUR · minim 1.000 EUR · subscriere până la 22.12.2026
+  https://www.digi24.ro/digieconomic/financiar/ministerul-finantelor-lanseaza-ultima-editie-fidelis-din-2026-dobanzi-de-pana-la-775-la-lei-si-670-la-euro-130567
+- Ministerul Finanțelor · Fidelis EUR 3 ani, tranșă donatori de sânge (emisiunea din decembrie 2026): 5,60% pe an · titluri de stat · 3 ani · EUR · minim 100 EUR · subscriere până la 22.12.2026
+  https://www.digi24.ro/digieconomic/financiar/ministerul-finantelor-lanseaza-ultima-editie-fidelis-din-2026-dobanzi-de-pana-la-775-la-lei-si-670-la-euro-130567
+- Exim Banca Românească · Depozit la termen EUR 12 luni (SuperEuro): 3,50% pe an · depozit la termen · 1 an · EUR · minim 150 EUR · subscriere până la 31.12.2026
+  https://www.economica.net/?p=991475
+- TechVentures Bank · Depozit la termen EUR 12 luni: 2,65% pe an · depozit la termen · 1 an · EUR
+  https://financer.ro/investitii/depozite-bancare/
+- Revolut · Instant Access Savings EUR (plan Plus): 2,50% pe an · cont de economii · la vedere · EUR
+  https://www.revolut.com/ro-RO/legal/pre-contractual-information-instant-access-savings-account/
+- Trade Republic · Interest on cash EUR: 2,50% pe an · cont de economii · la vedere · EUR
+  https://www.traderepublic.com/interest
+- TechVentures Bank · Depozit la termen EUR 6 luni: 2,30% pe an · depozit la termen · 6 luni · EUR
+  https://financer.ro/investitii/depozite-bancare/
+- Patria Bank · Depozit la termen EUR 12 luni: 2,20% pe an · depozit la termen · 1 an · EUR
+  https://financer.ro/investitii/depozite-bancare/
+- Intesa Sanpaolo · Depozit la termen EUR 12 luni: 2,15% pe an · depozit la termen · 1 an · EUR
+  https://financer.ro/investitii/depozite-bancare/
+- Intesa Sanpaolo · Depozit la termen EUR 24 luni: 2,15% pe an · depozit la termen · 2 ani · EUR
+  https://financer.ro/investitii/depozite-bancare/
+
+ȘTIRI CARE AU CONTAT
+- Ministerul Finanțelor lansează ultima ediție Fidelis din 2026. Dobânzi de până la 7,75% la lei și 6,70% la euro (Digi24)
+  Noua emisiune Fidelis (15–22 decembrie) oferă dobânzi neimpozabile de până la 6,70% la euro, o opțiune directă pentru cash-ul în euro aflat în așteptare.
+  https://www.digi24.ro/digieconomic/financiar/ministerul-finantelor-lanseaza-ultima-editie-fidelis-din-2026-dobanzi-de-pana-la-775-la-lei-si-670-la-euro-130567
+- Wall St Week Ahead-Fed interest rate outlook set to test US stocks' fragile rebound (Reuters, 06.12.2026)
+  Fed a majorat dobânda cu 25 puncte de bază pe 9 decembrie, iar tonul pentru 2027 influențează atât dolarul, cât și bursele americane care stau la baza SXR8 și SXRV.
+  https://businessday.co.za/world/americas/2026-12-06-wall-st-week-ahead-fed-rate-decision-puts-stock-markets-shaky-recovery-to-the-test
+- Dollar holds firm ahead of expected Fed hike, rate outlook takes centre stage (Khaleej Times, 09.12.2026)
+  Dolarul a rămas puternic în fața euro înaintea deciziei Fed, un factor direct pentru cursul EUR/USD și, indirect, pentru USD/RON.
+  https://www.khaleejtimes.com/dollar-holds-firm-ahead-of-expected-fed-hike-rate-outlook-takes-centre-stage
+- S&P, Nasdaq Rallies Stall as Markets Ready for the Fed (FOREX.com)
+  Avansul bursier s-a oprit înaintea ședinței Fed, relevant pentru valoarea în euro a SXR8 și SXRV, care urmăresc S&P 500 și Nasdaq-100.
+  https://www.forex.com/en-us/news-and-analysis/sandp-nasdaq-rallies-stall-as-markets-ready-for-the-fed/
+
+--
+Informativ, nu este consultanță de investiții. Verifică la sursă înainte să decizi.
+Generat automat de finance-digest: https://github.com/teodorio95-portofolio/finance-digest/tree/data/digests
