@@ -3,7 +3,8 @@
  "stem": "2026-12-13-saptamanal",
  "subject": "Bani în euro: săptămâna 07.12–13.12: EUR/RON 5,3496 (+0,01%) · S&P 500 −2,29% · Nasdaq −1,42%",
  "attachments": [],
- "status": "pending",
- "attempts": 0,
- "last_error": null
+ "status": "sent",
+ "attempts": 1,
+ "last_error": null,
+ "sent_at": "2026-12-13T07:07:06+00:00"
 }
