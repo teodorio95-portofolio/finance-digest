@@ -1,21 +1,20 @@
 BANI ÎN EURO · curs, ETF-uri, dobânzi
 Duminică, 13 decembrie 2026
-9 oferte noi · 1 dobândă schimbată
+1 dobândă schimbată
 
 PE SCURT
-- Dolarul s-a întărit după ce Fed a semnalat încă două majorări de dobândă, iar USD/RON a crescut; EUR/RON a rămas practic stabil.
-- Bursele americane (S&P 500, Nasdaq 100) s-au redresat pe 11 decembrie după o scădere puternică în ziua precedentă, pe fondul aceloraș temeri legate de dobânzile Fed.
-- Ministerul Finanțelor lansează ultima ediție Fidelis din 2026 (15-22 decembrie), cu dobânzi anunțate de până la 7,75% la lei și 6,70% la euro.
+- Fed a majorat dobânda la 4–4,25% și semnalează alte majorări în 2027; dolarul s-a întărit, iar bursele americane au scăzut puternic.
+- Leul rămâne stabil față de euro, iar dobânda de referință a BCE e neschimbată la 2,5%, fără presiune nouă pe depozitele în euro.
+- Ministerul Finanțelor lansează ultima ediție Fidelis din 2026 (15–22 decembrie), cu dobânzi de până la 7,75% în lei și 6,70% în euro.
 
 CURS VALUTAR
 - EUR/RON: 5,3496 (11.12, fără cotație nouă) · zi 0,00% · 7 zile +0,01% · 30 zile +0,07%
 - USD/RON: 4,9396 (11.12, fără cotație nouă) · zi +0,39% · 7 zile −0,30% · 30 zile +2,93%
-  De ce: Creșterea cursului USD/RON vine din întărirea generală a dolarului pe piețele valutare, pe fondul semnalelor Fed privind noi majorări de dobândă, nu dintr-o mișcare specifică leului; EUR/RON a rămas aproape neschimbat.
+  De ce: Avansul dolarului față de leu urmează întărirea generală a dolarului pe piețele valutare, după majorarea dobânzii Fed și semnalul unor noi creșteri în 2027, potrivit fxstreet.com.
     https://www.fxstreet.com/news/euro-drops-as-fed-raises-rates-signals-two-more-hikes-in-2027-202612091921
 - EUR/USD: 1,0820 (11.12, fără cotație nouă) · zi −0,32% · 7 zile +0,18% · 30 zile −2,76%
-  De ce: Euro s-a depreciat față de dolar pe 11 decembrie, după ce Fed a semnalat încă două majorări de dobândă pentru 2027; FXStreet notează că vânzătorii au dominat piața în această săptămână.
+  De ce: Dolarul s-a întărit ușor în fața euro după ce Fed a majorat dobânda de referință cu un sfert de punct, la 4%–4,25%, și a semnalat încă două majorări pentru 2027. Perspectiva unor dobânzi americane mai mari a susținut dolarul, potrivit fxstreet.com.
     https://www.fxstreet.com/news/euro-drops-as-fed-raises-rates-signals-two-more-hikes-in-2027-202612091921
-    https://www.fxstreet.com/analysis/eur-usd-weekly-forecast-bears-seized-control-as-us-fed-hinted-at-more-hikes-202612111501
 
 
 ETF-URI (UCITS în EUR; SPY și QQQ nu se vând retailului din UE, SXR8 și SXRV urmăresc aceiași indici)
@@ -37,66 +36,27 @@ DOBÂNZI DE REFERINȚĂ ÎN EUR
 
 
 OPORTUNITĂȚI NOI SAU SCHIMBATE
-- Intesa Sanpaolo · Depozit la termen EUR 36 luni: 2,15% pe an [nou]
-  depozit la termen · 3 ani · EUR
-  Dobândă brută, impozitată 10% la sursă.
-  https://financer.ro/investitii/depozite-bancare/
-- ProCredit Bank · Depozit la termen EUR 24 luni: 2,00% pe an [nou]
-  depozit la termen · 2 ani · EUR
-  Dobândă brută, impozitată 10% la sursă.
-  https://financer.ro/investitii/depozite-bancare/
-- ProCredit Bank · Depozit la termen EUR 36 luni: 2,00% pe an [nou]
-  depozit la termen · 3 ani · EUR
-  Dobândă brută, impozitată 10% la sursă.
-  https://financer.ro/investitii/depozite-bancare/
-- Patria Bank · Depozit la termen EUR 24 luni: 2,00% pe an [nou]
-  depozit la termen · 2 ani · EUR
-  Dobândă brută, impozitată 10% la sursă.
-  https://financer.ro/investitii/depozite-bancare/
-- TechVentures Bank · Depozit la termen EUR 36 luni: 1,80% pe an [nou]
-  depozit la termen · 3 ani · EUR
-  Dobândă brută, impozitată 10% la sursă.
-  https://financer.ro/investitii/depozite-bancare/
-- TBI Bank · Depozit la termen EUR 36 luni: 1,80% pe an [nou]
-  depozit la termen · 3 ani · EUR
-  Dobândă brută, impozitată 10% la sursă.
-  https://financer.ro/investitii/depozite-bancare/
-- Banca Transilvania · Depozit la termen EUR 24 luni: 1,60% pe an [nou]
-  depozit la termen · 2 ani · EUR
-  Dobândă brută, impozitată 10% la sursă.
-  https://financer.ro/investitii/depozite-bancare/
-- TBI Bank · Depozit la termen EUR 24 luni: 1,60% pe an [nou]
-  depozit la termen · 2 ani · EUR
-  Dobândă brută, impozitată 10% la sursă.
-  https://financer.ro/investitii/depozite-bancare/
-- Libra Internet Bank · Depozit la termen EUR 24 luni: 1,50% pe an [nou]
-  depozit la termen · 2 ani · EUR
-  Dobândă brută, impozitată 10% la sursă.
-  https://financer.ro/investitii/depozite-bancare/
-- Ministerul Finanțelor · Fidelis RON 2 ani (emisiunea din decembrie 2026): 6,75% pe an [dobândă schimbată: 7,75% → 6,75%]
-  titluri de stat · 2 ani · RON · minim 5000 RON · subscriere până la 22.12.2026
-  Venit scutit de impozit; subscriere minimă 5.000 RON.
+- Ministerul Finanțelor · Fidelis RON 2 ani, tranșă donatori de sânge (emisiunea din decembrie 2026): 7,75% pe an [dobândă schimbată: 6,75% → 7,75%]
+  titluri de stat · 2 ani · RON · minim 500 RON · subscriere până la 22.12.2026
+  Dobândă neimpozabilă; rezervată donatorilor de sânge din 1 iulie 2026; sumă minimă 500 lei.
   https://www.digi24.ro/digieconomic/financiar/ministerul-finantelor-lanseaza-ultima-editie-fidelis-din-2026-dobanzi-de-pana-la-775-la-lei-si-670-la-euro-130567
 
 ȘTIRI CARE AU CONTAT
-- EUR/USD Weekly Forecast: Bears seized control as US Fed hinted at more hikes (FXStreet, 11.12.2026)
-  Dolarul mai puternic înseamnă un euro mai slab, context relevant pentru oricine ține bani în euro și urmărește cursul.
-  https://www.fxstreet.com/analysis/eur-usd-weekly-forecast-bears-seized-control-as-us-fed-hinted-at-more-hikes-202612111501
 - Euro drops as Fed raises rates, signals two more hikes in 2027 (FXStreet, 09.12.2026)
-  Mai multe majorări de dobândă anunțate de Fed pot ține dolarul puternic și pune presiune pe euro pe termen scurt.
+  Dobânzile americane mai mari susțin dolarul și pot ține euro sub presiune pe termen scurt.
   https://www.fxstreet.com/news/euro-drops-as-fed-raises-rates-signals-two-more-hikes-in-2027-202612091921
-- Stock Market Today: Dow, S&P 500, and Nasdaq in Focus Heading Into Noon Trading (247wallst, 11.12.2026)
-  Redresarea bursieră de vineri arată că scăderea indicilor din săptămâna aceasta a fost legată de temerile privind dobânzile, nu de o problemă structurală.
-  https://247wallst.com/investing/2026/12/11/stock-market-today-dow-sp-500-and-nasdaq-in-focus-heading-into-noon-trading/
+- US stocks tumble on AI financing worries, Fed hike and inflation (Business Today, 11.12.2026)
+  Scăderea bursei americane, dacă se continuă, se va reflecta cu o zi întârziere și în SXR8/SXRV, ETF-urile pe S&P 500 și Nasdaq-100.
+  https://www.businesstoday.com.my/2026/12/11/us-stocks-tumble-on-ai-financing-worries-fed-hike-and-inflation/
+- EUR/USD Weekly Forecast: US employment, inflation data to shape market mood (FXStreet, 12.12.2026)
+  Datele americane din săptămâna următoare pot mișca în continuare cursul euro/dolar și, implicit, cel pentru leu.
+  https://www.fxstreet.com/analysis/eur-usd-weekly-forecast-us-employment-inflation-data-to-shape-market-mood-202512121509
 - Ministerul Finanțelor lansează ultima ediție Fidelis din 2026. Dobânzi de până la 7,75% la lei și 6,70% la euro (Digi24)
-  Ultima ediție Fidelis din 2026 se desfășoară între 15 și 22 decembrie și include emisiuni noi în euro, utile pentru cineva care caută o alternativă la depozit.
+  Noua tranșă Fidelis, inclusiv cea în euro la 6,70%, e o alternativă directă la un depozit pentru cineva care așteaptă să investească.
   https://www.digi24.ro/digieconomic/financiar/ministerul-finantelor-lanseaza-ultima-editie-fidelis-din-2026-dobanzi-de-pana-la-775-la-lei-si-670-la-euro-130567
-- Romania cuts its budget deficit, but interest spending rises by 26.3% (Bursa.ro)
-  Deficitul bugetar în scădere susține stabilitatea leului pe termen mediu, chiar dacă costul datoriei rămâne ridicat.
-  https://www.bursa.ro/romania-cuts-its-budget-deficit-but-interest-spending-rises-by-263-procente-63823163
-- Fitch Maintains Romania's Investment Grade Rating, Warns Over Political Instability and Budget Deficit (SpotMedia)
-  Menținerea ratingului de țară la nivel investment grade reduce riscul unei deprecieri bruște a leului, relevant pentru cine ține bani în euro în România.
-  https://spotmedia.ro/en/news/business/fitch-maintains-romanias-investment-grade-rating-warns-over-political-instability-and-budget-deficit
+- Cât crește euro la cursul BNR în 2026, ce se întâmplă cu prețurile și deficitul anul acesta – CFA România (economica.net)
+  Analiștii CFA leagă stabilitatea leului de corecția deficitului bugetar, un factor de fond pentru cineva care economisește în euro în România.
+  https://economica.net/cat-creste-euro-la-cursul-bnr-in-2026-ce-se-intampla-cu-preturile-si-deficitul-anul-acesta-cfa-romania_917149.html
 
 --
 Informativ, nu este consultanță de investiții. Verifică la sursă înainte să decizi.
