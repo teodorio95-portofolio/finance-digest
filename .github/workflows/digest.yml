@@ -23,8 +23,8 @@ on:
         options: [daily, weekly]
         default: daily
 
-permissions:
-  contents: write
+# Nothing at workflow level; the job asks for what it needs.
+permissions: {}
 
 concurrency:
   group: digest
@@ -38,8 +38,18 @@ jobs:
   digest:
     runs-on: ubuntu-latest
     timeout-minutes: 20
+    # Secrets live in the `prod` environment, which only `main` may deploy to:
+    # a run dispatched on any other ref gets no secrets.
+    environment: prod
+    permissions:
+      contents: write # push state, digests and the outbox to the data branch
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          # No token left in .git/config: third-party code later in this job
+          # (npm-installed Claude CLI, uv packages) cannot reuse it. Only the
+          # commit steps get GH_TOKEN, see scripts/commit-data.sh.
+          persist-credentials: false
 
       - name: Check out the data branch into out/ (created on the first run)
         run: |
@@ -57,7 +67,7 @@ jobs:
           fi
           echo "LINK=https://github.com/$GITHUB_REPOSITORY/tree/data/digests" >> "$GITHUB_ENV"
 
-      - uses: astral-sh/setup-uv@v10.2.0
+      - uses: astral-sh/setup-uv@c18668ad3cf93ea998bef934396af7bb5c839dc7 # v10.2.0
         with:
           enable-cache: true
 
@@ -68,6 +78,7 @@ jobs:
         env:
           MAIL_USERNAME: ${{ secrets.MAIL_USERNAME }}
           MAIL_PASSWORD: ${{ secrets.MAIL_PASSWORD }}
+          GH_TOKEN: ${{ github.token }}
         run: |
           uv run finance send --root out || echo "::warning::a pending email failed again; it stays in the outbox"
           scripts/commit-data.sh "outbox: retry $TODAY"
@@ -142,6 +153,8 @@ jobs:
       # State, digest and the pending outbox entry are committed BEFORE sending,
       # so a failed send is retried by the next run instead of being lost.
       - name: Commit state and digest
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           scripts/commit-data.sh "digest: $STEM"
 
@@ -154,6 +167,8 @@ jobs:
 
       - name: Commit delivery status
         if: always() && steps.decide.outputs.send == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           scripts/commit-data.sh "outbox: $STEM"
 
