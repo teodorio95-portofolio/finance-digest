@@ -1,0 +1,67 @@
+BANI ÎN EURO · curs, ETF-uri, dobânzi
+Marți, 15 decembrie 2026
+1 ofertă nouă · 3 mișcări notabile
+
+PE SCURT
+- Dolarul s-a întărit după un Fed "hawkish" care semnalează încă două majorări de dobândă în 2027; euro a atins minimul anului la 1,0754 USD, leul rămânând stabil față de euro.
+- Bursele americane își continuă revenirea după teama de "balon AI" din săptămâna trecută, pe fondul scăderii petrolului, dar o parte din câștigul în euro al ETF-urilor vine din dolarul mai puternic, nu din bursă.
+- Ministerul Finanțelor lansează ultima ediție Fidelis din 2026 (15-22 decembrie), cu dobânzi de până la 6,70% în euro.
+
+CURS VALUTAR
+- EUR/RON: 5,3487 (14.12) · zi −0,02% · 7 zile +0,02% · 30 zile −0,02%
+- USD/RON: 4,9698 (14.12) · zi +0,61% · 7 zile +0,98% · 30 zile +2,62%
+  De ce: Creșterea cursului dolar/leu vine din întărirea globală a dolarului, nu dintr-o mișcare specifică leului: Fed a majorat dobânda și a semnalat încă două creșteri în 2027, ceea ce a împins dolarul la maxime, potrivit FXStreet și Trading Economics.
+    https://www.fxstreet.com/news/euro-drops-as-fed-raises-rates-signals-two-more-hikes-in-2027-202612091921
+    https://tradingeconomics.com/euro-area/currency/news/583463
+- EUR/USD: 1,0754 (14.12) · zi −0,61% · 7 zile −1,02% · 30 zile −2,70%
+  De ce: Perechea euro/dolar a atins un nou minim al anului, după ce Fed a majorat dobânda și a semnalat alte creșteri pentru 2027, susținând dolarul în defavoarea euro, potrivit FXStreet.
+    https://www.fxstreet.com/analysis/eur-usd-weekly-forecast-bears-seized-control-as-us-fed-hinted-at-more-hikes-202612111501
+    https://tradingeconomics.com/euro-area/currency/news/584175
+
+
+ETF-URI (UCITS în EUR; SPY și QQQ nu se vând retailului din UE, SXR8 și SXRV urmăresc aceiași indici)
+- iShares Core S&P 500 (SXR8): 712,54 € (14.12) · zi +0,96% · 7 zile −0,81% · 30 zile −3,54%
+  7 zile: S&P 500 în USD −1,82%, efectul cursului EUR/USD +1,03% (aproximativ)
+  30 zile: S&P 500 în USD −6,14%, efectul cursului EUR/USD +2,77% (aproximativ)
+- iShares Nasdaq 100 (SXRV): 1.416,00 € (14.12) · zi +1,29% · 7 zile +1,17% · 30 zile −2,53%
+  7 zile: Nasdaq-100 în USD +0,14%, efectul cursului EUR/USD +1,03% (aproximativ)
+  30 zile: Nasdaq-100 în USD −5,16%, efectul cursului EUR/USD +2,77% (aproximativ)
+  De ce: Nasdaq-100 își continuă revenirea după vânzarea masivă provocată de temerile legate de un "balon AI", ajutat și de scăderea prețului petrolului, potrivit Business Today Malaysia. Totuși, o bună parte din câștigul în euro al ultimei săptămâni a venit din întărirea dolarului, nu din performanța bursieră în sine, care a fost aproape neschimbată.
+    https://www.businesstoday.com.my/2026/12/12/wall-street-tech-stocks-bounce-back-as-oil-prices-slide/
+    https://247wallst.com/investing/2026/12/11/the-nasdaqs-2026-gain-is-almost-gone-after-a-3-plunge/
+- Vanguard FTSE All-World (VWCE): 164,78 € (14.12) · zi +0,97% · 7 zile −0,99% · 30 zile −3,12%
+- Xtrackers EUR Overnight (XEON): 151,1100 € (14.12) · zi +0,03% · 7 zile +0,05% · 30 zile +0,22%
+  Randament anualizat pe ultimele 30 de zile: ~2,61%
+
+
+DOBÂNZI DE REFERINȚĂ ÎN EUR
+- Rata facilității de depozit BCE: 2,50% (15.12) · zi 0,00 pp · 7 zile 0,00 pp · 30 zile 0,00 pp
+  Ultima schimbare: 16.09.2026, de la 2,25% la 2,50%
+- €STR (dobânda overnight în EUR): 2,442% (11.12) · zi 0,00 pp · 7 zile 0,00 pp · 30 zile +0,01 pp
+
+
+OPORTUNITĂȚI NOI SAU SCHIMBATE
+- BRD · Depozit la termen EUR 12 luni: 1,50% pe an [nou]
+  depozit la termen · 1 an · EUR
+  https://financer.ro/investitii/depozite-bancare/
+
+ȘTIRI CARE AU CONTAT
+- Ministerul Finanțelor lansează ultima ediție Fidelis din 2026. Dobânzi de până la 7,75% la lei și 6,70% la euro (Digi24)
+  Noua ediție Fidelis (15-22 decembrie) oferă dobânzi neimpozabile de până la 6,70% în euro, o alternativă directă la depozitele în euro.
+  https://www.digi24.ro/digieconomic/financiar/ministerul-finantelor-lanseaza-ultima-editie-fidelis-din-2026-dobanzi-de-pana-la-775-la-lei-si-670-la-euro-130567
+- BCE nu exclude reduceri de dobânzi în 2026 după menținerea ratelor (Financiarul.ro)
+  Dacă BCE reduce dobânzile anul viitor, randamentele la depozitele și titlurile în euro vor scădea, așa că momentul contează pentru cine așteaptă să blocheze o dobândă.
+  https://financiarul.ro/externe/bce-nu-exclude-reduceri-de-dobanzi-in-2026-dupa-mentinerea-ratelor/
+- Euro drops as Fed raises rates, signals two more hikes in 2027 (FXStreet, 09.12.2026)
+  Un dolar mai puternic pe fondul politicii Fed înseamnă un curs dolar/leu mai mare și presiune suplimentară asupra activelor în dolari convertite în euro.
+  https://www.fxstreet.com/news/euro-drops-as-fed-raises-rates-signals-two-more-hikes-in-2027-202612091921
+- Wall Street tech stocks bounce back as oil prices slide (Business Today Malaysia, 12.12.2026)
+  Revenirea tech-ului afectează direct SXRV și SXR8, care urmăresc Nasdaq-100 și S&P 500.
+  https://www.businesstoday.com.my/2026/12/12/wall-street-tech-stocks-bounce-back-as-oil-prices-slide/
+- The Nasdaq's 2026 Gain Is Almost Gone After a 3% Plunge (24/7 Wall St., 11.12.2026)
+  Arată cât de volatilă a fost luna decembrie pentru acțiunile tech, context util pentru fluctuațiile recente ale SXRV.
+  https://247wallst.com/investing/2026/12/11/the-nasdaqs-2026-gain-is-almost-gone-after-a-3-plunge/
+
+--
+Informativ, nu este consultanță de investiții. Verifică la sursă înainte să decizi.
+Generat automat de finance-digest: https://github.com/teodorio95-portofolio/finance-digest/tree/data/digests
