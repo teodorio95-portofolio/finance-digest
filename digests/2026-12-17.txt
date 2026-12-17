@@ -1,0 +1,58 @@
+BANI ÎN EURO · curs, ETF-uri, dobânzi
+Joi, 17 decembrie 2026
+1 dobândă schimbată
+
+PE SCURT
+- Dolarul s-a întărit după ce Fed a majorat dobânda și a semnalat noi creșteri în 2027, ceea ce a împins EUR/USD în jos și se vede și în cursul dolar/leu.
+- Cursul euro/leu rămâne practic neschimbat, spre deosebire de dolar, care s-a scumpit pe fondul deciziei Fed.
+- Ultima ediție Fidelis din 2026 (15-22 decembrie) oferă dobânzi neimpozabile de până la 6,70% la euro, o alternativă la depozitele bancare pentru cine așteaptă să investească.
+
+CURS VALUTAR
+- EUR/RON: 5,3459 (16.12) · zi +0,01% · 7 zile −0,07% · 30 zile −0,07%
+- USD/RON: 4,9913 (16.12) · zi +0,33% · 7 zile +1,38% · 30 zile +2,70%
+  De ce: Creșterea cursului dolar/leu vine din întărirea generală a dolarului, după ce Fed a majorat dobânda de referință (a doua majorare din 2026) și a semnalat încă două majorări pentru 2027, conform FXStreet. Este un efect al pieței valutare globale, nu al leului în sine.
+    https://www.fxstreet.com/news/euro-drops-as-fed-raises-rates-signals-two-more-hikes-in-2027-202612091921
+- EUR/USD: 1,0704 (16.12) · zi −0,27% · 7 zile −1,62% · 30 zile −2,81%
+  De ce: Euro a scăzut față de dolar după ce Fed a majorat dobânda și a indicat o poziție mai fermă pentru 2027, iar analiștii FXStreet notează că tendința de slăbire a euro s-a menținut și în săptămâna următoare deciziei.
+    https://www.fxstreet.com/news/euro-drops-as-fed-raises-rates-signals-two-more-hikes-in-2027-202612091921
+    https://www.fxstreet.com/analysis/eur-usd-weekly-forecast-bears-seized-control-as-us-fed-hinted-at-more-hikes-202612111501
+
+
+ETF-URI (UCITS în EUR; SPY și QQQ nu se vând retailului din UE, SXR8 și SXRV urmăresc aceiași indici)
+- iShares Core S&P 500 (SXR8): 698,04 € (16.12) · zi +0,55% · 7 zile −3,17% · 30 zile −4,00%
+  7 zile: S&P 500 în USD −4,73%, efectul cursului EUR/USD +1,64% (aproximativ)
+  30 zile: S&P 500 în USD −6,70%, efectul cursului EUR/USD +2,90% (aproximativ)
+- iShares Nasdaq 100 (SXRV): 1.391,00 € (16.12) · zi +0,93% · 7 zile −1,95% · 30 zile −1,96%
+  7 zile: Nasdaq-100 în USD −3,54%, efectul cursului EUR/USD +1,64% (aproximativ)
+  30 zile: Nasdaq-100 în USD −4,72%, efectul cursului EUR/USD +2,90% (aproximativ)
+- Vanguard FTSE All-World (VWCE): 161,51 € (16.12) · zi +0,14% · 7 zile −3,12% · 30 zile −3,73%
+- Xtrackers EUR Overnight (XEON): 151,1400 € (16.12) · zi +0,02% · 7 zile +0,06% · 30 zile +0,22%
+  Randament anualizat pe ultimele 30 de zile: ~2,70%
+
+
+DOBÂNZI DE REFERINȚĂ ÎN EUR
+- Rata facilității de depozit BCE: 2,50% (17.12) · zi 0,00 pp · 7 zile 0,00 pp · 30 zile 0,00 pp
+  Ultima schimbare: 16.09.2026, de la 2,25% la 2,50%
+- €STR (dobânda overnight în EUR): 2,443% (15.12) · zi 0,00 pp · 7 zile 0,00 pp · 30 zile 0,00 pp
+
+
+OPORTUNITĂȚI NOI SAU SCHIMBATE
+- Exim Banca Românească · Depozit Plus Activ EUR 7 luni: 2,90% pe an [dobândă schimbată: 3,10% → 2,90%]
+  depozit la termen · 7 luni · EUR · minim 150 EUR
+  Doar pentru clienți existenți cu salariu sau pensie virată în cont; fonduri noi, dobândă fixă, fără reînnoire automată.
+  https://www.economica.net/?p=991475
+
+ȘTIRI CARE AU CONTAT
+- Ministerul Finanțelor lansează ultima ediție Fidelis din 2026. Dobânzi de până la 7,75% la lei și 6,70% la euro (Digi24, 15.12.2026)
+  Noua ediție Fidelis (15-22 decembrie) oferă dobânzi neimpozabile de până la 6,70% la titlurile în euro, alternativă la depozitele bancare pentru cine așteaptă să investească.
+  https://www.digi24.ro/digieconomic/financiar/ministerul-finantelor-lanseaza-ultima-editie-fidelis-din-2026-dobanzi-de-pana-la-775-la-lei-si-670-la-euro-130567
+- Euro drops as Fed raises rates, signals two more hikes in 2027 (FXStreet, 09.12.2026)
+  Fed a majorat dobânda și a anunțat încă două majorări pentru 2027, ceea ce întărește dolarul și influențează indirect cursul dolar/leu pentru cine ține economii și în dolari.
+  https://www.fxstreet.com/news/euro-drops-as-fed-raises-rates-signals-two-more-hikes-in-2027-202612091921
+- EUR/USD Weekly Forecast: Bears seized control as US Fed hinted at more hikes (FXStreet, 11.12.2026)
+  Perspectiva pe termen scurt arată euro sub presiune față de dolar cât timp Fed menține un ton ferm, relevant pentru cine are expunere la active în dolari.
+  https://www.fxstreet.com/analysis/eur-usd-weekly-forecast-bears-seized-control-as-us-fed-hinted-at-more-hikes-202612111501
+
+--
+Informativ, nu este consultanță de investiții. Verifică la sursă înainte să decizi.
+Generat automat de finance-digest: https://github.com/teodorio95-portofolio/finance-digest/tree/data/digests
