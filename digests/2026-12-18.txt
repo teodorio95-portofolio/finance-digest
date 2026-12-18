@@ -1,0 +1,68 @@
+BANI ÎN EURO · curs, ETF-uri, dobânzi
+Vineri, 18 decembrie 2026
+3 mișcări notabile
+
+PE SCURT
+- SXR8, SXRV și VWCE au sărit ieri pe fondul unui reviriment puternic al acțiunilor din semiconductori pe Wall Street, nu din cauza cursului euro-dolar.
+- Euro rămâne slab față de dolar: BCE a păstrat dobânda neschimbată pe 17 decembrie, în timp ce Fed a majorat-o pe 9 decembrie și semnalează noi creșteri.
+- Ministerul Finanțelor a lansat ultima ediție Fidelis din 2026, cu dobânzi neimpozabile de până la 6,70% la tranșele în euro.
+
+CURS VALUTAR
+- EUR/RON: 5,3496 (17.12) · zi +0,07% · 7 zile 0,00% · 30 zile +0,02%
+- USD/RON: 4,9971 (17.12) · zi +0,12% · 7 zile +1,55% · 30 zile +2,68%
+  De ce: Creșterea cursului dolar-leu urmează întărirea generală a dolarului la nivel global, alimentată de diferența de dobândă tot mai mare dintre Fed și BCE, potrivit Forex.com.
+    https://www.forex.com/en-uk/news-and-analysis/eur-usd-forecast-is-fed-ecb-policy-divergence-weighing-on-the-euro/
+- EUR/USD: 1,0711 (17.12) · zi +0,07% · 7 zile −1,33% · 30 zile −2,53%
+  De ce: Euro a rămas aproape stabil față de dolar pe 17 decembrie, după ce BCE a păstrat dobânda neschimbată și a dezamăgit așteptările unei majorări, potrivit FXStreet. Diferența de dobândă față de Fed, care a majorat dobânda la 4,00–4,25% pe 9 decembrie și a semnalat noi creșteri, continuă să apese pe euro pe 7 și 30 de zile, potrivit Forex.com.
+    https://www.fxstreet.com/amp/news/eur-usd-remains-bearish-as-ecb-lagarde-plays-down-rate-hike-hopes-202512190906
+    https://www.forex.com/en-uk/news-and-analysis/eur-usd-forecast-is-fed-ecb-policy-divergence-weighing-on-the-euro/
+
+
+ETF-URI (UCITS în EUR; SPY și QQQ nu se vând retailului din UE, SXR8 și SXRV urmăresc aceiași indici)
+- iShares Core S&P 500 (SXR8): 722,64 € (17.12) · zi +2,61% · 7 zile +3,01% · 30 zile +0,19%
+  7 zile: S&P 500 în USD +1,65%, efectul cursului EUR/USD +1,34% (aproximativ)
+  30 zile: S&P 500 în USD −2,34%, efectul cursului EUR/USD +2,60% (aproximativ)
+  De ce: Saltul de 2,6% al SXR8 vine din avansul S&P 500 cu circa 3,2% în dolari pe 17 decembrie, pe fondul unui reviriment al acțiunilor din semiconductori (Nvidia, Arm, AMD), potrivit Motley Fool. Pe 30 de zile, indicele în dolari a scăzut ușor, iar creșterea de 0,19% în euro vine aproape integral din deprecierea euro față de dolar, nu din performanța bursieră.
+    https://www.fool.com/coverage/stock-market-today/2026/12/17/stock-market-midday-dec-17-markets-rally-as-tech-megacaps-rebound-on-chip-optimism/
+- iShares Nasdaq 100 (SXRV): 1.461,20 € (17.12) · zi +3,63% · 7 zile +6,21% · 30 zile +3,49%
+  7 zile: Nasdaq-100 în USD +4,80%, efectul cursului EUR/USD +1,34% (aproximativ)
+  30 zile: Nasdaq-100 în USD +0,88%, efectul cursului EUR/USD +2,60% (aproximativ)
+  De ce: Avansul de 3,6% al SXRV vine din saltul Nasdaq-100 de aproape 4% în dolari pe 17 decembrie, condus de producătorii de cipuri, potrivit Motley Fool și EurasiaBusinessNews. Pe 7 zile, atât performanța indicelui în dolari, cât și deprecierea euro au contribuit aproape în mod egal la creșterea de 6,2% în euro.
+    https://www.fool.com/coverage/stock-market-today/2026/12/17/stock-market-midday-dec-17-markets-rally-as-tech-megacaps-rebound-on-chip-optimism/
+    https://eurasiabusinessnews.com/2026/12/17/stock-market-today-december-17-2026-nasdaq-jumps-almost-4-as-chip-rally-powers-wall-street/
+- Vanguard FTSE All-World (VWCE): 166,38 € (17.12) · zi +2,45% · 7 zile +1,82% · 30 zile +0,14%
+  De ce: Creșterea VWCE de pe 17 decembrie urmează același reviriment al acțiunilor tehnologice americane care domină indicele global FTSE All-World, potrivit Motley Fool.
+    https://www.fool.com/coverage/stock-market-today/2026/12/17/stock-market-midday-dec-17-markets-rally-as-tech-megacaps-rebound-on-chip-optimism/
+- Xtrackers EUR Overnight (XEON): 151,1600 € (17.12) · zi +0,03% · 7 zile +0,07% · 30 zile +0,23%
+  Randament anualizat pe ultimele 30 de zile: ~2,78%
+
+
+DOBÂNZI DE REFERINȚĂ ÎN EUR
+- Rata facilității de depozit BCE: 2,50% (18.12) · zi 0,00 pp · 7 zile 0,00 pp · 30 zile 0,00 pp
+  Ultima schimbare: 16.09.2026, de la 2,25% la 2,50%
+- €STR (dobânda overnight în EUR): 2,443% (16.12) · zi 0,00 pp · 7 zile 0,00 pp · 30 zile 0,00 pp
+
+
+ȘTIRI CARE AU CONTAT
+- Ministerul Finanțelor lansează ultima ediție Fidelis din 2026. Dobânzi de până la 7,75% la lei și 6,70% la euro (Digi24)
+  Ultima emisiune Fidelis din an oferă o alternativă la depozit, cu tranșe în euro la 6,70% pe an, scutite de impozit.
+  https://www.digi24.ro/digieconomic/financiar/ministerul-finantelor-lanseaza-ultima-editie-fidelis-din-2026-dobanzi-de-pana-la-775-la-lei-si-670-la-euro-130567
+- EUR/USD remains weak as the US Dollar firms up in calm markets (FXStreet, 19.12.2026)
+  BCE a păstrat dobânda neschimbată pe 17 decembrie, semn că randamentele depozitelor și titlurilor în euro nu vor crește curând.
+  https://www.fxstreet.com/amp/news/eur-usd-remains-bearish-as-ecb-lagarde-plays-down-rate-hike-hopes-202512190906
+- Stocks Stabilize After Hawkish Fed Raises Interest Rates: Stock Market Today (Kiplinger)
+  Fed a majorat dobânda pe 9 decembrie și a semnalat noi creșteri, ceea ce ține dolarul puternic și presează cursul euro-dolar.
+  https://kiplinger.com/investing/stocks/stocks-stabilize-after-hawkish-fed-raises-interest-rates-stock-market-today
+- Stock market today, December 17, 2026: Nasdaq jumps almost 4% as chip rally powers Wall Street (EurasiaBusinessNews, 17.12.2026)
+  Explică saltul zilnic al ETF-urilor SXR8 și SXRV din digest, venit din acțiunile de cipuri, nu dintr-o schimbare a cursului euro.
+  https://eurasiabusinessnews.com/2026/12/17/stock-market-today-december-17-2026-nasdaq-jumps-almost-4-as-chip-rally-powers-wall-street/
+- The Nasdaq's 2026 Gain Is Almost Gone After a 3% Plunge (24/7 Wall St., 11.12.2026)
+  Arată cât de volatilă a fost luna pentru acțiunile tech înainte de revenirea de pe 17 decembrie, utilă pentru context privind SXRV.
+  https://247wallst.com/investing/2026/12/11/the-nasdaqs-2026-gain-is-almost-gone-after-a-3-plunge/
+- EUR/USD forecast: Is Fed-ECB policy divergence weighing on the euro? (Forex.com)
+  Explică de ce diferența de dobândă Fed-BCE ține leul mai slab față de dolar și mai stabil față de euro.
+  https://www.forex.com/en-uk/news-and-analysis/eur-usd-forecast-is-fed-ecb-policy-divergence-weighing-on-the-euro/
+
+--
+Informativ, nu este consultanță de investiții. Verifică la sursă înainte să decizi.
+Generat automat de finance-digest: https://github.com/teodorio95-portofolio/finance-digest/tree/data/digests
