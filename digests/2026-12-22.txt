@@ -1,0 +1,55 @@
+BANI ÎN EURO · curs, ETF-uri, dobânzi
+Marți, 22 decembrie 2026
+
+PE SCURT
+- Fed a majorat dobânda și a semnalat încă două creșteri în 2027, ceea ce a împins dolarul în sus și a slăbit euro cu peste 2,5% în ultima lună.
+- BCE și-a majorat propriile dobânzi la 2,75% (efectiv din 23 decembrie) și a urcat prognoza de inflație la 3,1% pentru 2027.
+- Ultima emisiune Fidelis din 2026 (15–22 decembrie) oferă până la 6,70% anual la euro, pe 10 ani.
+
+CURS VALUTAR
+- EUR/RON: 5,3493 (21.12) · zi 0,00% · 7 zile +0,01% · 30 zile +0,02%
+- USD/RON: 4,9975 (21.12) · zi +0,13% · 7 zile +0,56% · 30 zile +2,45%
+  De ce: Dolarul s-a scumpit față de euro, deci implicit și față de leu, după ce Fed a majorat dobânda și a semnalat alte două creșteri pentru 2027, lărgind diferențialul de dobândă dintre SUA și zona euro.
+    https://www.mitrade.com/insights/news/live-news/article-1-2306602-20261210
+    https://www.forex.com/en-ca/news-and-analysis/euro-2027-outlook-eur-usd-near-21-month-lows-as-fed-eyes-two-more-hikes-12-18-2026/
+- EUR/USD: 1,0707 (21.12) · zi +0,03% · 7 zile −0,44% · 30 zile −2,58%
+  De ce: Euro a scăzut față de dolar în ultima lună pe fondul deciziei Fed de a majora dobânda și de a semnala alte două majorări în 2027; BCE și-a majorat și ea dobânzile pe 17 decembrie, dar diferențialul a rămas în favoarea dolarului.
+    https://www.mitrade.com/insights/news/live-news/article-1-2306602-20261210
+    https://stockanalysis.com/news/ecb-raises-rates-december-2026/?ksid=3031576619
+
+
+ETF-URI (UCITS în EUR; SPY și QQQ nu se vând retailului din UE, SXR8 și SXRV urmăresc aceiași indici)
+- iShares Core S&P 500 (SXR8): 741,28 € (21.12) · zi +0,54% · 7 zile +5,61% · 30 zile +9,16%
+  7 zile: S&P 500 în USD +5,14%, efectul cursului EUR/USD +0,44% (aproximativ)
+  30 zile: S&P 500 în USD +6,35%, efectul cursului EUR/USD +2,64% (aproximativ)
+- iShares Nasdaq 100 (SXRV): 1.490,80 € (21.12) · zi −0,24% · 7 zile +7,46% · 30 zile +13,89%
+  7 zile: Nasdaq-100 în USD +6,99%, efectul cursului EUR/USD +0,44% (aproximativ)
+  30 zile: Nasdaq-100 în USD +10,96%, efectul cursului EUR/USD +2,64% (aproximativ)
+- Vanguard FTSE All-World (VWCE): 169,80 € (21.12) · zi +0,76% · 7 zile +4,20% · 30 zile +7,88%
+- Xtrackers EUR Overnight (XEON): 151,1900 € (21.12) · zi +0,03% · 7 zile +0,06% · 30 zile +0,22%
+  Randament anualizat pe ultimele 30 de zile: ~2,61%
+
+
+DOBÂNZI DE REFERINȚĂ ÎN EUR
+- Rata facilității de depozit BCE: 2,50% (22.12) · zi 0,00 pp · 7 zile 0,00 pp · 30 zile 0,00 pp
+  Ultima schimbare: 16.09.2026, de la 2,25% la 2,50%
+- €STR (dobânda overnight în EUR): 2,447% (18.12) · zi 0,00 pp · 7 zile 0,00 pp · 30 zile 0,00 pp
+
+
+ȘTIRI CARE AU CONTAT
+- ECB raises rates by 0.25% to 2.75%, staff lift inflation forecasts (StockAnalysis, 17.12.2026)
+  BCE a majorat dobânda de depozit la 2,75% din 23 decembrie și a urcat prognoza de inflație, un semnal pentru randamentele viitoare la numerarul în euro.
+  https://stockanalysis.com/news/ecb-raises-rates-december-2026/?ksid=3031576619
+- Euro drops as Fed raises rates, signals two more hikes in 2027 (Mitrade, 10.12.2026)
+  Fed a majorat dobânda și a semnalat noi creșteri în 2027, ceea ce a slăbit euro față de dolar și explică o parte din scumpirea dolarului față de leu.
+  https://www.mitrade.com/insights/news/live-news/article-1-2306602-20261210
+- Euro 2027 Outlook: EUR/USD Near 21-Month Lows as Fed Eyes Two More Hikes (Forex.com, 18.12.2026)
+  Euro e aproape de minimul ultimelor 21 de luni față de dolar, context util pentru cine ține sume în euro și urmărește cursul înainte de a investi.
+  https://www.forex.com/en-ca/news-and-analysis/euro-2027-outlook-eur-usd-near-21-month-lows-as-fed-eyes-two-more-hikes-12-18-2026/
+- Ministerul Finanțelor lansează ultima ediție Fidelis din 2026. Dobânzi de până la 7,75% la lei și 6,70% la euro (Digi24, 09.12.2026)
+  Ultima emisiune Fidelis din 2026 (15–22 decembrie) oferă până la 6,70% anual la euro pe 10 ani, o alternativă pentru sumele în euro care așteaptă să fie investite.
+  https://www.digi24.ro/digieconomic/financiar/ministerul-finantelor-lanseaza-ultima-editie-fidelis-din-2026-dobanzi-de-pana-la-775-la-lei-si-670-la-euro-130567
+
+--
+Informativ, nu este consultanță de investiții. Verifică la sursă înainte să decizi.
+Generat automat de finance-digest: https://github.com/teodorio95-portofolio/finance-digest/tree/data/digests
