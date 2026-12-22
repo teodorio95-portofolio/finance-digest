@@ -1,0 +1,109 @@
+BANI ÎN EURO · rezumatul săptămânii
+Marți, 22 decembrie 2026
+3 mișcări notabile
+
+PE SCURT
+- Cursul EUR/RON a rămas stabil, dar USD/RON a urcat ușor pe fondul unui dolar mai ferm după majorările de dobândă ale Fed (la 4–4,25%) și BCE (la 2,75%) din decembrie.
+- Bursele au urcat: SXR8 și SXRV sunt aproape de maximele ultimelor 12 luni, pe un raliu tehnologic/semiconductori, deși Nasdaq rămâne mai volatil (vol30 ~39%).
+- BCE duce dobânda de depozit la 2,75% din 23 decembrie, iar ultima emisiune Fidelis din 2026 oferă până la 6,70% la euro, neimpozabil.
+
+CURS VALUTAR
+- EUR/RON: 5,3492 (22.12) · zi 0,00% · 7 zile +0,07% · 30 zile +0,02% · 90 zile +1,33%
+- USD/RON: 4,9988 (22.12) · zi +0,03% · 7 zile +0,48% · 30 zile +2,47% · 90 zile +8,05%
+  De ce: Cum EUR/RON a stat aproape pe loc, urcarea USD/RON vine din întărirea dolarului față de euro, pe fondul dobânzii Fed mai ferme din 9 decembrie, care a contrabalansat majorarea de dobândă a BCE.
+    https://www.centralbanking.com/central-banks/monetary-policy/monetary-policy-decisions/7978186/fed-delivers-25bp-hike-at-final-meeting-of-2026
+    https://www.tradingnews.com/news/eur-usd-holds-10764-above-21-month-low-as-ecb-hike-to-275-sets-up-10900-usd-retest
+- EUR/USD: 1,0690 (22.12) · zi −0,16% · 7 zile −0,40% · 30 zile −2,73% · 90 zile −6,32%
+  De ce: Euro a rămas slab în fața dolarului: Fed a majorat dobânda la 4–4,25% pe 9 decembrie, semnalând încă două creșteri în 2027, iar chiar și majorarea BCE la 2,75% din 17 decembrie nu a dus euro departe de un minim din ultimele 21 de luni.
+    https://www.centralbanking.com/central-banks/monetary-policy/monetary-policy-decisions/7978186/fed-delivers-25bp-hike-at-final-meeting-of-2026
+    https://www.tradingnews.com/news/eur-usd-holds-10764-above-21-month-low-as-ecb-hike-to-275-sets-up-10900-usd-retest
+
+
+ETF-URI (UCITS în EUR; SPY și QQQ nu se vând retailului din UE, SXR8 și SXRV urmăresc aceiași indici)
+- iShares Core S&P 500 (SXR8): 737,62 € (22.12) · zi −0,49% · 7 zile +6,26% · 30 zile +8,62% · 90 zile +1,27%
+  SMA50/200: 726,47 / 699,52 € · preț peste ambele medii
+  RSI(14): 57,1 · Volatilitate anualizată (30 ședințe): 27,2%
+  Față de maxim: 30 zile −0,49% · 90 zile −2,09% · 365 zile −2,09%
+  Interval 52 săptămâni: 593,19–753,40 €
+  7 zile: S&P 500 în USD +5,83%, efectul cursului EUR/USD +0,40% (aproximativ)
+  30 zile: S&P 500 în USD +5,65%, efectul cursului EUR/USD +2,81% (aproximativ)
+  De ce: Creșterea săptămânală de 6,3% în EUR vine aproape în întregime din indicele S&P 500 în dolari (+5,8%), pe un raliu al sectorului tehnologic și al semiconductorilor (fondul SOXX a urcat 5% două zile la rând), cursul EUR/USD adăugând doar 0,4%.
+    https://journalarta.com/en/2026/12/19/sp-500-gains-3-33-for-the-week-as-tech-rebound-offsets-rate-pressure/
+- iShares Nasdaq 100 (SXRV): 1.472,20 € (22.12) · zi −1,25% · 7 zile +6,83% · 30 zile +12,47% · 90 zile −4,04%
+  SMA50/200: 1.443,08 / 1.428,98 € · preț peste ambele medii
+  RSI(14): 56,2 · Volatilitate anualizată (30 ședințe): 39,1%
+  Față de maxim: 30 zile −1,49% · 90 zile −8,09% · 365 zile −8,09%
+  Interval 52 săptămâni: 1.147,09–1.601,82 €
+  7 zile: Nasdaq-100 în USD +6,40%, efectul cursului EUR/USD +0,40% (aproximativ)
+  30 zile: Nasdaq-100 în USD +9,40%, efectul cursului EUR/USD +2,81% (aproximativ)
+  De ce: Nasdaq-100 a urcat similar în dolari, susținut de același raliu al acțiunilor tehnologice și de AI, chiar dacă randamentul titlurilor americane pe 10 ani a urcat spre 4,99%; impulsul din cursul EUR/USD a fost tot de 0,4%.
+    https://pandaforecast.com/financial-news/nasdaq-ai-rally-rising-yields-weekly-review-december-2026/
+- Vanguard FTSE All-World (VWCE): 169,18 € (22.12) · zi −0,37% · 7 zile +4,90% · 30 zile +7,49% · 90 zile −0,19%
+  SMA50/200: 167,27 / 162,83 € · preț peste ambele medii
+  RSI(14): 56,7 · Volatilitate anualizată (30 ședințe): 22,4%
+  Față de maxim: 30 zile −0,83% · 90 zile −2,45% · 365 zile −2,45%
+  Interval 52 săptămâni: 140,50–173,43 €
+  De ce: Creșterea VWCE urmează același raliu global condus de acțiunile tehnologice americane, care domină indicele de acțiuni globale.
+    https://journalarta.com/en/2026/12/19/sp-500-gains-3-33-for-the-week-as-tech-rebound-offsets-rate-pressure/
+- Xtrackers EUR Overnight (XEON): 151,1900 € (22.12) · zi 0,00% · 7 zile +0,05% · 30 zile +0,22% · 90 zile +0,61%
+  Randament anualizat pe ultimele 30 de zile: ~2,52%
+
+
+Costul așteptării
+10.000 € păstrați fără dobândă rămân 10.000 €. Simularea presupune investiția integrală, cu unități fracționare, fără taxe sau comisioane de tranzacționare.
+SXR8 la 22.12.2026 · 30 zile (din 20.11.2026): 10.862 € · 90 zile (din 23.09.2026): 10.127 € · 365 zile (din 22.12.2025): 11.759 €
+SXRV la 22.12.2026 · 30 zile (din 20.11.2026): 11.247 € · 90 zile (din 23.09.2026): 9.596 € · 365 zile (din 22.12.2025): 11.841 €
+VWCE la 22.12.2026 · 30 zile (din 20.11.2026): 10.749 € · 90 zile (din 23.09.2026): 9.981 € · 365 zile (din 22.12.2025): 11.710 €
+XEON la 22.12.2026 · 30 zile (din 20.11.2026): 10.022 € · 90 zile (din 23.09.2026): 10.061 € · 365 zile (din 22.12.2025): 10.218 €
+
+DOBÂNZI DE REFERINȚĂ ÎN EUR
+- Rata facilității de depozit BCE: 2,50% (22.12) · zi – · 7 zile 0,00 pp · 30 zile 0,00 pp · 90 zile 0,00 pp
+  Ultima schimbare: 16.09.2026, de la 2,25% la 2,50%
+- €STR (dobânda overnight în EUR): 2,447% (18.12) · zi – · 7 zile 0,00 pp · 30 zile 0,00 pp · 90 zile +0,01 pp
+
+
+CELE MAI BUNE OFERTE ACTIVE (EUR ÎNTÂI)
+- Ministerul Finanțelor · Fidelis EUR 10 ani (emisiunea din decembrie 2026): 6,70% pe an · titluri de stat · 10 ani · EUR · minim 1.000 EUR · subscriere până la 22.12.2026
+  https://www.digi24.ro/digieconomic/financiar/ministerul-finantelor-lanseaza-ultima-editie-fidelis-din-2026-dobanzi-de-pana-la-775-la-lei-si-670-la-euro-130567
+- Ministerul Finanțelor · Fidelis EUR 3 ani, tranșă donatori de sânge (emisiunea din decembrie 2026): 5,60% pe an · titluri de stat · 3 ani · EUR · minim 100 EUR · subscriere până la 22.12.2026
+  https://www.digi24.ro/digieconomic/financiar/ministerul-finantelor-lanseaza-ultima-editie-fidelis-din-2026-dobanzi-de-pana-la-775-la-lei-si-670-la-euro-130567
+- Exim Banca Românească · Depozit la termen EUR 12 luni (SuperEuro): 3,50% pe an · depozit la termen · 1 an · EUR · subscriere până la 31.12.2026
+  https://www.economica.net/?p=991475
+- Exim Banca Românească · Depozit Plus Activ EUR 7 luni: 2,90% pe an · depozit la termen · 7 luni · EUR · minim 150 EUR
+  https://www.economica.net/?p=991475
+- TechVentures Bank · Depozit la termen EUR 12 luni: 2,65% pe an · depozit la termen · 1 an · EUR
+  https://financer.ro/investitii/depozite-bancare/
+- Revolut · Instant Access Savings EUR (plan Plus): 2,50% pe an · cont de economii · la vedere · EUR
+  https://www.revolut.com/ro-RO/legal/pre-contractual-information-instant-access-savings-account/
+- Trade Republic · Interest on cash EUR: 2,50% pe an · cont de economii · la vedere · EUR
+  https://www.traderepublic.com/interest
+- TechVentures Bank · Depozit la termen EUR 6 luni: 2,30% pe an · depozit la termen · 6 luni · EUR
+  https://financer.ro/investitii/depozite-bancare/
+- Patria Bank · Depozit la termen EUR 12 luni: 2,20% pe an · depozit la termen · 1 an · EUR
+  https://financer.ro/investitii/depozite-bancare/
+- Intesa Sanpaolo · Depozit la termen EUR 12 luni: 2,15% pe an · depozit la termen · 1 an · EUR
+  https://financer.ro/investitii/depozite-bancare/
+
+ȘTIRI CARE AU CONTAT
+- ECB raises rates by 0.25% to 2.75%, staff lift inflation forecasts (StockAnalysis, 17.12.2026)
+  Dobânda de depozit a BCE urcă la 2,75% din 23 decembrie, a treia majorare din 2026, ceea ce susține pe termen lung randamentul cash-ului în euro (XEON, €STR).
+  https://stockanalysis.com/news/ecb-raises-rates-december-2026/
+- Fed delivers 25bp hike at final meeting of 2026 (Central Banking, 09.12.2026)
+  Fed a dus dobânda la 4–4,25% și anticipează încă două majorări în 2027, un factor care ține dolarul ferm față de euro și leu.
+  https://www.centralbanking.com/central-banks/monetary-policy/monetary-policy-decisions/7978186/fed-delivers-25bp-hike-at-final-meeting-of-2026
+- Ministerul Finanțelor lansează ultima ediție Fidelis din 2026. Dobânzi de până la 7,75% la lei și 6,70% la euro (Digi24, 15.12.2026)
+  Ultima emisiune Fidelis din 2026 oferă până la 6,70% la euro, neimpozabil, o alternativă directă la un depozit în euro.
+  https://www.digi24.ro/digieconomic/financiar/ministerul-finantelor-lanseaza-ultima-editie-fidelis-din-2026-dobanzi-de-pana-la-775-la-lei-si-670-la-euro-130567
+- S&P 500 gains 3.33% for the week as tech rebound offsets rate pressure (Journal Arta, 19.12.2026)
+  Raliul din tehnologie și semiconductori explică urcarea ETF-urilor SXR8/SXRV din această săptămână, fără legătură cu vreun semnal de tranzacționare.
+  https://journalarta.com/en/2026/12/19/sp-500-gains-3-33-for-the-week-as-tech-rebound-offsets-rate-pressure/
+- EUR/USD Holds 1.0764 Above 21-Month Low as ECB Hike to 2.75% Sets Up 1.0900 Retest (TradingNews, 18.12.2026)
+  Euro rămâne aproape de un minim din ultimele 21 de luni față de dolar, relevant pentru riscul valutar al economiilor în euro.
+  https://www.tradingnews.com/news/eur-usd-holds-10764-above-21-month-low-as-ecb-hike-to-275-sets-up-10900-usd-retest
+- AI Stocks Lift the Nasdaq 5.51% as the 10-Year Yield Climbs to 4.99% (PandaForecast, 19.12.2026)
+  Arată că urcarea Nasdaq a venit în paralel cu randamente americane mai mari, context pentru volatilitatea mai ridicată a SXRV.
+  https://pandaforecast.com/financial-news/nasdaq-ai-rally-rising-yields-weekly-review-december-2026/
+
+--
+Informativ, nu este consultanță de investiții. Verifică la sursă înainte să decizi.
+Generat automat de finance-digest: https://github.com/teodorio95-portofolio/finance-digest/tree/data/digests
