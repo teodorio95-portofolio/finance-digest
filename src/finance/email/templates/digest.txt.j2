@@ -36,6 +36,12 @@ CURS VALUTAR
 ETF-URI (UCITS în EUR; SPY și QQQ nu se vând retailului din UE, SXR8 și SXRV urmăresc aceiași indici)
 {{ grid(d.etf) }}
 {% endif %}
+{% if d.waiting %}
+
+Costul așteptării
+{% for line in d.waiting %}{{ line }}
+{% endfor %}
+{% endif %}
 {% if d.rates %}
 
 DOBÂNZI DE REFERINȚĂ ÎN EUR

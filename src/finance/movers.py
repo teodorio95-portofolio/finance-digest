@@ -10,6 +10,7 @@ from __future__ import annotations
 from datetime import date, timedelta
 from typing import Any
 
+from finance.analysis import technical
 from finance.series import SERIES, Series, SeriesState
 
 HORIZONS = {"daily": (7, 30), "weekly": (7, 30, 90)}
@@ -121,10 +122,21 @@ def row(state: SeriesState, series: Series, mode: str, today: date | None = None
             out["changes"][str(days)] = moved[0]
             if days in (7, 30) and (split := decomposition(state, series, moved[1], latest_day)):
                 out.setdefault("split", {})[str(days)] = split
+    if series.id in ("SXR8", "SXRV", "VWCE"):
+        out["technical"] = technical(points)
     if series.policy:
         out["last_change"] = last_change(points)
     if series.id == "XEON":
         out["yield_30d"] = annual_yield(points)
+    if mode == "weekly" and series.kind == "etf":
+        for days in (30, 90, 365):
+            target = date.fromisoformat(latest_day) - timedelta(days=days)
+            start = value_at(points, target)
+            if start and (target - date.fromisoformat(start[0])).days <= 7:
+                out.setdefault("waiting", {})[str(days)] = {
+                    "start": start[0],
+                    "value": 10_000 * latest / start[1],
+                }
     if mode == "weekly":
         week = out["changes"].get("7")
         out["notable"] = week is not None and abs(week) >= series.threshold * WEEKLY_FACTOR

@@ -50,6 +50,37 @@ def change_text(r: dict[str, Any], value: float | None) -> str:
     return ro_signed(value, 2)
 
 
+def context_lines(price: float, ctx: dict[str, Any]) -> list[str]:
+    lines = []
+    averages = [ctx[k] for k in ("sma50", "sma200") if k in ctx]
+    if averages:
+        label = "SMA50/200" if len(averages) == 2 else "SMA50"
+        values = " / ".join(ro_number(v) for v in averages)
+        position = ""
+        if len(averages) == 2:
+            if price > max(averages):
+                position = " · preț peste ambele medii"
+            elif price < min(averages):
+                position = " · preț sub ambele medii"
+            else:
+                position = " · preț în intervalul mediilor"
+        lines.append(f"{label}: {values} €{position}")
+    stats = []
+    if "rsi14" in ctx:
+        stats.append(f"RSI(14): {ro_number(ctx['rsi14'], 1)}")
+    if "vol30" in ctx:
+        stats.append(f"Volatilitate anualizată (30 ședințe): {ro_number(ctx['vol30'], 1)}%")
+    if stats:
+        lines.append(" · ".join(stats))
+    if dd := ctx.get("drawdown"):
+        lines.append(
+            "Față de maxim: " + " · ".join(f"{h} zile {ro_signed(dd[h])}" for h in sorted(dd, key=int))
+        )
+    if bounds := ctx.get("range52w"):
+        lines.append(f"Interval 52 săptămâni: {ro_number(bounds[0])}–{ro_number(bounds[1])} €")
+    return lines
+
+
 def row(r: dict[str, Any], why: dict[str, Any], mode: str, today: str) -> dict[str, Any]:
     horizons = ("7", "30", "90") if mode == "weekly" else ("7", "30")
     out = {
@@ -69,7 +100,7 @@ def row(r: dict[str, Any], why: dict[str, Any], mode: str, today: str) -> dict[s
             }
             for h in horizons
         ],
-        "extra": [],
+        "extra": context_lines(r["value"], r.get("technical", {})),
         "why": why.get(r["id"]),
         "unexplained": r.get("notable") and r["id"] not in why,
     }
@@ -178,6 +209,28 @@ def fallback_tldr(report: dict[str, Any], chips: list[str]) -> list[str]:
     return bullets or ["Nicio cotație nouă în sursele urmărite."]
 
 
+def waiting_lines(rows: list[dict[str, Any]]) -> list[str]:
+    lines = []
+    for r in rows:
+        if not r.get("waiting"):
+            continue
+        amounts = []
+        for h in ("30", "90", "365"):
+            if item := r["waiting"].get(h):
+                start = date.fromisoformat(item["start"]).strftime("%d.%m.%Y")
+                amounts.append(f"{h} zile (din {start}): {ro_number(item['value'], 0)} €")
+        end = date.fromisoformat(r["date"]).strftime("%d.%m.%Y")
+        lines.append(f"{r['id']} la {end} · " + " · ".join(amounts))
+    if lines:
+        lines.insert(
+            0,
+            "10.000 € păstrați fără dobândă rămân 10.000 €. "
+            "Simularea presupune investiția integrală, cu unități fracționare, "
+            "fără taxe sau comisioane de tranzacționare.",
+        )
+    return lines
+
+
 def build(report: dict[str, Any], prose: dict[str, Any], link: str | None = None) -> dict[str, Any]:
     why = prose.get("why", {})
     mode = report["mode"]
@@ -190,6 +243,7 @@ def build(report: dict[str, Any], prose: dict[str, Any], link: str | None = None
     }
     return {
         "date": report["date"],
+        "waiting": waiting_lines(report["rows"]) if mode == "weekly" else [],
         "date_human": ro_date(day),
         "mode": mode,
         "subject": subject(report, chips),
