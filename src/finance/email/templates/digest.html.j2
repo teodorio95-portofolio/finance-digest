@@ -74,6 +74,12 @@
 </td></tr>
 {% endif %}
 
+{% if d.waiting %}
+<tr><td class="section">
+  <div class="section-title">Costul așteptării</div>
+  {% for line in d.waiting %}<div class="body-text">{{ line }}</div>{% endfor %}
+</td></tr>
+{% endif %}
 {% if d.rates %}
 <tr><td class="section">
   <div class="section-title">Dobânzi de referință în EUR</div>

@@ -28,6 +28,8 @@ flowchart LR
 - **ETFs**: SXR8 (S&P 500), SXRV (Nasdaq-100), VWCE (All-World) and XEON (EUR overnight cash) are UCITS ETFs quoted in EUR on Xetra. SPY and QQQ themselves cannot be sold to EU retail investors (no PRIIPs KID), so SXR8 and SXRV stand in for them.
   - For SXR8 and SXRV the 7- and 30-day move is split into "index in USD" and "EUR/USD effect" (EUR price × ECB EUR/USD), because a stronger euro shrinks a US index measured in euro.
   - For XEON the digest gives the annualised 30-day yield, the benchmark to compare deposits against.
+- **Equity context**: 50/200-session averages, Wilder RSI(14), annualised sample volatility of 30 daily returns (252 sessions/year), distance from the closing high over 30/90/365 calendar days and the 52-week closing range. Short histories omit unavailable indicators.
+- **Weekly cash comparison**: hypothetical value of EUR 10,000 invested in each ETF vs zero-interest cash. Uses fractional units, no taxes or trading fees, and the last close on or up to seven days before each target date. Missing horizons are omitted. No historical bank rates are inferred.
 - **ECB rates**: the deposit facility rate and €STR.
 - **Offers**: Fidelis/Tezaur issues, EUR deposits and savings accounts. Claude finds them, Python validates them, and only new offers or changed rates are reported. The Saturday edition also lists the best offers still active.
 

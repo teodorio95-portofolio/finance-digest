@@ -78,6 +78,7 @@ def prompt_data(report: dict) -> str:
         "day",
         "changes",
         "split",
+        "technical",
         "notable",
         "fresh",
         "note",
