@@ -966,19 +966,19 @@
    "valid_until": "2026-12-04"
   },
   "tezaur|RON|12|2027-01": {
-   "conditions": "Dobândă neimpozabilă pentru persoane fizice rezidente; subscriere prin Ghișeul.ro sau la unitățile Trezoreriei Statului.",
+   "conditions": "Dobândă neimpozabilă, rezervată persoanelor fizice cu vârsta de peste 18 ani; titlurile nu sunt tranzacționabile la bursă.",
    "currency": "RON",
    "first_seen": "2026-12-09",
    "issuer": "Ministerul Finanțelor",
    "kind": "titluri_stat",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "min_amount": null,
-   "product": "Tezaur RON 1 an (ediția decembrie 2026)",
+   "product": "Tezaur RON 1 an (emisiunea din decembrie 2026)",
    "rate_pct": 6.5,
    "source_date": null,
    "term_months": 12,
-   "url": "https://financiarul.ro/investitii/noile-titluri-de-stat-tezaur-aduc-375-de-lei-dobanda-la-1-000-de-lei-tinuti-cinci-ani-trezoreria-le-vinde-pana-pe-8-ianuarie/",
-   "valid_until": "2027-01-08"
+   "url": "https://startupcafe.ro/titluri-de-stat-tezaur-noul-calendar-de-subscriere-pentru-editia-lansata-in-decembrie-2026-anunt-finante-112338",
+   "valid_until": "2027-01-06"
   },
   "tezaur|RON|12|x": {
    "conditions": null,
@@ -1026,19 +1026,19 @@
    "valid_until": "2026-12-04"
   },
   "tezaur|RON|36|2027-01": {
-   "conditions": "Dobândă neimpozabilă pentru persoane fizice rezidente; subscriere prin Ghișeul.ro sau la unitățile Trezoreriei Statului.",
+   "conditions": "Dobândă neimpozabilă, rezervată persoanelor fizice cu vârsta de peste 18 ani; titlurile nu sunt tranzacționabile la bursă.",
    "currency": "RON",
    "first_seen": "2026-12-09",
    "issuer": "Ministerul Finanțelor",
    "kind": "titluri_stat",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "min_amount": null,
-   "product": "Tezaur RON 3 ani (ediția decembrie 2026)",
+   "product": "Tezaur RON 3 ani (emisiunea din decembrie 2026)",
    "rate_pct": 7.0,
    "source_date": null,
    "term_months": 36,
-   "url": "https://financiarul.ro/investitii/noile-titluri-de-stat-tezaur-aduc-375-de-lei-dobanda-la-1-000-de-lei-tinuti-cinci-ani-trezoreria-le-vinde-pana-pe-8-ianuarie/",
-   "valid_until": "2027-01-08"
+   "url": "https://startupcafe.ro/titluri-de-stat-tezaur-noul-calendar-de-subscriere-pentru-editia-lansata-in-decembrie-2026-anunt-finante-112338",
+   "valid_until": "2027-01-06"
   },
   "tezaur|RON|36|x": {
    "conditions": null,
@@ -1086,19 +1086,19 @@
    "valid_until": "2026-12-04"
   },
   "tezaur|RON|60|2027-01": {
-   "conditions": "Dobândă neimpozabilă pentru persoane fizice rezidente; subscriere prin Ghișeul.ro sau la unitățile Trezoreriei Statului.",
+   "conditions": "Dobândă neimpozabilă, rezervată persoanelor fizice cu vârsta de peste 18 ani; titlurile nu sunt tranzacționabile la bursă.",
    "currency": "RON",
    "first_seen": "2026-12-09",
    "issuer": "Ministerul Finanțelor",
    "kind": "titluri_stat",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-26",
    "min_amount": null,
-   "product": "Tezaur RON 5 ani (ediția decembrie 2026)",
+   "product": "Tezaur RON 5 ani (emisiunea din decembrie 2026)",
    "rate_pct": 7.5,
    "source_date": null,
    "term_months": 60,
-   "url": "https://financiarul.ro/investitii/noile-titluri-de-stat-tezaur-aduc-375-de-lei-dobanda-la-1-000-de-lei-tinuti-cinci-ani-trezoreria-le-vinde-pana-pe-8-ianuarie/",
-   "valid_until": "2027-01-08"
+   "url": "https://startupcafe.ro/titluri-de-stat-tezaur-noul-calendar-de-subscriere-pentru-editia-lansata-in-decembrie-2026-anunt-finante-112338",
+   "valid_until": "2027-01-06"
   },
   "tezaur|RON|60|x": {
    "conditions": null,
