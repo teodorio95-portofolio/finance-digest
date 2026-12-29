@@ -1,0 +1,57 @@
+BANI ÎN EURO · curs, ETF-uri, dobânzi
+Marți, 29 decembrie 2026
+
+PE SCURT
+- Leul rămâne stabil față de euro și dolar; nu există în presă o cauză clară pentru micile variații zilnice de pe 28 decembrie.
+- BCE a urcat rata depozitelor la 2,75% pe 17 decembrie, susținând randamentul cash-ului în euro (XEON, €STR) pentru cine așteaptă să investească.
+- SXR8 și SXRV tranzacționează peste mediile de 50/200 de zile, aproape de maximele ultimului an; creșterea lunară a SXR8 vine mai ales din slăbirea euro față de dolar, iar la SXRV mai ales din urcarea Nasdaq-ului.
+
+CURS VALUTAR
+- EUR/RON: 5,3484 (28.12) · zi −0,01% · 7 zile −0,02% · 30 zile +0,09%
+- USD/RON: 5,0046 (28.12) · zi −0,03% · 7 zile +0,14% · 30 zile +2,67%
+- EUR/USD: 1,0677 (28.12) · zi −0,17% · 7 zile −0,28% · 30 zile −2,56%
+  De ce: Dolarul rămâne aproape de maximul ultimelor 21 de luni, susținut de inflația persistentă din SUA și de tonul ferm al oficialilor Fed, ceea ce a menținut euro sub presiune.
+    https://www.mediafax.ro/externe/dolarul-se-mentine-aproape-de-maximul-ultimelor-21-de-luni-ce-asteapta-investitorii-la-inceputul-anului-2027-23863659/amp
+
+
+ETF-URI (UCITS în EUR; SPY și QQQ nu se vând retailului din UE, SXR8 și SXRV urmăresc aceiași indici)
+- iShares Core S&P 500 (SXR8): 749,07 € (28.12) · zi +0,45% · 7 zile +0,96% · 30 zile +4,13%
+  SMA50/200: 727,12 / 702,17 € · preț peste ambele medii
+  RSI(14): 60,4 · Volatilitate anualizată (30 ședințe): 26,4%
+  Față de maxim: 30 zile −0,27% · 90 zile −0,57% · 365 zile −0,57%
+  Interval 52 săptămâni: 593,19–753,40 €
+  7 zile: S&P 500 în USD +0,67%, efectul cursului EUR/USD +0,28% (aproximativ)
+  30 zile: S&P 500 în USD +1,47%, efectul cursului EUR/USD +2,62% (aproximativ)
+- iShares Nasdaq 100 (SXRV): 1.494,80 € (28.12) · zi +0,83% · 7 zile −0,21% · 30 zile +6,64%
+  SMA50/200: 1.441,58 / 1.434,70 € · preț peste ambele medii
+  RSI(14): 58,0 · Volatilitate anualizată (30 ședințe): 37,8%
+  Față de maxim: 30 zile −0,69% · 90 zile −6,68% · 365 zile −6,68%
+  Interval 52 săptămâni: 1.147,09–1.601,82 €
+  7 zile: Nasdaq-100 în USD −0,49%, efectul cursului EUR/USD +0,28% (aproximativ)
+  30 zile: Nasdaq-100 în USD +3,91%, efectul cursului EUR/USD +2,62% (aproximativ)
+- Vanguard FTSE All-World (VWCE): 171,47 € (28.12) · zi +0,22% · 7 zile +0,91% · 30 zile +3,75%
+  SMA50/200: 167,35 / 163,37 € · preț peste ambele medii
+  RSI(14): 60,7 · Volatilitate anualizată (30 ședințe): 21,3%
+  Față de maxim: 30 zile −0,13% · 90 zile −1,13% · 365 zile −1,13%
+  Interval 52 săptămâni: 140,50–173,43 €
+- Xtrackers EUR Overnight (XEON): 151,2600 € (28.12) · zi +0,01% · 7 zile +0,06% · 30 zile +0,22%
+  Randament anualizat pe ultimele 30 de zile: ~2,60%
+
+
+DOBÂNZI DE REFERINȚĂ ÎN EUR
+- Rata facilității de depozit BCE: 2,75% (29.12) · zi 0,00 pp · 7 zile +0,25 pp · 30 zile +0,25 pp
+  Ultima schimbare: 23.12.2026, de la 2,50% la 2,75%
+- €STR (dobânda overnight în EUR): 2,707% (24.12) · zi +0,01 pp · 7 zile +0,26 pp · 30 zile +0,26 pp
+
+
+ȘTIRI CARE AU CONTAT
+- ECB raises rates by 0.25% to 2.75%, staff lift inflation forecasts (StockAnalysis, 17.12.2026)
+  Randamentul cash-ului în euro (XEON, €STR) urmează rata BCE, relevant pentru cine ține rezerva în euro în așteptarea unei investiții.
+  https://stockanalysis.com/news/ecb-raises-rates-december-2026/
+- Dolarul se menține aproape de maximul ultimelor 21 de luni. Ce așteaptă investitorii la începutul anului 2027 (Mediafax, 21.12.2026)
+  Un dolar susținut de Fed pune presiune pe euro, cu efect indirect asupra puterii de cumpărare a unei rezerve în euro.
+  https://www.mediafax.ro/externe/dolarul-se-mentine-aproape-de-maximul-ultimelor-21-de-luni-ce-asteapta-investitorii-la-inceputul-anului-2027-23863659/amp
+
+--
+Informativ, nu este consultanță de investiții. Verifică la sursă înainte să decizi.
+Generat automat de finance-digest: https://github.com/teodorio95-portofolio/finance-digest/tree/data/digests

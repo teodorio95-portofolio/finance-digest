@@ -125,22 +125,22 @@
    "valid_until": null
   },
   "depozit|eximbancaromaneasca|EUR|12": {
-   "conditions": "Promoție pentru depozit nou, valabilă până la 31 decembrie 2026; dobândă brută, impozitată cu 10%.",
+   "conditions": null,
    "currency": "EUR",
    "first_seen": "2026-11-06",
    "issuer": "Exim Banca Românească",
    "kind": "depozit",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-29",
    "min_amount": null,
    "product": "Depozit la termen EUR 12 luni (SuperEuro)",
    "rate_pct": 3.5,
    "source_date": null,
    "term_months": 12,
    "url": "https://www.economica.net/?p=991475",
-   "valid_until": "2026-12-31"
+   "valid_until": null
   },
   "depozit|eximbancaromaneasca|EUR|7": {
-   "conditions": "Dobândă brută, impozitată cu 10%.",
+   "conditions": null,
    "currency": "EUR",
    "first_seen": "2026-11-06",
    "history": [
@@ -152,7 +152,7 @@
    ],
    "issuer": "Exim Banca Românească",
    "kind": "depozit",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-29",
    "min_amount": null,
    "product": "Depozit Plus Activ EUR 7 luni",
    "rate_pct": 2.9,
@@ -237,7 +237,7 @@
    "valid_until": null
   },
   "depozit|intesasanpaolo|EUR|12": {
-   "conditions": "Dobândă brută, impozitată cu 10%.",
+   "conditions": null,
    "currency": "EUR",
    "first_seen": "2026-10-25",
    "history": [
@@ -249,7 +249,7 @@
    ],
    "issuer": "Intesa Sanpaolo",
    "kind": "depozit",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-29",
    "min_amount": null,
    "product": "Depozit la termen EUR 12 luni",
    "rate_pct": 2.15,
@@ -259,12 +259,12 @@
    "valid_until": null
   },
   "depozit|intesasanpaolo|EUR|24": {
-   "conditions": "Dobândă brută, impozitată cu 10%.",
+   "conditions": null,
    "currency": "EUR",
    "first_seen": "2026-12-12",
    "issuer": "Intesa Sanpaolo",
    "kind": "depozit",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-29",
    "min_amount": null,
    "product": "Depozit la termen EUR 24 luni",
    "rate_pct": 2.15,
@@ -289,12 +289,12 @@
    "valid_until": null
   },
   "depozit|intesasanpaolo|EUR|36": {
-   "conditions": "Dobândă brută, impozitată cu 10%.",
+   "conditions": null,
    "currency": "EUR",
    "first_seen": "2026-12-13",
    "issuer": "Intesa Sanpaolo",
    "kind": "depozit",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-29",
    "min_amount": null,
    "product": "Depozit la termen EUR 36 luni",
    "rate_pct": 2.15,
@@ -371,12 +371,12 @@
    "valid_until": null
   },
   "depozit|lidionbank|EUR|12": {
-   "conditions": "Bancă din Malta ce acceptă clienți din România online; bonus suplimentar de până la 90 EUR pentru depuneri între 20.000 și 100.000 EUR; depozit garantat până la 100.000 EUR.",
+   "conditions": null,
    "currency": "EUR",
    "first_seen": "2026-12-27",
    "issuer": "Lidion Bank",
    "kind": "depozit",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-29",
    "min_amount": null,
    "product": "Depozit la termen EUR 12 luni",
    "rate_pct": 3.2,
@@ -386,12 +386,12 @@
    "valid_until": null
   },
   "depozit|lidionbank|EUR|24": {
-   "conditions": "Bancă din Malta ce acceptă clienți din România online; bonus suplimentar de până la 90 EUR pentru depuneri între 20.000 și 100.000 EUR; depozit garantat până la 100.000 EUR.",
+   "conditions": null,
    "currency": "EUR",
    "first_seen": "2026-12-27",
    "issuer": "Lidion Bank",
    "kind": "depozit",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-29",
    "min_amount": null,
    "product": "Depozit la termen EUR 24 luni",
    "rate_pct": 3.2,
@@ -401,12 +401,12 @@
    "valid_until": null
   },
   "depozit|lidionbank|EUR|3": {
-   "conditions": "Bancă din Malta ce acceptă clienți din România online; bonus suplimentar de până la 90 EUR pentru depuneri între 20.000 și 100.000 EUR; depozit garantat până la 100.000 EUR.",
+   "conditions": null,
    "currency": "EUR",
    "first_seen": "2026-12-27",
    "issuer": "Lidion Bank",
    "kind": "depozit",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-29",
    "min_amount": null,
    "product": "Depozit la termen EUR 3 luni",
    "rate_pct": 3.08,
@@ -416,12 +416,12 @@
    "valid_until": null
   },
   "depozit|lidionbank|EUR|36": {
-   "conditions": "Bancă din Malta ce acceptă clienți din România online; bonus suplimentar de până la 90 EUR pentru depuneri între 20.000 și 100.000 EUR; depozit garantat până la 100.000 EUR.",
+   "conditions": null,
    "currency": "EUR",
    "first_seen": "2026-12-27",
    "issuer": "Lidion Bank",
    "kind": "depozit",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-29",
    "min_amount": null,
    "product": "Depozit la termen EUR 36 luni",
    "rate_pct": 3.25,
@@ -431,12 +431,12 @@
    "valid_until": null
   },
   "depozit|lidionbank|EUR|6": {
-   "conditions": "Bancă din Malta ce acceptă clienți din România online; bonus suplimentar de până la 90 EUR pentru depuneri între 20.000 și 100.000 EUR; depozit garantat până la 100.000 EUR.",
+   "conditions": null,
    "currency": "EUR",
    "first_seen": "2026-12-27",
    "issuer": "Lidion Bank",
    "kind": "depozit",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-29",
    "min_amount": null,
    "product": "Depozit la termen EUR 6 luni",
    "rate_pct": 3.17,
@@ -446,12 +446,12 @@
    "valid_until": null
   },
   "depozit|patriabank|EUR|12": {
-   "conditions": "Dobândă brută, impozitată cu 10%.",
+   "conditions": null,
    "currency": "EUR",
    "first_seen": "2026-10-21",
    "issuer": "Patria Bank",
    "kind": "depozit",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-29",
    "min_amount": null,
    "product": "Depozit la termen EUR 12 luni",
    "rate_pct": 2.2,
@@ -491,12 +491,12 @@
    "valid_until": null
   },
   "depozit|procreditbank|EUR|12": {
-   "conditions": "Dobândă brută, impozitată cu 10%.",
+   "conditions": null,
    "currency": "EUR",
    "first_seen": "2026-10-21",
    "issuer": "ProCredit Bank",
    "kind": "depozit",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-29",
    "min_amount": null,
    "product": "Depozit la termen EUR 12 luni",
    "rate_pct": 2.1,
@@ -626,12 +626,12 @@
    "valid_until": null
   },
   "depozit|techventuresbank|EUR|12": {
-   "conditions": "Dobândă brută, impozitată cu 10%.",
+   "conditions": null,
    "currency": "EUR",
    "first_seen": "2026-10-31",
    "issuer": "TechVentures Bank",
    "kind": "depozit",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-29",
    "min_amount": null,
    "product": "Depozit la termen EUR 12 luni",
    "rate_pct": 2.65,
@@ -671,12 +671,12 @@
    "valid_until": null
   },
   "depozit|techventuresbank|EUR|6": {
-   "conditions": "Dobândă brută, impozitată cu 10%.",
+   "conditions": null,
    "currency": "EUR",
    "first_seen": "2026-10-31",
    "issuer": "TechVentures Bank",
    "kind": "depozit",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-29",
    "min_amount": null,
    "product": "Depozit la termen EUR 6 luni",
    "rate_pct": 2.3,
@@ -731,12 +731,12 @@
    "valid_until": null
   },
   "economii|librainternetbank|EUR|0": {
-   "conditions": "Dobânda progresivă variază între 3,25% și 3,75%; la retragere se plătește doar dobânda aferentă pe partea retrasă, restul sumei păstrează dobânda inițială.",
+   "conditions": null,
    "currency": "EUR",
    "first_seen": "2026-12-25",
    "issuer": "Libra Internet Bank",
    "kind": "economii",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-29",
    "min_amount": null,
    "product": "Cont economii (dobândă progresivă)",
    "rate_pct": 3.75,
@@ -746,12 +746,12 @@
    "valid_until": null
   },
   "economii|revolut|EUR|0": {
-   "conditions": "Rată variabilă, disponibilă cu planul Plus sau superior.",
+   "conditions": null,
    "currency": "EUR",
    "first_seen": "2026-10-22",
    "issuer": "Revolut",
    "kind": "economii",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-29",
    "min_amount": null,
    "product": "Instant Access Savings EUR (plan Plus)",
    "rate_pct": 2.5,
@@ -761,12 +761,12 @@
    "valid_until": null
   },
   "economii|traderepublic|EUR|0": {
-   "conditions": "Rată variabilă pe soldul în cont, fără plafon pentru clienți retail.",
+   "conditions": null,
    "currency": "EUR",
    "first_seen": "2026-10-27",
    "issuer": "Trade Republic",
    "kind": "economii",
-   "last_seen": "2026-12-25",
+   "last_seen": "2026-12-29",
    "min_amount": null,
    "product": "Interest on cash EUR",
    "rate_pct": 2.5,
@@ -1041,19 +1041,19 @@
    "valid_until": "2026-12-04"
   },
   "tezaur|RON|12|2027-01": {
-   "conditions": "Venit neimpozabil; disponibil persoanelor fizice cu 18 ani împliniți; subscriere prin Ghișeul.ro, Trezorerie sau Poșta Română.",
+   "conditions": "Venitul este neimpozabil; subscriere prin Ghișeul.ro, SPV, unități de Trezorerie sau Poșta Română, cu termene-limită diferite pe canal.",
    "currency": "RON",
    "first_seen": "2026-12-09",
    "issuer": "Ministerul Finanțelor",
    "kind": "titluri_stat",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-29",
    "min_amount": null,
    "product": "Tezaur RON 1 an (emisiunea din decembrie 2026)",
    "rate_pct": 6.5,
-   "source_date": "2026-12-07",
+   "source_date": null,
    "term_months": 12,
    "url": "https://startupcafe.ro/ultima-editie-tezaur-din-2026-perioada-de-depunere-a-banilor-si-dobanzile-neimpozabile-anuntate-de-ministerul-finantelor-111353",
-   "valid_until": "2027-01-08"
+   "valid_until": "2027-01-06"
   },
   "tezaur|RON|12|x": {
    "conditions": null,
@@ -1101,19 +1101,19 @@
    "valid_until": "2026-12-04"
   },
   "tezaur|RON|36|2027-01": {
-   "conditions": "Venit neimpozabil; disponibil persoanelor fizice cu 18 ani împliniți; subscriere prin Ghișeul.ro, Trezorerie sau Poșta Română.",
+   "conditions": "Venitul este neimpozabil; subscriere prin Ghișeul.ro, SPV, unități de Trezorerie sau Poșta Română, cu termene-limită diferite pe canal.",
    "currency": "RON",
    "first_seen": "2026-12-09",
    "issuer": "Ministerul Finanțelor",
    "kind": "titluri_stat",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-29",
    "min_amount": null,
    "product": "Tezaur RON 3 ani (emisiunea din decembrie 2026)",
    "rate_pct": 7.0,
-   "source_date": "2026-12-07",
+   "source_date": null,
    "term_months": 36,
    "url": "https://startupcafe.ro/ultima-editie-tezaur-din-2026-perioada-de-depunere-a-banilor-si-dobanzile-neimpozabile-anuntate-de-ministerul-finantelor-111353",
-   "valid_until": "2027-01-08"
+   "valid_until": "2027-01-06"
   },
   "tezaur|RON|36|x": {
    "conditions": null,
@@ -1161,19 +1161,19 @@
    "valid_until": "2026-12-04"
   },
   "tezaur|RON|60|2027-01": {
-   "conditions": "Venit neimpozabil; disponibil persoanelor fizice cu 18 ani împliniți; subscriere prin Ghișeul.ro, Trezorerie sau Poșta Română.",
+   "conditions": "Venitul este neimpozabil; subscriere prin Ghișeul.ro, SPV, unități de Trezorerie sau Poșta Română, cu termene-limită diferite pe canal.",
    "currency": "RON",
    "first_seen": "2026-12-09",
    "issuer": "Ministerul Finanțelor",
    "kind": "titluri_stat",
-   "last_seen": "2026-12-27",
+   "last_seen": "2026-12-29",
    "min_amount": null,
    "product": "Tezaur RON 5 ani (emisiunea din decembrie 2026)",
    "rate_pct": 7.5,
-   "source_date": "2026-12-07",
+   "source_date": null,
    "term_months": 60,
    "url": "https://startupcafe.ro/ultima-editie-tezaur-din-2026-perioada-de-depunere-a-banilor-si-dobanzile-neimpozabile-anuntate-de-ministerul-finantelor-111353",
-   "valid_until": "2027-01-08"
+   "valid_until": "2027-01-06"
   },
   "tezaur|RON|60|x": {
    "conditions": null,
