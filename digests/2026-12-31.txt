@@ -1,0 +1,73 @@
+BANI ÎN EURO · curs, ETF-uri, dobânzi
+Joi, 31 decembrie 2026
+5 mișcări notabile
+
+PE SCURT
+- Dolarul s-a întărit global după minuta Fed din 30 decembrie (Comitet divizat pe reduceri de dobândă); USD/RON a urcat, dar EUR/RON a rămas practic neschimbat.
+- SXR8 (S&P 500) e la un nou maxim din ultimul an, pe fondul revenirii acțiunilor tech/AI; SXRV (Nasdaq-100) e încă ~4,7% sub vârful din ultimele 90 de zile, cu volatilitate mai mare.
+- Cash-ul în euro (XEON) continuă să acumuleze dobândă aproape de €STR (2,70%); rata BCE rămâne neschimbată la 2,75%, fără semnal nou de politică.
+
+CURS VALUTAR
+- EUR/RON: 5,3497 (30.12) · zi +0,01% · 7 zile +0,01% · 30 zile +0,12%
+- USD/RON: 5,0431 (30.12) · zi +0,66% · 7 zile +0,71% · 30 zile +3,46%
+  De ce: Dolarul american s-a întărit la nivel global după minuta ședinței Fed din 30 decembrie 2026, care a arătat un Comitet divizat privind ritmul reducerilor de dobândă; asta a împins USD/RON în sus, în timp ce EUR/RON a rămas aproape neschimbat, deci mișcarea vine din dolar, nu din leu.
+    https://www.fxstreet.com/news/eur-usd-softens-below-11750-after-fed-minutes-202512302316
+- EUR/USD: 1,0597 (30.12) · zi −0,61% · 7 zile −0,76% · 30 zile −2,73%
+  De ce: Euro s-a depreciat ușor în fața dolarului după ce minuta Fed din 30 decembrie a arătat divizare privind reducerile viitoare de dobândă, iar tensiunile geopolitice legate de Ucraina-Rusia au limitat suplimentar avansul monedei europene.
+    https://www.fxstreet.com/news/eur-usd-softens-below-11750-after-fed-minutes-202512302316
+    https://www.fxstreet.com/news/eur-usd-hesitates-as-growing-geopolitical-risks-weigh-202512300818
+
+
+ETF-URI (UCITS în EUR; SPY și QQQ nu se vând retailului din UE, SXR8 și SXRV urmăresc aceiași indici)
+- iShares Core S&P 500 (SXR8): 757,69 € (30.12) · zi +1,07% · 7 zile +1,44% · 30 zile +4,05%
+  SMA50/200: 727,52 / 703,62 € · preț peste ambele medii
+  RSI(14): 63,9 · Volatilitate anualizată (30 ședințe): 26,4%
+  Față de maxim: 30 zile 0,00% · 90 zile 0,00% · 365 zile 0,00%
+  Interval 52 săptămâni: 593,19–757,69 €
+  7 zile: S&P 500 în USD +0,67%, efectul cursului EUR/USD +0,76% (aproximativ)
+  30 zile: S&P 500 în USD +1,21%, efectul cursului EUR/USD +2,80% (aproximativ)
+  De ce: Creșterea se înscrie în avansul susținut al acțiunilor americane de tip megacap (Alphabet, Meta, Amazon) de la mijlocul-sfârșitul lunii decembrie 2026, pe fondul revenirii optimismului privind investițiile în AI. Pe 30 de zile, aproape 70% din câștigul în euro al SXR8 a venit din slăbirea euro față de dolar, nu din S&P 500 în sine (indicele a contribuit cu 1,21 puncte procentuale, cursul valutar…
+    https://pro.thestreet.com/market-commentary/a-fourth-straight-gain-erases-the-sp-500s-december-loss-as-megacaps-take-the-lead
+- iShares Nasdaq 100 (SXRV): 1.526,00 € (30.12) · zi +1,97% · 7 zile +1,72% · 30 zile +6,88%
+  SMA50/200: 1.441,31 / 1.437,87 € · preț peste ambele medii
+  RSI(14): 62,5 · Volatilitate anualizată (30 ședințe): 38,1%
+  Față de maxim: 30 zile 0,00% · 90 zile −4,73% · 365 zile −4,73%
+  Interval 52 săptămâni: 1.147,09–1.601,82 €
+  7 zile: Nasdaq-100 în USD +0,95%, efectul cursului EUR/USD +0,76% (aproximativ)
+  30 zile: Nasdaq-100 în USD +3,97%, efectul cursului EUR/USD +2,80% (aproximativ)
+  De ce: Spre deosebire de SXR8, la SXRV cea mai mare parte a câștigului pe 30 de zile vine din avansul propriu-zis al Nasdaq-100, alimentat de revenirea acțiunilor tech/AI (Alphabet a urcat 2,7%, Meta 1,4%), nu din cursul valutar: indicele a adus 3,97 puncte procentuale, euro-dolar doar 2,80.
+    https://pro.thestreet.com/market-commentary/a-fourth-straight-gain-erases-the-sp-500s-december-loss-as-megacaps-take-the-lead
+    https://www.zawya.com/en/capital-markets/wall-st-closes-higher-for-fourth-straight-day-as-alphabet-meta-climb-3086509
+- Vanguard FTSE All-World (VWCE): 173,23 € (30.12) · zi +0,83% · 7 zile +1,45% · 30 zile +3,28%
+  SMA50/200: 167,43 / 163,66 € · preț peste ambele medii
+  RSI(14): 64,5 · Volatilitate anualizată (30 ședințe): 21,1%
+  Față de maxim: 30 zile 0,00% · 90 zile −0,12% · 365 zile −0,12%
+  Interval 52 săptămâni: 140,50–173,43 €
+- Xtrackers EUR Overnight (XEON): 152,1300 € (30.12) · zi +0,57% · 7 zile +0,62% · 30 zile +0,78%
+  Randament anualizat pe ultimele 30 de zile: ~9,85%
+  Mișcare peste prag, fără o cauză cu sursă găsită azi.
+
+
+DOBÂNZI DE REFERINȚĂ ÎN EUR
+- Rata facilității de depozit BCE: 2,75% (31.12) · zi 0,00 pp · 7 zile 0,00 pp · 30 zile +0,25 pp
+  Ultima schimbare: 23.12.2026, de la 2,50% la 2,75%
+- €STR (dobânda overnight în EUR): 2,698% (29.12) · zi −0,01 pp · 7 zile −0,01 pp · 30 zile +0,25 pp
+
+
+ȘTIRI CARE AU CONTAT
+- EUR/USD softens below 1.1750 after Fed minutes (FXStreet, 30.12.2026)
+  Minuta Fed arată un Comitet divizat pe reduceri de dobândă; dolarul mai puternic cântărește indirect și asupra leului.
+  https://www.fxstreet.com/news/eur-usd-softens-below-11750-after-fed-minutes-202512302316
+- EUR/USD hesitates as growing geopolitical risks weigh (FXStreet, 30.12.2026)
+  Tensiunile Ucraina-Rusia limitează avansul euro, relevant pentru cine schimbă euro în alte valute înainte de a investi.
+  https://www.fxstreet.com/news/eur-usd-hesitates-as-growing-geopolitical-risks-weigh-202512300818
+- Curs BNR, 23 decembrie 2026. Dolarul trece de 5 lei, iar aurul recuperează din pierderi (Bugetul.ro, 23.12.2026)
+  Dolarul a depășit pragul de 5 lei, pe fondul deficitului bugetar ridicat; euro a rămas mai stabil, util de urmărit pentru cine economisește în RON.
+  https://www.bugetul.ro/curs-bnr-23-decembrie-2026-dolarul-trece-de-5-lei-iar-aurul-recupereaza-din-pierderi/
+- A fourth straight gain erases the S&P 500's December loss as megacaps take the lead (TheStreet, 21.12.2026)
+  Revenirea acțiunilor tech americane explică o parte din creșterea recentă a SXR8 și SXRV în euro.
+  https://pro.thestreet.com/market-commentary/a-fourth-straight-gain-erases-the-sp-500s-december-loss-as-megacaps-take-the-lead
+
+--
+Informativ, nu este consultanță de investiții. Verifică la sursă înainte să decizi.
+Generat automat de finance-digest: https://github.com/teodorio95-portofolio/finance-digest/tree/data/digests
