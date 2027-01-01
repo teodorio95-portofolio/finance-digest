@@ -3,7 +3,8 @@
  "stem": "2027-01-01",
  "subject": "Bani în euro 01.01: EUR/RON 5,3494 (−0,01%) · S&P 500 +1,30% · Nasdaq +2,09% · 2 oferte noi · 1 dobândă schimbată",
  "attachments": [],
- "status": "pending",
- "attempts": 0,
- "last_error": null
+ "status": "sent",
+ "attempts": 1,
+ "last_error": null,
+ "sent_at": "2027-01-01T05:36:27+00:00"
 }
