@@ -1,0 +1,94 @@
+BANI ÎN EURO · curs, ETF-uri, dobânzi
+Vineri, 1 ianuarie 2027
+2 oferte noi · 1 dobândă schimbată · 3 mișcări notabile
+
+PE SCURT
+- SXR8 e la maxim pe 12 luni (757,69 EUR), peste SMA50/200, RSI 63,7; câștigul vine mai ales din euro slăbit, indicele S&P 500 fiind aproape stabil la final de an.
+- SXRV a urcat azi 2,09%, cu 4,7% sub maximul din ultimele 12 luni; spre deosebire de SXR8, avansul lunar vine mai ales din Nasdaq-100 însuși (raliu tech), nu doar din curs.
+- Euro rămâne slab față de dolar, aproape de minime de peste un an: Fed ia în calcul noi majorări pentru 2027, iar BCE pare să fi încheiat ciclul după +0,25pp în decembrie, la 2,75%.
+
+CURS VALUTAR
+- EUR/RON: 5,3494 (31.12.2026) · zi −0,01% · 7 zile +0,01% · 30 zile +0,11%
+  De ce: Cursul euro-leu a rămas stabil, aproape de maximul istoric, guvernatorul BNR Isărescu precizând că banca lasă cursul să fluteze liber în jurul echilibrului cerere-ofertă, fără intervenții active.
+    https://adevarul.ro/economie/curs-valutar-bnr-21-decembrie-dolarul-este-la-un-2580778.html
+    https://spotmedia.ro/stiri/economie/isarescu-despre-cursul-leu-euro-il-lasam-sa-fie-mai-flexibil-pluteste-cam-pe-unde-trebuie
+- USD/RON: 5,0495 (31.12.2026) · zi +0,13% · 7 zile +0,87% · 30 zile +3,59%
+  De ce: Creșterea cursului dolar-leu reflectă în principal întărirea dolarului pe plan global, pe fondul divergenței de politică monetară: Fed ia în calcul două majorări suplimentare în 2027, în timp ce BCE pare să fi încheiat ciclul de majorări.
+    https://www.forex.com/en-ca/news-and-analysis/euro-2027-outlook-eur-usd-near-21-month-lows-as-fed-eyes-two-more-hikes-12-18-2026/
+- EUR/USD: 1,0585 (31.12.2026) · zi −0,11% · 7 zile −1,03% · 30 zile −2,95%
+  De ce: Euro a continuat să se deprecieze față de dolar, aproape de minimele ultimilor 21 de luni, pe fondul diferenței de politică: Fed semnalează noi majorări pentru 2027, iar BCE a majorat dobânda de depozit la 2,75% pe 17 decembrie, ceea ce analiștii citează drept posibil ultimul pas al ciclului.
+    https://www.forex.com/en-ca/news-and-analysis/euro-2027-outlook-eur-usd-near-21-month-lows-as-fed-eyes-two-more-hikes-12-18-2026/
+    https://stockanalysis.com/news/ecb-raises-rates-december-2026/
+
+
+ETF-URI (UCITS în EUR; SPY și QQQ nu se vând retailului din UE, SXR8 și SXRV urmăresc aceiași indici)
+- iShares Core S&P 500 (SXR8): 757,69 € (31.12.2026) · zi +1,30% · 7 zile +0,87% · 30 zile +3,33%
+  SMA50/200: 727,72 / 704,30 € · preț peste ambele medii
+  RSI(14): 63,7 · Volatilitate anualizată (30 ședințe): 25,5%
+  Față de maxim: 30 zile 0,00% · 90 zile 0,00% · 365 zile 0,00%
+  Interval 52 săptămâni: 593,19–757,69 €
+  7 zile: S&P 500 în USD −0,16%, efectul cursului EUR/USD +1,04% (aproximativ)
+  30 zile: S&P 500 în USD +0,28%, efectul cursului EUR/USD +3,04% (aproximativ)
+  De ce: Indicele S&P 500 în dolari a rămas aproape stabil la final de an, bursele americane încheind ultima ședință din 2026 în scădere; creșterea în euro a SXR8 vine deci mai ales din deprecierea euro față de dolar, nu din indicele propriu-zis.
+    https://www.thestar.com.my/business/2026/01/01/wall-street-indices-end-year039s-final-session-lower
+    https://www.bloomberg.com/news/articles/2025-12-30/stock-market-today-dow-s-p-live-updates
+- iShares Nasdaq 100 (SXRV): 1.526,00 € (31.12.2026) · zi +2,09% · 7 zile +1,38% · 30 zile +5,23%
+  SMA50/200: 1.441,51 / 1.439,36 € · preț peste ambele medii
+  RSI(14): 62,6 · Volatilitate anualizată (30 ședințe): 37,3%
+  Față de maxim: 30 zile 0,00% · 90 zile −4,73% · 365 zile −4,73%
+  Interval 52 săptămâni: 1.147,09–1.601,82 €
+  7 zile: Nasdaq-100 în USD +0,34%, efectul cursului EUR/USD +1,04% (aproximativ)
+  30 zile: Nasdaq-100 în USD +2,12%, efectul cursului EUR/USD +3,04% (aproximativ)
+  De ce: Nasdaq-100 în dolari a avansat clar pe ultima lună, susținut de raliul continuu al acțiunilor tech pe tema AI, astfel încât, spre deosebire de S&P 500, o parte semnificativă a câștigului în euro al SXRV vine chiar din indice, nu doar din curs.
+    https://www.bloomberg.com/news/articles/2026-01-05/stock-market-today-dow-s-p-live-updates
+- Vanguard FTSE All-World (VWCE): 173,23 € (31.12.2026) · zi +0,76% · 7 zile +0,89% · 30 zile +2,70%
+  SMA50/200: 167,48 / 163,81 € · preț peste ambele medii
+  RSI(14): 64,7 · Volatilitate anualizată (30 ședințe): 20,2%
+  Față de maxim: 30 zile 0,00% · 90 zile −0,12% · 365 zile −0,12%
+  Interval 52 săptămâni: 140,50–173,43 €
+- Xtrackers EUR Overnight (XEON): 152,1300 € (31.12.2026) · zi +0,57% · 7 zile +0,62% · 30 zile +0,77%
+  Randament anualizat pe ultimele 30 de zile: ~9,76%
+  De ce: Randamentul XEON urmărește €STR, aflat aproape de rata dobânzii de depozit a BCE, majorată la 2,75% pe 17 decembrie 2026, a treia creștere din acel an.
+    https://stockanalysis.com/news/ecb-raises-rates-december-2026/
+
+
+DOBÂNZI DE REFERINȚĂ ÎN EUR
+- Rata facilității de depozit BCE: 2,75% (01.01) · zi 0,00 pp · 7 zile 0,00 pp · 30 zile +0,25 pp
+  Ultima schimbare: 23.12.2026, de la 2,50% la 2,75%
+- €STR (dobânda overnight în EUR): 2,699% (30.12.2026) · zi 0,00 pp · 7 zile −0,01 pp · 30 zile +0,25 pp
+
+
+OPORTUNITĂȚI NOI SAU SCHIMBATE
+- Intesa Sanpaolo · Depozit la termen EUR 18 luni: 2,15% pe an [nou]
+  depozit la termen · 18 luni · EUR
+  https://pickthebank.eu/ro/depozite-la-termen/romania/toate-perioadele/eur/
+- Libra Internet Bank · Depozit la termen EUR 12 luni: 1,75% pe an [dobândă schimbată: 2,00% → 1,75%]
+  depozit la termen · 1 an · EUR
+  https://pickthebank.eu/ro/depozite-la-termen/romania/toate-perioadele/eur/
+- BRD · Depozit la termen EUR 24 luni: 1,65% pe an [nou]
+  depozit la termen · 2 ani · EUR
+  https://pickthebank.eu/ro/depozite-la-termen/romania/toate-perioadele/eur/
+
+ȘTIRI CARE AU CONTAT
+- ECB raises rates by 0.25% to 2.75%, staff lift inflation forecasts (stockanalysis.com, 17.12.2026)
+  BCE a dus dobânda de depozit la 2,75%; relevant pentru randamentul cash-ului în euro (XEON, €STR) și pentru dobânzile la depozitele în euro.
+  https://stockanalysis.com/news/ecb-raises-rates-december-2026/
+- Euro 2027 Outlook: EUR/USD Near 21-Month Lows as Fed Eyes Two More Hikes (Forex.com, 18.12.2026)
+  Un dolar mai puternic și o euro slabă afectează direct cursul pentru cine ține economii în euro și urmărește puterea de cumpărare în raport cu leul și dolarul.
+  https://www.forex.com/en-ca/news-and-analysis/euro-2027-outlook-eur-usd-near-21-month-lows-as-fed-eyes-two-more-hikes-12-18-2026/
+- Curs valutar BNR, 21 decembrie. Dolarul este la un pas de 5 lei, iar euro se apropie de un nou record (Adevărul, 21.12.2026)
+  Confirmă că leul se apropie de un nou minim istoric față de euro, context relevant pentru stabilitatea cursului urmărit zilnic.
+  https://adevarul.ro/economie/curs-valutar-bnr-21-decembrie-dolarul-este-la-un-2580778.html
+- Ministerul Finanțelor derulează, în perioada 16-23 ianuarie, prima ofertă Fidelis din acest an (BVB)
+  Indică tiparul anual de lansare a primei emisiuni Fidelis în ianuarie, utilă pentru cine așteaptă o nouă ofertă în euro.
+  https://m.bvb.ro/AboutUs/MediaCenter/PressItem/Ministerul-Finantelor-deruleaza-in-perioada-16-23-ianuarie-prima-oferta-pentru-vanzarea-de-titluri-de-stat-Fidelis-din-acest-an/6327
+- Depozite bancare decembrie 2025: cum arată poza de final de an (Wall-Street.ro)
+  Context pentru nivelul dobânzilor la depozitele în euro la marile bănci din România, utile pentru compararea ofertelor noi apărute azi.
+  https://www.wall-street.ro/articol/credite-si-depozite-bancare/depozite-bancare-decembrie-2025-cum-arata-poza-de-final-de-an.html
+- US Stocks Notch Fresh High in Tech-Fueled Bull Run: Markets Wrap (Bloomberg, 05.01.2026)
+  Arată că raliul bursier american este susținut în continuare de sectorul tech, relevant pentru expunerea SXRV (Nasdaq-100) ținută în euro.
+  https://www.bloomberg.com/news/articles/2026-01-05/stock-market-today-dow-s-p-live-updates
+
+--
+Informativ, nu este consultanță de investiții. Verifică la sursă înainte să decizi.
+Generat automat de finance-digest: https://github.com/teodorio95-portofolio/finance-digest/tree/data/digests
