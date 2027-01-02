@@ -1,0 +1,91 @@
+BANI ÎN EURO · curs, ETF-uri, dobânzi
+Sâmbătă, 2 ianuarie 2027
+2 oferte noi · 1 dobândă schimbată
+
+PE SCURT
+- Euro/leu rămâne aproape stabil (5,3494), dar dolar/leu a urcat pe fondul întăririi dolarului după divergența de politică Fed-BCE; EUR/USD a coborât spre 1,0585.
+- BCE a dus rata depozitului la 2,75% pe 18 decembrie, iar piața (UOB) se așteaptă să rămână acolo tot anul 2027 — fără presiune de creștere pe dobânzile la euro.
+- SXR8 și SXRV sunt aproape de maxime (peste SMA50/200, RSI ~63-64), susținute de un raliu tech/AI de final de an pe Wall Street și de slăbirea euro față de dolar.
+
+CURS VALUTAR
+- EUR/RON: 5,3494 (31.12.2026, fără cotație nouă) · zi −0,01% · 7 zile +0,01% · 30 zile +0,11%
+  De ce: Cursul euro-leu a rămas practic neschimbat, dar presiunea de fond vine din deficitul bugetar (circa 6,5% din PIB) și din deficitul de cont curent, care au împins BNR să vândă din rezerve pentru a tempera leul, potrivit economica.net/CFA România.
+    https://www.economica.net/cat-creste-euro-la-cursul-bnr-in-2026-ce-se-intampla-cu-preturile-si-deficitul-anul-acesta-cfa-romania_917149.html
+- USD/RON: 5,0495 (31.12.2026, fără cotație nouă) · zi +0,13% · 7 zile +0,87% · 30 zile +3,59%
+  De ce: Dolarul s-a întărit față de euro pe fondul divergenței de politică monetară dintre Fed și BCE, iar această mișcare s-a transmis și în cursul dolar-leu, potrivit FXStreet.
+    https://www.fxstreet.com/news/eur-usd-edges-above-11750-due-to-ecb-fed-policy-divergence-202601020120
+- EUR/USD: 1,0585 (31.12.2026, fără cotație nouă) · zi −0,11% · 7 zile −1,03% · 30 zile −2,95%
+  De ce: Euro a coborât spre 1,0585 dolari pe fondul divergenței dintre Fed, care a mai urcat dobânda în decembrie, și BCE, care a semnalat o pauză după propria majorare, potrivit FXStreet.
+    https://www.fxstreet.com/news/eur-usd-edges-above-11750-due-to-ecb-fed-policy-divergence-202601020120
+
+
+ETF-URI (UCITS în EUR; SPY și QQQ nu se vând retailului din UE, SXR8 și SXRV urmăresc aceiași indici)
+- iShares Core S&P 500 (SXR8): 757,69 € (31.12.2026, fără cotație nouă) · zi +1,30% · 7 zile +0,87% · 30 zile +3,33%
+  SMA50/200: 727,72 / 704,30 € · preț peste ambele medii
+  RSI(14): 63,7 · Volatilitate anualizată (30 ședințe): 25,5%
+  Față de maxim: 30 zile 0,00% · 90 zile 0,00% · 365 zile 0,00%
+  Interval 52 săptămâni: 593,19–757,69 €
+  7 zile: S&P 500 în USD −0,16%, efectul cursului EUR/USD +1,04% (aproximativ)
+  30 zile: S&P 500 în USD +0,28%, efectul cursului EUR/USD +3,04% (aproximativ)
+  De ce: Creșterea vine dintr-un raliu de final de an pe Wall Street, cu S&P 500 la maxime istorice susținut de acțiunile megacap (Nvidia, Alphabet); în euro, o parte din câștig vine și din slăbirea monedei europene față de dolar.
+    https://stocktwits.com/news-articles/markets/equity/sp-500-new-all-time-high-santa-claus-rally-begins-heading-into-christmas/cLetbEFREvm
+- iShares Nasdaq 100 (SXRV): 1.526,00 € (31.12.2026, fără cotație nouă) · zi +2,09% · 7 zile +1,38% · 30 zile +5,23%
+  SMA50/200: 1.441,51 / 1.439,36 € · preț peste ambele medii
+  RSI(14): 62,6 · Volatilitate anualizată (30 ședințe): 37,3%
+  Față de maxim: 30 zile 0,00% · 90 zile −4,73% · 365 zile −4,73%
+  Interval 52 săptămâni: 1.147,09–1.601,82 €
+  7 zile: Nasdaq-100 în USD +0,34%, efectul cursului EUR/USD +1,04% (aproximativ)
+  30 zile: Nasdaq-100 în USD +2,12%, efectul cursului EUR/USD +3,04% (aproximativ)
+  De ce: Nasdaq a continuat raliul tech/AI, cu megacap-urile (Nvidia, Alphabet) în frunte, aproape de maximele ultimelor 52 de săptămâni; câștigul în euro a fost amplificat și de slăbirea euro față de dolar.
+    https://pro.thestreet.com/market-commentary/a-fourth-straight-gain-erases-the-sp-500s-december-loss-as-megacaps-take-the-lead
+- Vanguard FTSE All-World (VWCE): 173,23 € (31.12.2026, fără cotație nouă) · zi +0,76% · 7 zile +0,89% · 30 zile +2,70%
+  SMA50/200: 167,48 / 163,81 € · preț peste ambele medii
+  RSI(14): 64,7 · Volatilitate anualizată (30 ședințe): 20,2%
+  Față de maxim: 30 zile 0,00% · 90 zile −0,12% · 365 zile −0,12%
+  Interval 52 săptămâni: 140,50–173,43 €
+- Xtrackers EUR Overnight (XEON): 152,1300 € (31.12.2026, fără cotație nouă) · zi +0,57% · 7 zile +0,62% · 30 zile +0,77%
+  Randament anualizat pe ultimele 30 de zile: ~9,76%
+
+
+DOBÂNZI DE REFERINȚĂ ÎN EUR
+- Rata facilității de depozit BCE: 2,75% (02.01) · zi 0,00 pp · 7 zile 0,00 pp · 30 zile +0,25 pp
+  Ultima schimbare: 23.12.2026, de la 2,50% la 2,75%
+  De ce: BCE a urcat rata dobânzii la facilitatea de depozit cu 0,25 puncte procentuale, la 2,75%, pe 18 decembrie 2026, iar analiștii UOB se așteaptă ca acest nivel să rămână neschimbat pe tot parcursul anului 2027, potrivit FXStreet.
+    https://www.fxstreet.com/news/european-central-bank-deposit-rate-seen-at-275-throughout-2027-uob-202612181222
+- €STR (dobânda overnight în EUR): 2,699% (30.12.2026) · zi – · 7 zile −0,01 pp · 30 zile +0,25 pp
+
+
+OPORTUNITĂȚI NOI SAU SCHIMBATE
+- Raiffeisen Bank · Depozit la termen EUR 12 luni: 2,00% pe an [nou]
+  depozit la termen · 1 an · EUR · minim 200 EUR
+  https://pickthebank.eu/ro/depozite-la-termen/romania/1-an/eur/
+- Garanti BBVA · Depozit la termen EUR 12 luni: 1,40% pe an [nou]
+  depozit la termen · 1 an · EUR · minim 200 EUR
+  https://pickthebank.eu/ro/depozite-la-termen/romania/1-an/eur/
+- BRD · Depozit la termen EUR 12 luni: 1,30% pe an [dobândă schimbată: 1,50% → 1,30%]
+  depozit la termen · 1 an · EUR · minim 500 EUR
+  https://pickthebank.eu/ro/depozite-la-termen/romania/1-an/eur/
+
+ȘTIRI CARE AU CONTAT
+- European Central Bank deposit rate seen at 2.75% throughout 2027 — UOB (FXStreet, 18.12.2026)
+  Dacă rata BCE rămâne la 2,75% tot anul, dobânzile la depozitele și titlurile în euro nu au motive să crească în 2027.
+  https://www.fxstreet.com/news/european-central-bank-deposit-rate-seen-at-275-throughout-2027-uob-202612181222
+- EUR/USD edges above due to ECB-Fed policy divergence (FXStreet, 02.01.2027)
+  Divergența de politică monetară dintre Fed și BCE influențează direct cursul euro-dolar și, indirect, cursul leului.
+  https://www.fxstreet.com/news/eur-usd-edges-above-11750-due-to-ecb-fed-policy-divergence-202601020120
+- Cât crește euro la cursul BNR în 2026, ce se întâmplă cu prețurile și deficitul - CFA România (economica.net)
+  Deficitul bugetar și de cont curent rămân principalul risc pentru stabilitatea leului în perioada următoare.
+  https://www.economica.net/cat-creste-euro-la-cursul-bnr-in-2026-ce-se-intampla-cu-preturile-si-deficitul-anul-acesta-cfa-romania_917149.html
+- Ministerul Finanțelor derulează în perioada 16-23 ianuarie prima ofertă pentru vânzarea de titluri de stat Fidelis din acest an (BVB)
+  O nouă emisiune Fidelis în ianuarie poate fi o alternativă de economisire pentru cine așteaptă un moment mai bun de investiție.
+  https://m.bvb.ro/AboutUs/MediaCenter/PressItem/Ministerul-Finantelor-deruleaza-in-perioada-16-23-ianuarie-prima-oferta-pentru-vanzarea-de-titluri-de-stat-Fidelis-din-acest-an/6327
+- Wall Street Turns Jolly Heading Into Christmas: S&P 500 Notches New Record As Santa Claus Rally Begins (Stocktwits)
+  Raliul de final de an de pe bursele americane se reflectă direct în valoarea în euro a ETF-urilor SXR8 și SXRV.
+  https://stocktwits.com/news-articles/markets/equity/sp-500-new-all-time-high-santa-claus-rally-begins-heading-into-christmas/cLetbEFREvm
+- A fourth straight gain erases the S&P 500's December loss as megacaps take the lead (TheStreet)
+  Recuperarea condusă de megacapitalizări explică o parte din urcarea recentă a indicilor urmăriți prin SXR8 și SXRV.
+  https://pro.thestreet.com/market-commentary/a-fourth-straight-gain-erases-the-sp-500s-december-loss-as-megacaps-take-the-lead
+
+--
+Informativ, nu este consultanță de investiții. Verifică la sursă înainte să decizi.
+Generat automat de finance-digest: https://github.com/teodorio95-portofolio/finance-digest/tree/data/digests
